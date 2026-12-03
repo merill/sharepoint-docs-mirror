@@ -7,7 +7,7 @@ uhfHeaderId: MSDocsHeader-SharePoint
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 ms.update-cycle: 180-days
 ms.reviewer: corywink
 ms.author: cjtan
@@ -74,7 +74,7 @@ Starting in mid-November 2026, you'll use [Microsoft Copilot Agent Builder](/en-
 
 No, only the .agent file format is being retired. You can continue to deliver named conversational experiences and focused site tasks grounded in SharePoint content through [Copilot in SharePoint](copilot-in-sharepoint-get-started) and [Microsoft Copilot Agent Builder](/en-us/microsoft-365/copilot/extensibility/agent-builder-build-agents).
 
-How these agents are incorporated back into SharePoint will change with the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) (coming soon) as the primary experience. Agents saved as .agent files will stop working after March 2027.
+How these agents are incorporated back into SharePoint will change with the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) as the primary experience. Agents saved as .agent files will stop working after March 2027.
 
 ### Why is Microsoft making this change?
 
@@ -84,7 +84,7 @@ Copilot in SharePoint and the Copilot extensibility ecosystem provide a consiste
 
 This change applies to agents stored as .agent files in SharePoint or OneDrive. You might currently use these agents in the SharePoint chat pane, through the Agent Link web part, in the agent immersive viewer, in a Microsoft Teams chat or channel, or in the Copilot app.
 
-You don't need to recreate Copilot Studio agents published to SharePoint because of this change. Review their publishing configuration and publish them to Microsoft Copilot app to make them available to the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) for display.
+You don't need to recreate Copilot Studio agents published to SharePoint because of this change. Review their publishing configuration and publish them to Microsoft Copilot app to make them available to the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) for display.
 
 ### Do I need to take action immediately?
 
@@ -115,7 +115,7 @@ If your existing .agent file provides a named Q&A, retrieval, or analysis experi
 
 Agents created through Microsoft Copilot Agent Builder can be used across supported Microsoft 365 experiences, including Copilot app, Teams, and SharePoint. Users can [monitor agents](/en-us/microsoft-365/copilot/extensibility/agent-builder-monitor-agents) in this builder, and administrators can govern, analyze, and manage agents through [Microsoft Agent 365](/en-us/microsoft-agent-365/overview).
 
-In SharePoint, site owners can bring agents directly to their audience by adding them to the pages where people need them using the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298). Site owners control where these agents appear as part of the overall site experience. Usage by unlicensed users is consolidated under Copilot app pay-as-you-go (PAYG).
+In SharePoint, site owners can bring agents directly to their audience by adding them to the pages where people need them using the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part). Site owners control where these agents appear as part of the overall site experience. Usage by unlicensed users is consolidated under Copilot app pay-as-you-go (PAYG).
 
 Note
 
@@ -138,7 +138,7 @@ Before you start, confirm you have the following access:
 - Edit permissions to the .agent file
 - [User access to agents and plugins](/en-us/microsoft-365/admin/manage/agent-settings#user-access)
 - Ability to [share that agent](/en-us/microsoft-365/admin/manage/agent-settings#sharing)
-- Permission to edit pages so an [Agent chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) can be added to the page
+- Permission to edit pages so an [Agent chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) can be added to the page
 
 To upgrade:
 
@@ -156,7 +156,7 @@ The upgrade experience described here begins rolling out mid-November 2026.
 
 1. Select **Upgrade to Microsoft 365 agent** to confirm. Teams and Copilot app automatically use the upgraded agent.
 
-    - If you plan to add the agent to a page [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298), select **Move file to Recycle bin**.
+    - If you plan to add the agent to a page [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part), select **Move file to Recycle bin**.
     - If you want to continue using the .agent file configuration as the main agent for the site until March 2027, through an Agent Link web part open in the SharePoint chat pane, don't select **Move file to Recycle bin**.
 2. On a successful upgrade, the agent uses Microsoft Copilot Agent Builder for all future updates. You can no longer edit the original .agent file and it won't be changed by Microsoft Copilot Agent Builder.
 3. If you shared the original agent with everyone in the organization, this access continues in the upgraded agent. Otherwise, the agent is private to you and you can share it to the necessary Microsoft 365 groups. Verify that users who need the agent can access both the agent and the selected knowledge sources.
@@ -171,8 +171,8 @@ You control the agent your audience uses during the transition period:
 
     To direct users to the upgraded agent instead:
 
-- If the original agent is on a SharePoint page through a link or the Agent Link web part, update the page to use [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298), instead.
-- Upgraded agents can't be used in the site's chat pane, so you won't be able to set one as the main agent for the site. Instead, add the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) to a page, so it's prominent on the site and set the main agent as **Copilot**.
+- If the original agent is on a SharePoint page through a link or the Agent Link web part, update the page to use [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part), instead.
+- Upgraded agents can't be used in the site's chat pane, so you won't be able to set one as the main agent for the site. Instead, add the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) to a page, so it's prominent on the site and set the main agent as **Copilot**.
 
 1. In the Copilot app, the upgraded agent automatically loads when requested.
 2. In a Teams chat or channel, the agent is upgraded but needs to be re-added to the chat or channel. Remove the agent that's in the chat or channel now, then add the agent again by [copying the sharing link](https://support.microsoft.com/microsoft-365-copilot/share-an-agent-in-the-microsoft-365-copilot-app) and posting it to the chat or channel.
@@ -186,9 +186,9 @@ Here are some important differences between the .agent file and the Microsoft 36
 
 If you have a .agent file that resulted from publishing a [custom engine agent created in Copilot Studio](/en-us/microsoft-365/copilot/extensibility/custom-engine-agent-architecture) to the SharePoint channel, you don't need to rebuild it as a Microsoft Copilot Agent Builder agent.
 
-To add these agents to the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298), you need to make them available to the Microsoft Copilot app and Teams channel. For more information about publishing, see [Key concepts - Publish and deploy your agent - Microsoft Copilot Studio](/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels).
+To add these agents to the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part), you need to make them available to the Microsoft Copilot app and Teams channel. For more information about publishing, see [Key concepts - Publish and deploy your agent - Microsoft Copilot Studio](/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels).
 
-You can delete the .agent file after you add it to a SharePoint page by using the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298).
+You can delete the .agent file after you add it to a SharePoint page by using the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part).
 
 ### Copilot in SharePoint
 
@@ -260,7 +260,7 @@ To upgrade the agent, you need:
 - Edit permissions to the .agent file
 - [User access to agents and plugins](/en-us/microsoft-365/admin/manage/agent-settings#user-access)
 - Ability to [share that agent](/en-us/microsoft-365/admin/manage/agent-settings#sharing)
-- Permission to edit pages so the [Agent chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) can be added to the page
+- Permission to edit pages so the [Agent chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) can be added to the page
 
 To convert to a skill, you need [Copilot in SharePoint](copilot-in-sharepoint-get-started) available on the site.
 
@@ -302,7 +302,7 @@ Existing .agent usage history doesn't transfer to the replacement. Analytics for
 
 ### What happens to existing links and placements?
 
-In SharePoint, update the page to use [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298). Note that the upgraded agent can't be used in the site's chat pane, so you won't be able to set it as the Main agent for the site. Set the Main agent to be **Copilot** after adding the upgraded agent to a page.
+In SharePoint, update the page to use [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part). Note that the upgraded agent can't be used in the site's chat pane, so you won't be able to set it as the Main agent for the site. Set the Main agent to be **Copilot** after adding the upgraded agent to a page.
 
 In Copilot app, the upgraded agent automatically loads when requested. OneDrive users should use Copilot app to use their agents.
 
@@ -378,7 +378,7 @@ Learn about [Microsoft Agent 365](/en-us/microsoft-agent-365).
 
 Users can discover declarative agents and Copilot Studio agents through supported Microsoft 365 experiences, including the plugin store, Microsoft Copilot app, and Teams.
 
-SharePoint site owners can place relevant agents directly on pages through the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) (coming soon).
+SharePoint site owners can place relevant agents directly on pages through the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) (coming soon).
 
 Users discover and use skills through [Copilot in SharePoint](copilot-in-sharepoint-get-started) and can highlight them with [Quick Steps](https://support.microsoft.com/sharepoint/data-and-lists/create-a-quick-step-for-your-list-or-library), [Button web part](https://support.microsoft.com/sharepoint/sites-pages/use-the-button-web-part), or other site entry points.
 

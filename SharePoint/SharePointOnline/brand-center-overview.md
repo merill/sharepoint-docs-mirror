@@ -173,3 +173,9 @@ Learn more about [brand fonts in the SharePoint brand center](/en-us/sharepoint/
 Organization font support for PowerPoint for the web is also available utilizing the organization assets infrastructure. Customers with E3 or E5 licenses can take advantage of Organization Font Support in PowerPoint for the web to edit and display their fonts.
 
 Learn more about [brand organization fonts for PowerPoint for the web](/en-us/sharepoint/support-for-organization-fonts-in-powerpoint-for-the-web).
+
+### Organization page templates
+
+Create, manage, and publish reusable page templates from your brand center site. Authors with access can find published templates in the **From your organization** section of the SharePoint Templates gallery and use them to create pages on their sites.
+
+Learn more about [organization page templates](organization-page-templates).
