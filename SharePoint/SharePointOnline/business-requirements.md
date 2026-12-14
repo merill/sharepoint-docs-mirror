@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Identify business requirements for SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Identify your business requirements for SharePoint and OneDrive as you plan your rollout.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/business-requirements
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 71da5cf4-587f-1c11-1ca9-c09508268e5a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2022-06-10T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2022-06-10T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -18,39 +21,26 @@ ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.collection:
-- essentials-get-started
+ms.collection: essentials-get-started
 ms.custom: intro-get-started
 search.appverid: MET150
-description: Identify your business requirements for SharePoint and OneDrive as you plan your rollout.
-locale: en-us
 document_id: 99586930-f93d-1f12-ad8c-88ee025eb890
 document_version_independent_id: 82da90b8-a5a4-46ac-8879-65c533b8cfd2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/business-requirements.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: business-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/business-requirements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 71da5cf4-587f-1c11-1ca9-c09508268e5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/business-requirements.md
 ---
 
-# Identify business requirements for SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Identify business requirements for SharePoint and OneDrive - SharePoint in Microsoft 365
 
 This article provides an overview of SharePoint and OneDrive capabilities that can help you determine how to best take advantage of these services for your organization. Use this information to help you plan your rollout and also to find new capabilities that your current solutions might not offer.
 

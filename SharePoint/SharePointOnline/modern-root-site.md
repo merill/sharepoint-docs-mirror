@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Modernize your root site - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the options for modernizing the root site for your organization if it's currently a classic site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/modern-root-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 764147c1-7495-fb4a-ad62-abc065ee17fc
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.reviewer: waynewin
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -30,35 +32,23 @@ search.appverid:
 - SPO160
 - MET150
 - BSA160
-description: Learn about the options for modernizing the root site for your organization if it's currently a classic site.
-locale: en-us
 document_id: 7a824ca6-37ae-11c4-f04e-5de1ba5551c5
 document_version_independent_id: b02f6141-9dc9-1e26-8beb-9a1f21dd042e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/modern-root-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: modern-root-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/modern-root-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 764147c1-7495-fb4a-ad62-abc065ee17fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/modern-root-site.md
 ---
 
-# Modernize your root site - SharePoint in Microsoft 365 | Microsoft Learn
+# Modernize your root site - SharePoint in Microsoft 365
 
 When Microsoft SharePoint is set up for an organization, a root (or top-level) site is created. Before April 2019, the site was created as a classic team site. Now, a communication site is set up as the root site for new organizations. If your environment was set up before April 2019, you can modernize your root site in three ways:
 

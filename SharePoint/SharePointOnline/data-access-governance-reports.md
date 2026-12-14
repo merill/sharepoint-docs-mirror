@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Data access governance reports for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about reports that can help you govern access to data in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cc2d9349-ac7e-06dd-f9bc-6653c502a74d
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-09T00:00:00.0000000Z
+ms.date: 2026-07-09T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -26,37 +29,26 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn about reports that can help you govern access to data in SharePoint.
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 ai-usage: ai-assisted
-locale: en-us
 document_id: bd05a015-115f-0e1d-e607-64a0c08a77a1
 document_version_independent_id: 6ac538e0-2010-34db-7b06-d31272bfae28
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/data-access-governance-reports.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-access-governance-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/data-access-governance-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: cc2d9349-ac7e-06dd-f9bc-6653c502a74d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/data-access-governance-reports.md
 ---
 
-# Data access governance reports for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Data access governance reports for SharePoint sites - SharePoint in Microsoft 365
 
 As sprawl and oversharing of SharePoint sites increase with exponential data growth, organizations need help with governing their data. Data access governance reports can help you govern access to SharePoint data. The reports let you discover sites that contain potentially overshared or sensitive content. You can use these reports to assess and apply the appropriate security and compliance policies.
 

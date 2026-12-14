@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Connect organizational asset libraries to PowerPoint for an on-brand experience - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to enable PowerPoint to provide an on-brand asset experience by specifying organization asset libraries for users to query images, logos, or illustrations directly from chat.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/connect-organizational-asset-libraries-to-copilot
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: a50c1b5e-cf37-d777-b2fa-582f04477350
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-12-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-12-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-ms.collection:
-- M365-collaboration
+search.appverid: MET150
+ms.collection: M365-collaboration
 ms.custom:
 - admindeeplinkSPO
 - onedrive-toc
-description: Learn how to enable PowerPoint to provide an on-brand asset experience by specifying organization asset libraries for users to query images, logos, or illustrations directly from chat.
-locale: en-us
 document_id: 37add0bb-22ce-be08-bc56-b43a12cb1bb4
 document_version_independent_id: 52af6156-f6c9-0159-456b-0e9d7490b2fc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/connect-organizational-asset-libraries-to-copilot.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: connect-organizational-asset-libraries-to-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/connect-organizational-asset-libraries-to-copilot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: a50c1b5e-cf37-d777-b2fa-582f04477350
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/connect-organizational-asset-libraries-to-copilot.md
 ---
 
-# Connect organizational asset libraries to PowerPoint for an on-brand experience - SharePoint in Microsoft 365 | Microsoft Learn
+# Connect organizational asset libraries to PowerPoint for an on-brand experience - SharePoint in Microsoft 365
 
 PowerPoint can now search and retrieve enterprise assets directly from your organizational asset libraries (OALs). This new workflow helps organizations democratize access of approved brand assets and simplifies retrieval through “Brand Images” feature. Create on-brand documents with quick access to company stock images, logos, icons, and illustrations.
 

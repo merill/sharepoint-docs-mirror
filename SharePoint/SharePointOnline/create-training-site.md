@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: 'Guided walkthrough: Creating a training site for your organization - SharePoint in Microsoft 365 | Microsoft Learn'
+description: In this article, you learn how to convert a site into a hub site in the SharePoint admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/create-training-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1a34b3e0-5302-4e13-a739-8cd5113a80f6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-24T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -22,41 +24,28 @@ ms.localizationpriority: medium
 ms.collection:
 - Strat_SP_admin
 - M365-collaboration
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 search.appverid:
 - SPO160
 - MET150
 ms.assetid: 92bea781-15d8-4bda-805c-e441e2191ff3
-description: In this article, you learn how to convert a site into a hub site in the SharePoint admin center.
-locale: en-us
 document_id: 1a1f648f-28b1-1f92-f670-330fdfbb4504
 document_version_independent_id: 04751ace-5fdc-2240-5ab5-1630b579d108
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/create-training-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-training-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/create-training-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e72e5f83-fd84-4f1d-88e0-dec3350a8a10
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/81a11282-2f1c-4a63-95c5-6e6f262fea55
-platformId: 1a34b3e0-5302-4e13-a739-8cd5113a80f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/create-training-site.md
 ---
 
-# Guided walkthrough: Creating a training site for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+# Guided walkthrough: Creating a training site for your organization - SharePoint in Microsoft 365
 
 In this article, we show you elements of an example Training site to inspire you, and help you learn how to create similar sites for your own organization. This example site provides info about a specific event and guides the user toward learning and registration. It relies on visuals to engage and motivate the visitor.
 

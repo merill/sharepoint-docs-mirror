@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Configure lists sync on Mac - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to configure lists sync on Mac by using Group Policy objects (GPOs).
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/lists-sync-policies-macos
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cf5e2475-a547-8dfb-ef53-096bf9c9c045
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2023-03-03T00:00:00.0000000Z
+ms.date: 2023-03-03T00:00:00Z
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords: 
+f1.keywords: ''
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: high
-search.appverid: 
-ms.collection:
-- M365-collaboration
-description: Learn how to configure lists sync on Mac by using Group Policy objects (GPOs).
-locale: en-us
+search.appverid: ''
+ms.collection: M365-collaboration
 document_id: 3f18bc56-2cbd-8d4b-38bf-8ad1ee382ca0
 document_version_independent_id: 9f72a4cc-2cc1-5c23-ce17-bc6d957cff9e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/lists-sync-policies-macos.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: lists-sync-policies-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/lists-sync-policies-macos.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: cf5e2475-a547-8dfb-ef53-096bf9c9c045
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/lists-sync-policies-macos.md
 ---
 
-# Configure lists sync on Mac - SharePoint in Microsoft 365 | Microsoft Learn
+# Configure lists sync on Mac - SharePoint in Microsoft 365
 
 This article describes macOS preferences for Microsoft Lists (and SharePoint lists). For info about controlling OneDrive sync settings on macOS, see [Deploy and configure OneDrive on macOS](/en-us/sharepoint/deploy-and-configure-on-macos).
 

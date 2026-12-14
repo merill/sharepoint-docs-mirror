@@ -1,22 +1,24 @@
 ---
-layout: Conceptual
 title: Create views in a SharePoint document library - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use rules to create custom views in a SharePoint document library.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-create-views
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: d12b62e7-2eb1-9dfb-6da4-575be97851e2
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
-recommendations: 
-ms.date: 2026-09-24T00:00:00.0000000Z
+recommendations: ''
+ms.date: 2026-09-24T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: jseto
 ms.author: jseto
 author: cjtancortex
 manager: corywink
 audience: Admin
-f1.keywords:
-- NOCSH
-ROBOTS: 
+f1.keywords: NOCSH
+ROBOTS: ''
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -24,29 +26,24 @@ ms.collection:
 - M365-collaboration
 - m365copilot
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how to use rules to create custom views in a SharePoint document library.
-locale: en-us
+search.appverid: MET150
 document_id: 9114b80a-3a93-23ce-37e7-b486fcee5116
 document_version_independent_id: c29a99d8-8419-bb0a-1433-7e3637b26a96
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/copilot-in-sharepoint-create-views.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-sharepoint-create-views
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/copilot-in-sharepoint-create-views.md
-platformId: d12b62e7-2eb1-9dfb-6da4-575be97851e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/copilot-in-sharepoint-create-views.md
 ---
 
-# Create views in a SharePoint document library - SharePoint in Microsoft 365 | Microsoft Learn
+# Create views in a SharePoint document library - SharePoint in Microsoft 365
 
 Copilot in SharePoint helps you create custom views of your document libraries. By showing and hiding columns, sorting, and filtering, these capabilities can configure your library to highlight what’s most important to you.
 

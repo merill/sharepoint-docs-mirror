@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Planning intranet governance - SharePoint in Microsoft 365 | Microsoft Learn
+description: Planning intranet governance
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/intranet-governance
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 626e9fce-1344-2ac8-47bf-6358f1200025
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2020-01-27T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2020-01-27T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.localizationpriority: medium
@@ -28,35 +30,23 @@ ms.custom: admindeeplinkSPO
 search.appverid:
 - SPO160
 - MET150
-description: Planning intranet governance
-locale: en-us
 document_id: fb43d6e3-6ceb-adfe-640c-b87fb133c7fd
 document_version_independent_id: 0c6d323b-84ea-7c16-7879-8664404f7bc8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/intranet-governance.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intranet-governance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/intranet-governance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d01d0bfd-3c23-4b54-82d6-f9d06ad11cbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d7f8710e-fbb0-4d09-b930-11c1b544a877
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/da7889d8-fed4-4c4c-a52d-b6a3ea4ce02a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/deb137bf-5bfd-48db-9740-aeec6d9667dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 626e9fce-1344-2ac8-47bf-6358f1200025
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/intranet-governance.md
 ---
 
-# Planning intranet governance - SharePoint in Microsoft 365 | Microsoft Learn
+# Planning intranet governance - SharePoint in Microsoft 365
 
 As you plan your new intranet project, think about how you govern the site architecture and the content. Your intranet governance plan should be created in the context of the overall governance plan for Microsoft 365. As a key business solution in your digital workplace, your intranet has its own unique governance requirements and expectations, especially because of its organization-wide focus and impact.
 

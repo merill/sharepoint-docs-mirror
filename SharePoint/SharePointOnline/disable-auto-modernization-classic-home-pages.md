@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Automatic modernization of classic home pages - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the automatic modernization of classic home pages, and how to disable this if you want.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/disable-auto-modernization-classic-home-pages
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e0221342-5dd5-7bce-9e73-3e9bd80ce64c
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
+ms.date: 2026-06-24T00:00:00Z
 ms.reviewer: metorres
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.localizationpriority: medium
-ms.custom:
-- Adm_O365
+ms.custom: Adm_O365
 ms.collection:
 - Strat_SP_admin
 - M365-collaboration
 search.appverid:
 - SPO160
 - MET150
-description: Learn about the automatic modernization of classic home pages, and how to disable this if you want.
-locale: en-us
 document_id: 8659498a-6c73-763a-31a0-354010572115
 document_version_independent_id: dc4c2e96-fb55-67c0-ec7b-6f1f608eb0cb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/disable-auto-modernization-classic-home-pages.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: disable-auto-modernization-classic-home-pages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/disable-auto-modernization-classic-home-pages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: e0221342-5dd5-7bce-9e73-3e9bd80ce64c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/disable-auto-modernization-classic-home-pages.md
 ---
 
-# Automatic modernization of classic home pages - SharePoint in Microsoft 365 | Microsoft Learn
+# Automatic modernization of classic home pages - SharePoint in Microsoft 365
 
 Modernizing the home page of a classic SharePoint team site makes the page look great on any device and makes it easier for users to customize the layout and see news and activity. This article covers all the details on how automatic modernization works and the controls you have as an administrator.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Customize the SharePoint admin center site list - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn about how to customize views on the SharePoint admin center active sites page.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/customize-admin-center-site-list
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: c15a320e-25d7-17ac-5dcb-2d3b82c9f65b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
+ms.date: 2018-07-11T00:00:00Z
 ms.reviewer: trgreen
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -29,33 +31,23 @@ search.appverid:
 - SPO160
 - MET150
 - BSA160
-description: In this article, you'll learn about how to customize views on the SharePoint admin center active sites page.
-locale: en-us
 document_id: 0a04d249-1b38-368c-6d96-e1158fe6dfe1
 document_version_independent_id: 6b56a141-5923-b9c9-cf41-18ca9f6336c9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/customize-admin-center-site-list.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customize-admin-center-site-list
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/customize-admin-center-site-list.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: c15a320e-25d7-17ac-5dcb-2d3b82c9f65b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/customize-admin-center-site-list.md
 ---
 
-# Customize the SharePoint admin center site list - SharePoint in Microsoft 365 | Microsoft Learn
+# Customize the SharePoint admin center site list - SharePoint in Microsoft 365
 
 The [**Active sites** page in the SharePoint admin center](https://go.microsoft.com/fwlink/?linkid=2185220) lets you view the SharePoint sites in your organization. You sort and filter sites, search for sites, and customize the columns and views.
 

@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Review your recent changes to SharePoint site properties - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to review your recent changes to SharePoint site properties.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/recent-actions-panel
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 55f620b0-d2dd-4186-a177-4072ac7a2c57
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-14T00:00:00.0000000Z
+ms.date: 2026-05-14T00:00:00Z
 ms.reviewer: daminasy
 manager: dansimp
 ms.author: deniseb
 author: denisebmsft
 audience: admin
 customer-intent: As a SharePoint administrator, I want to review my recent changes to site properties to ensure compliance and governance.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -27,31 +29,23 @@ ms.collection:
 - Highpri
 - Tier2
 - trust-pod
-description: Learn how to review your recent changes to SharePoint site properties.
-locale: en-us
 document_id: 9ef1b620-0a97-5677-fe80-3129f2103024
 document_version_independent_id: 4f253654-152f-c5bd-056d-8fc188de7850
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/recent-actions-panel.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recent-actions-panel
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/recent-actions-panel.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 55f620b0-d2dd-4186-a177-4072ac7a2c57
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/recent-actions-panel.md
 ---
 
-# Review your recent changes to SharePoint site properties - SharePoint in Microsoft 365 | Microsoft Learn
+# Review your recent changes to SharePoint site properties - SharePoint in Microsoft 365
 
 The recent actions panel lets you review and monitor the last 30 changes you've made to a SharePoint site's properties (such as renaming a site, deleting a site, changing storage quota) within the last 30 days in the [SharePoint admin center](/en-us/sharepoint/get-started-new-admin-center). This feature only shows changes made by you and not other administrators. Also, changes made to site properties at the organization-level don't show in the panel.
 

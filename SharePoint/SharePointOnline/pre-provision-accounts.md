@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Pre-provision OneDrive for users in your organization - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use PowerShell to create OneDrive file storage for your users instead of waiting for the storage space to be automatically provisioned by the service.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/pre-provision-accounts
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 64c92947-5e78-1267-61a6-462c6d946dcd
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-05T00:00:00.0000000Z
+ms.date: 2025-04-05T00:00:00Z
 ms.reviewer: jmcdowe
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -35,33 +37,23 @@ ms.custom:
 - onedrive-toc
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
-description: Learn how to use PowerShell to create OneDrive file storage for your users instead of waiting for the storage space to be automatically provisioned by the service.
-locale: en-us
 document_id: a44f106d-ea01-b0b3-a538-ffca3eeeb29f
 document_version_independent_id: 074a92aa-3117-8795-c6ff-149cff16ca25
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/pre-provision-accounts.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pre-provision-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/pre-provision-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 64c92947-5e78-1267-61a6-462c6d946dcd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/pre-provision-accounts.md
 ---
 
-# Pre-provision OneDrive for users in your organization - SharePoint in Microsoft 365 | Microsoft Learn
+# Pre-provision OneDrive for users in your organization - SharePoint in Microsoft 365
 
 By default, the first time that a user browses to their OneDrive it's automatically created (provisioned) for them. In some cases, such as the following, you might want your users' OneDrive locations to be ready beforehand, or pre-provisioned:
 

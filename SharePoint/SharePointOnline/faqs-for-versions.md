@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: FAQs for versions history limits - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn frequently asked questions for versions.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/faqs-for-versions
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 7c29b83a-d411-3f06-11bd-945cbae73864
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: rekamath
 ms.author: serdars
 author: serdars
 manager: serdars
-ms.date: 2024-04-30T00:00:00.0000000Z
+ms.date: 2024-04-30T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: faq
 ms.service: sharepoint-online
 ms.subservice: platform
@@ -23,31 +25,23 @@ search.appverid:
 - SPO160
 - SPS150
 - MET150
-description: Learn frequently asked questions for versions.
-locale: en-us
 document_id: 3466cb56-d2c7-e30c-54ce-5c27e8c402fa
 document_version_independent_id: 57b3b341-a30d-7fe3-6e66-3af828b732c9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/faqs-for-versions.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: faqs-for-versions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/faqs-for-versions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 7c29b83a-d411-3f06-11bd-945cbae73864
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/faqs-for-versions.md
 ---
 
-# FAQs for versions history limits - SharePoint in Microsoft 365 | Microsoft Learn
+# FAQs for versions history limits - SharePoint in Microsoft 365
 
 ## What happens to versions that are deleted, have expired, or exceeded the count limits?
 

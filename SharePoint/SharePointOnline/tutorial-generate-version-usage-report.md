@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Generate and analyze version usage report - SharePoint in Microsoft 365 | Microsoft Learn'
+description: This article provides guidance on how to generate and analyze version usage report for SharePoint Site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/tutorial-generate-version-usage-report
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 0b18e0fa-1ff0-9234-21f5-97a9516e7c67
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: rekamath
 ms.author: ruihu
 author: maggierui
 manager: jtemper
-ms.date: 2024-10-03T00:00:00.0000000Z
+ms.date: 2024-10-03T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: tutorial
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -23,31 +25,23 @@ search.appverid:
 - SPO160
 - SPS150
 - MET150
-description: This article provides guidance on how to generate and analyze version usage report for SharePoint Site.
-locale: en-us
 document_id: ec6ebc4a-846f-66c7-6072-7b4309af9e0e
 document_version_independent_id: dbf51b11-3e9f-f89c-1945-a3d9896aea8b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/tutorial-generate-version-usage-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial-generate-version-usage-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/tutorial-generate-version-usage-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 0b18e0fa-1ff0-9234-21f5-97a9516e7c67
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/tutorial-generate-version-usage-report.md
 ---
 
-# Tutorial: Generate and analyze version usage report - SharePoint in Microsoft 365 | Microsoft Learn
+# Tutorial: Generate and analyze version usage report - SharePoint in Microsoft 365
 
 By understanding version storage on a site, you can better optimize the Version history settings to meet your organization’s recovery objectives and manage storage costs.
 

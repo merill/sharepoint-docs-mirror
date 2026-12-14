@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Change version history limits for a Site - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article provides guidance on how admins can set version history limits on individual sites.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/site-version-limits
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 3d2fe94a-59f3-4d85-dffe-ea113401acc3
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: rekamath
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2024-10-03T00:00:00.0000000Z
+ms.date: 2024-10-03T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -23,33 +25,23 @@ search.appverid:
 - SPO160
 - SPS150
 - MET150
-description: This article provides guidance on how admins can set version history limits on individual sites.
-locale: en-us
 document_id: c933c7f7-924a-cc43-ac7c-935699f1bb02
 document_version_independent_id: e97d8523-5f10-b517-618b-101f3c62d3fa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/site-version-limits.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: site-version-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/site-version-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c0439c36-80e3-415f-8e4c-6951e3f1b136
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2812d699-d85f-4a7f-839d-44e218b35d24
-platformId: 3d2fe94a-59f3-4d85-dffe-ea113401acc3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/site-version-limits.md
 ---
 
-# Change version history limits for a Site - SharePoint in Microsoft 365 | Microsoft Learn
+# Change version history limits for a Site - SharePoint in Microsoft 365
 
 By default, organization level settings define the version history limits that are applied to all new document libraries created in a site. However, to meet specific content needs, admins can choose to set distinct version history limits on individual sites. This way, users can break the inheritance from organization limits on an individual site.
 

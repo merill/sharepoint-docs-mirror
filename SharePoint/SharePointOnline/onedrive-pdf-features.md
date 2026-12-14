@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Features available for PDFs in OneDrive in Web and mobiles/iPads - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to bookmark PDF pages in OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/onedrive-pdf-features
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 6ddc8992-fc49-490e-4b5c-c07a5d83ec13
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,40 +14,32 @@ ms.author: chucked
 author: chuckedmonson
 manager: jtremper
 ms.reviewer: kkameth
-ms.date: 2025-08-18T00:00:00.0000000Z
+ms.date: 2025-08-18T00:00:00Z
 audience: admin
 ms.topic: how-to
 ms.service: document-processing-m365
-search.appverid: 
+search.appverid: ''
 ms.collection:
 - enabler-strategic
 - m365initiative-syntex
 ms.localizationpriority: medium
-description: Learn how to bookmark PDF pages in OneDrive.
-locale: en-us
 document_id: 301d34bb-5ea6-137f-41f2-239d4e130ccd
 document_version_independent_id: 4c6edfed-28aa-7a7f-286f-814f7a10ad2b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/onedrive-pdf-features.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onedrive-pdf-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/onedrive-pdf-features.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 6ddc8992-fc49-490e-4b5c-c07a5d83ec13
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/onedrive-pdf-features.md
 ---
 
-# Features available for PDFs in OneDrive in Web and mobiles/iPads - SharePoint in Microsoft 365 | Microsoft Learn
+# Features available for PDFs in OneDrive in Web and mobiles/iPads - SharePoint in Microsoft 365
 
 This article lists the PDF-based features supported for the mobile application of OneDrive and for the Web-based application of OneDrive.
 

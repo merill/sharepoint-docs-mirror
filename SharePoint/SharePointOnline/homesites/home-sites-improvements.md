@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Home site updates - SharePoint in Microsoft 365 | Microsoft Learn
+description: Home site updates. Viva Connections is now the SharePoint app in team
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/home-sites-improvements
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 163bf4d8-689c-af45-e2da-e24a4b816e61
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Home site updates. Viva Connections is now the SharePoint app in team
 author: divyachapan
 ms.author: dipadur
 ms.service: sharepoint-online
 ms.topic: article
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-02T00:00:00Z
 ms.subservice: sites-pages
 manager: dansimp
-locale: en-us
 document_id: c2fccdd4-d8ba-e631-e1c7-36ebcb6defc9
 document_version_independent_id: ec719027-f655-0944-b868-adf689bde7e9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/home-sites-improvements.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/home-sites-improvements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/home-sites-improvements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 163bf4d8-689c-af45-e2da-e24a4b816e61
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/home-sites-improvements.md
 ---
 
-# Home site updates - SharePoint in Microsoft 365 | Microsoft Learn
+# Home site updates - SharePoint in Microsoft 365
 
 This article highlights SharePoint home site updates rolling out starting May 2026 and details the specific changes due to the rename of Viva Connections to SharePoint app.
 

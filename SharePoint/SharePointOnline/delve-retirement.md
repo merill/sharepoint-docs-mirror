@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Guidance for retiring Delve in your organization - SharePoint in Microsoft 365 | Microsoft Learn
+description: With the December 2024 planned retirement of Delve, this article contains information to assist administrators with the Delve offboarding process.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/delve-retirement
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 76fd4490-d637-9f3f-51a2-c353b91debd9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-05-02T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2025-05-02T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -28,33 +30,23 @@ search.appverid:
 - FRP150
 - MET150
 ms.assetid: 54f87a42-15a4-44b4-9df0-d36287d9531b
-description: With the December 2024 planned retirement of Delve, this article contains information to assist administrators with the Delve offboarding process.
-locale: en-us
 document_id: 2f22cbf5-ff68-9f2d-f0f6-85387cd40d8e
 document_version_independent_id: 5cbf39d5-99bd-c640-267f-e3944c71c3f2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/delve-retirement.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: delve-retirement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/delve-retirement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 76fd4490-d637-9f3f-51a2-c353b91debd9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/delve-retirement.md
 ---
 
-# Guidance for retiring Delve in your organization - SharePoint in Microsoft 365 | Microsoft Learn
+# Guidance for retiring Delve in your organization - SharePoint in Microsoft 365
 
 In December 2024, Delve was retired. This change was first announced in an MC Post available in the [Microsoft 365 Message Center](https://admin.microsoft.com/Adminportal/Home?#/MessageCenter/:/messages/MC698136). There's also an article you can refer to, [Alternatives to Delve in Microsoft 365](https://support.microsoft.com/office/alternatives-to-delve-in-microsoft-365-59e29736-de90-40ce-93ee-0bbe23902a42), that focuses on helping end users find alternatives for their tasks within Microsoft 365. The purpose of this article is to assist administrators with the Delve offboarding process.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Available dashboard cards for the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+description: Add dynamic cards to the SharePoint app in Teams dashboard to help users perform tasks like accessing training materials, shift schedules, assigned tasks, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/available-dashboard-cards
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4480dc02-e9e9-0115-d91d-8c4320de06af
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-11-06T00:00:00.0000000Z
+ms.date: 2024-11-06T00:00:00Z
 ms.reviewer: evanatkin
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -26,27 +28,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Add dynamic cards to the SharePoint app in Teams dashboard to help users perform tasks like accessing training materials, shift schedules, assigned tasks, and more.
-locale: en-us
 document_id: ce452eb8-44c3-040a-6b0d-3b1e8e6172d8
 document_version_independent_id: fae771f7-c87c-6922-742a-d9bb3f4ba072
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/available-dashboard-cards.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/available-dashboard-cards
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/available-dashboard-cards.md
-platformId: 4480dc02-e9e9-0115-d91d-8c4320de06af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/available-dashboard-cards.md
 ---
 
-# Available dashboard cards for the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+# Available dashboard cards for the SharePoint app in Teams - SharePoint in Microsoft 365
 
 The SharePoint app in Teams dashboard uses dynamic cards that can be [targeted to specific users](use-audience-targeting-sharepoint-app-in-teams#apply-audience-targeting-to-cards-in-the-dashboard) to help them perform tasks like clock in for a shift, access training materials or links to department resources, look up contact information, manage assigned tasks, and more. If your organization has a specific task in mind, you can also use the [card designer](use-card-designer) to quickly build "custom" cards using a template, without the need for custom code. A number of the dashboard cards can be configure to use audience targeting. Learn more how to [use audience targeting in the SharePoint app in Teams](use-audience-targeting-sharepoint-app-in-teams).
 

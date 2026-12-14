@@ -1,23 +1,24 @@
 ---
-layout: Conceptual
 title: Add featured links to the SharePoint start page - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how admins can change the Featured links list on the SharePoint start page.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/change-links-list-on-sharepoint-home-page
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e0de863c-6fba-9271-17e6-a1c2b6a3bdbe
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
+ms.date: 2026-06-24T00:00:00Z
 ms.reviewer: dipadur
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
-ms.custom:
-- WSSEndUser_SPMobileAndroid_LinksTabEmptyState_FL827915
+ms.custom: WSSEndUser_SPMobileAndroid_LinksTabEmptyState_FL827915
 ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.localizationpriority: medium
@@ -30,31 +31,23 @@ search.appverid:
 - FRP150
 - MET150
 ms.assetid: aa93f89b-ffce-4edb-aa89-22b16d6915a7
-description: Learn how admins can change the Featured links list on the SharePoint start page.
-locale: en-us
 document_id: 0d22faa3-6e72-a382-cb45-fd2f98d735d2
 document_version_independent_id: 8e095a7f-d8af-4105-6c4a-effe3d3856bc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/change-links-list-on-sharepoint-home-page.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: change-links-list-on-sharepoint-home-page
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/change-links-list-on-sharepoint-home-page.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: e0de863c-6fba-9271-17e6-a1c2b6a3bdbe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/change-links-list-on-sharepoint-home-page.md
 ---
 
-# Add featured links to the SharePoint start page - SharePoint in Microsoft 365 | Microsoft Learn
+# Add featured links to the SharePoint start page - SharePoint in Microsoft 365
 
 As at least a [SharePoint Administrator](sharepoint-admin-role) in Microsoft 365, you can feature the sites and content you want on the SharePoint start page by changing the **Featured links** list in the left pane. To add links to a SharePoint Server page, see [Video: Add a link to a page](https://support.office.com/article/F9B329F9-67BB-4258-A686-9CD98415E7CA).
 

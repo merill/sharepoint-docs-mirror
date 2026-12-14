@@ -1,22 +1,24 @@
 ---
-layout: Conceptual
 title: Automate workflows in a SharePoint document library - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use rules to automate workflows in a SharePoint document library.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-automate-workflows
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b7390e6e-24a7-b7ed-0b60-6df3e6060124
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
-recommendations: 
-ms.date: 2026-09-24T00:00:00.0000000Z
+recommendations: ''
+ms.date: 2026-09-24T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: jseto
 ms.author: natenna
 author: cjtancortex
 manager: corywink
 audience: Admin
-f1.keywords:
-- NOCSH
-ROBOTS: 
+f1.keywords: NOCSH
+ROBOTS: ''
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -24,29 +26,24 @@ ms.collection:
 - M365-collaboration
 - m365copilot
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how to use rules to automate workflows in a SharePoint document library.
-locale: en-us
+search.appverid: MET150
 document_id: af0ac0da-fe1a-7279-a3c7-37db36f65f18
 document_version_independent_id: f272dec9-7faa-fa1b-fd25-d8c0c77fb59c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/copilot-in-sharepoint-automate-workflows.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-sharepoint-automate-workflows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/copilot-in-sharepoint-automate-workflows.md
-platformId: b7390e6e-24a7-b7ed-0b60-6df3e6060124
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/copilot-in-sharepoint-automate-workflows.md
 ---
 
-# Automate workflows in a SharePoint document library - SharePoint in Microsoft 365 | Microsoft Learn
+# Automate workflows in a SharePoint document library - SharePoint in Microsoft 365
 
 Copilot in SharePoint enables you to set up automations in your document library by describing what you want to happen using natural language. You don't need to know technical terms or navigate complex menus. Simply describe your intent and an appropriate workflow rule is suggested and configured.
 

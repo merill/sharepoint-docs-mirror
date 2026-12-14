@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Generate a report and explore the agent access heatmap (preview) - SharePoint in Microsoft 365 | Microsoft Learn
+description: Generate an agent access report in the SharePoint admin center and use the heatmap to see which agents reach your sensitive content. Learn how to get started today.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/agent-governance-generate-agent-access-report
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 811ab3b3-f35a-7841-498c-1a879b4d140c
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Generate an agent access report in the SharePoint admin center and use the heatmap to see which agents reach your sensitive content. Learn how to get started today.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 author: nibandyo
 ms.author: nibandyo
@@ -17,34 +19,23 @@ ai-usage: ai-assisted
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.collection: bap-ai-copilot
-locale: en-us
 document_id: 108541b5-2510-105c-38fc-073228b242c5
 document_version_independent_id: b9de7562-4ff8-bcfd-0a39-2078c2c679c3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/agent-governance-generate-agent-access-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-governance-generate-agent-access-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/agent-governance-generate-agent-access-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 811ab3b3-f35a-7841-498c-1a879b4d140c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/agent-governance-generate-agent-access-report.md
 ---
 
-# Generate a report and explore the agent access heatmap (preview) - SharePoint in Microsoft 365 | Microsoft Learn
+# Generate a report and explore the agent access heatmap (preview) - SharePoint in Microsoft 365
 
 Important
 

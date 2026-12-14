@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Manage sharing settings for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how SharePoint administrators can change the organization-level sharing settings for SharePoint and OneDrive in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: eef40916-011f-a629-12f4-023d799c8f3a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
@@ -30,35 +33,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 6288296a-b6b7-4ea4-b4ed-c297bf833e30
-description: Learn how SharePoint administrators can change the organization-level sharing settings for SharePoint and OneDrive in Microsoft 365.
-locale: en-us
 document_id: 6ed46514-8036-a543-d690-73d48acef690
 document_version_independent_id: 8542c3ce-3012-3d23-c3e4-4331dac033d2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/turn-external-sharing-on-or-off.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: turn-external-sharing-on-or-off
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/turn-external-sharing-on-or-off.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: eef40916-011f-a629-12f4-023d799c8f3a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/turn-external-sharing-on-or-off.md
 ---
 
-# Manage sharing settings for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage sharing settings for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365
 
 As a SharePoint Administrator in Microsoft 365, you can change the organization-level sharing settings for SharePoint and OneDrive. These settings control sharing at the organization level. You can configure more restrictive settings for specific sites if needed.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Enable content on a site to be searchable - SharePoint in Microsoft 365 | Microsoft Learn
+description: Change search settings to control whether content on a site can appear in search results.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/make-site-content-searchable
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ba1ed45e-2dd3-ca35-0792-673015bf2816
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 audience: End User
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -24,31 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 2a420d01-4706-4d23-980e-c4c877113670
-description: Change search settings to control whether content on a site can appear in search results.
-locale: en-us
 document_id: 5faf2831-9899-0574-2de8-bfece943e3e6
 document_version_independent_id: 2884bfdb-c023-8a53-2380-628c3ae86086
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/make-site-content-searchable.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: make-site-content-searchable
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/make-site-content-searchable.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: ba1ed45e-2dd3-ca35-0792-673015bf2816
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/make-site-content-searchable.md
 ---
 
-# Enable content on a site to be searchable - SharePoint in Microsoft 365 | Microsoft Learn
+# Enable content on a site to be searchable - SharePoint in Microsoft 365
 
 When users search on a site, results can come from many places such as columns, libraries, and pages. A site owner can change search settings to decide whether content is allowed to appear in search results. Permissions on content also affect whether users are allowed to see the content in search results. A good understanding of how permissions and search settings work can help you ensure that users can see the right documents and sites in the search results.
 

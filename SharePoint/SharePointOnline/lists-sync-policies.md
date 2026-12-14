@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Lists sync policies - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to control Lists sync by using Group Policy objects (GPOs).
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/lists-sync-policies
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 68f9d778-a0fb-19a8-f4be-04c90f2c8d37
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2021-07-02T00:00:00.0000000Z
+ms.date: 2021-07-02T00:00:00Z
 ms.reviewer: andreye
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -22,37 +24,24 @@ ms.localizationpriority: high
 search.appverid:
 - SPO160
 - MET150
-ms.collection:
-- M365-collaboration
-description: Learn how to control Lists sync by using Group Policy objects (GPOs).
-locale: en-us
+ms.collection: M365-collaboration
 document_id: ea355f21-5b38-e118-56eb-9d5e5fc6f38e
 document_version_independent_id: 767521a0-4274-f730-3bb3-cf2dd7787047
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/lists-sync-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: lists-sync-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/lists-sync-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 68f9d778-a0fb-19a8-f4be-04c90f2c8d37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/lists-sync-policies.md
 ---
 
-# Lists sync policies - SharePoint in Microsoft 365 | Microsoft Learn
+# Lists sync policies - SharePoint in Microsoft 365
 
 This article describes the Group Policy objects (GPOs) for Microsoft Lists (and SharePoint lists) that administrators can configure by using Group Policy. Use the registry key information to confirm that a setting is enabled. Lists sync policies are listed under OneDrive because Lists sync gets packaged, installed, and updated through the OneDrive sync app's existing update mechanism. For information about controlling OneDrive sync settings by Group Policy, see [OneDrive policies](/en-us/onedrive/use-group-policy).
 

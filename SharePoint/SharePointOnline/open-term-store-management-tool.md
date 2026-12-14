@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Open the Term Store Management Tool - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to open the Term Store Management Tool from the Site Settings page or the SharePoint admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/open-term-store-management-tool
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 2f84fc5d-bd68-9b89-5c5e-b51b549b92ff
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-05-28T00:00:00.0000000Z
+ms.date: 2024-05-28T00:00:00Z
 ms.reviewer: shrganguly
 ms.author: ruihu
 author: maggierui
@@ -22,37 +25,24 @@ ms.custom: admindeeplinkSPO
 search.appverid:
 - SPO160
 - MET150
-ms.collection:
-- M365-collaboration
-description: Learn how to open the Term Store Management Tool from the Site Settings page or the SharePoint admin center.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: ede0b3b6-c209-a6ed-9374-23a2cc9b010c
 document_version_independent_id: d5f088d4-97f7-ba69-e5f5-5f51a081983e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/open-term-store-management-tool.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: open-term-store-management-tool
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/open-term-store-management-tool.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 2f84fc5d-bd68-9b89-5c5e-b51b549b92ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/open-term-store-management-tool.md
 ---
 
-# Open the Term Store Management Tool - SharePoint in Microsoft 365 | Microsoft Learn
+# Open the Term Store Management Tool - SharePoint in Microsoft 365
 
 If you're a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) and [above](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365, you can access the Term Store Management Tool from the SharePoint admin center.
 

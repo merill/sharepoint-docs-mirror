@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Use Microsoft Purview risk and compliance solutions instead of the older information management and records management features in SharePoint for Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use Microsoft Purview risk and compliance solutions instead of the older information management and records management features in SharePoint for Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/use-microsoft-purview-risk-and-compliance-solutions
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: fe440baf-2417-eb94-f5c5-fa9d56f1853f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: kyrachurney
 author: kyracatwork
 manager: roygles
-ms.date: 2023-10-25T00:00:00.0000000Z
+ms.date: 2023-10-25T00:00:00Z
 audience: Admin
 ms.topic: overview
 ms.service: sharepoint-online
@@ -28,37 +30,24 @@ ms.collection:
 - purview-compliance
 - Tier3
 - M365-sam
-ms.custom:
-- seo-marvel-apr2020
-description: Learn how to use Microsoft Purview risk and compliance solutions instead of the older information management and records management features in SharePoint for Microsoft 365.
-locale: en-us
+ms.custom: seo-marvel-apr2020
 document_id: c343a416-7e4b-6a12-77a8-b31fdf94e4c1
 document_version_independent_id: e4f9bc4e-ae9a-7948-d973-06605340ba8f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/use-microsoft-purview-risk-and-compliance-solutions.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-microsoft-purview-risk-and-compliance-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/use-microsoft-purview-risk-and-compliance-solutions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e2560d35-6f40-44b4-a8f1-a6691f82061d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2e5e1bdc-5c79-4dc1-9c05-485e6e6ae0ce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: fe440baf-2417-eb94-f5c5-fa9d56f1853f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/use-microsoft-purview-risk-and-compliance-solutions.md
 ---
 
-# Use Microsoft Purview risk and compliance solutions instead of the older information management and records management features in SharePoint for Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Use Microsoft Purview risk and compliance solutions instead of the older information management and records management features in SharePoint for Microsoft 365 - SharePoint in Microsoft 365
 
 Important
 

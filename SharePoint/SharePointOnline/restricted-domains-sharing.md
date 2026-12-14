@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Domain restrictions when sharing SharePoint & OneDrive content - SharePoint in Microsoft 365 | Microsoft Learn
+description: Allow sharing only with guests on specific domains, or block sharing with guests on specific domains.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restricted-domains-sharing
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 42b50687-3825-df4e-3ac9-eff4d764addb
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: End User
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -28,35 +30,23 @@ ms.custom:
 - admindeeplinkSPO
 search.appverid: MET150
 ms.assetid: 5d7589cd-0997-4a00-a2ba-2320ec49c4e9
-description: Allow sharing only with guests on specific domains, or block sharing with guests on specific domains.
-locale: en-us
 document_id: f3e6adf5-c322-b7f1-9359-1f9e0723374b
 document_version_independent_id: 0071fb22-d32b-da3f-aec1-60772b341bd0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restricted-domains-sharing.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restricted-domains-sharing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restricted-domains-sharing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 42b50687-3825-df4e-3ac9-eff4d764addb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restricted-domains-sharing.md
 ---
 
-# Domain restrictions when sharing SharePoint & OneDrive content - SharePoint in Microsoft 365 | Microsoft Learn
+# Domain restrictions when sharing SharePoint & OneDrive content - SharePoint in Microsoft 365
 
 To restrict sharing with other organizations, either at the organization level or site level, limit sharing by domain.
 

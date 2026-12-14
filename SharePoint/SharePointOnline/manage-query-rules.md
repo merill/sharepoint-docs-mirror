@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage query rules - SharePoint in Microsoft 365 | Microsoft Learn
+description: Improve search results by creating and managing query rules. Query rules help searches respond to the intent of users.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-query-rules
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f9a92a66-24cc-29fc-55e5-bc145e682d6e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -23,33 +25,24 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 53556bb4-3625-490b-aa89-1223e3d4ce3f
-ms.collection:
-- M365-collaboration
-description: Improve search results by creating and managing query rules. Query rules help searches respond to the intent of users.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 7f082d30-62d1-e099-8307-5ab5c15d410f
 document_version_independent_id: 24906b5f-8745-96f9-0f79-3dc67f1e6720
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-query-rules.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-query-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-query-rules.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: f9a92a66-24cc-29fc-55e5-bc145e682d6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-query-rules.md
 ---
 
-# Manage query rules - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage query rules - SharePoint in Microsoft 365
 
 As a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) or [other administrator](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365, you can improve search results in the classic search experience by creating and managing query rules. Query rules help searches respond to the intent of users.
 

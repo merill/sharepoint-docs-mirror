@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: 'Frequently Asked Questions: Improvements to external sharing in OneDrive and SharePoint - SharePoint in Microsoft 365 | Microsoft Learn'
+description: FAQs for SharePoint admins about SharePoint OTP retirement and Microsoft Entra B2B integration in OneDrive and SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/faqs-odspintegrationwithentrab2b
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b7177057-7f02-45e4-2821-c247b6726ac3
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: FAQs for SharePoint admins about SharePoint OTP retirement and Microsoft Entra B2B integration in OneDrive and SharePoint.
 author: phsristi
 ms.author: phsristi
 ms.service: onedrive
 ms.topic: article
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 manager: mibarret
 ai-usage: ai-assisted
-locale: en-us
 document_id: b3af721d-cb73-cad4-b0c1-6ee3279e7847
 document_version_independent_id: 83e5df3e-9463-28cf-06ab-d8d0f1ecc154
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/faqs-odspintegrationwithentrab2b.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: faqs-odspintegrationwithentrab2b
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/faqs-odspintegrationwithentrab2b.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b7177057-7f02-45e4-2821-c247b6726ac3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/faqs-odspintegrationwithentrab2b.md
 ---
 
-# Frequently Asked Questions: Improvements to external sharing in OneDrive and SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Frequently Asked Questions: Improvements to external sharing in OneDrive and SharePoint - SharePoint in Microsoft 365
 
 1. **Is OTP being retired as a supported authentication method for guests?**
 

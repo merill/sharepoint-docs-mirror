@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Security considerations of allowing custom script - SharePoint in Microsoft 365 | Microsoft Learn
+description: 'Learn about security factors to consider before you allow users to run custom script on SharePoint sites or OneDrive. '
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/security-considerations-of-allowing-custom-script
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e620b7f3-96ea-12ec-54f5-5644f3c55582
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: lucaband
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
-ms.date: 2024-09-23T00:00:00.0000000Z
+ms.date: 2024-09-23T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -28,33 +30,23 @@ search.appverid:
 - BSA160
 - MET150
 ms.assetid: b0420ab0-aff2-4bbc-bf5e-03de9719627c
-description: 'Learn about security factors to consider before you allow users to run custom script on SharePoint sites or OneDrive. '
-locale: en-us
 document_id: 2bdc8c01-4004-138d-87fa-4f02d90ab7b9
 document_version_independent_id: fa05c817-1441-39d3-5cda-103df2a1d0d1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/security-considerations-of-allowing-custom-script.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-considerations-of-allowing-custom-script
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/security-considerations-of-allowing-custom-script.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: e620b7f3-96ea-12ec-54f5-5644f3c55582
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/security-considerations-of-allowing-custom-script.md
 ---
 
-# Security considerations of allowing custom script - SharePoint in Microsoft 365 | Microsoft Learn
+# Security considerations of allowing custom script - SharePoint in Microsoft 365
 
 Allowing users to customize sites and pages in SharePoint by inserting script can give them the flexibility to address different needs in your organization. However, you should be aware of the security implications of custom script.
 

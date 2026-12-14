@@ -1,13 +1,15 @@
 ---
-layout: Conceptual
 title: Microsoft 365 SharePoint Data Deletion - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how data deletion works in SharePoint, such as where deleted content is stored and for how long.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-data-deletion
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f5f5dcef-84c8-33cc-eca1-646213bc5173
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Learn how data deletion works in SharePoint, such as where deleted content is stored and for how long.
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
@@ -15,40 +17,31 @@ ms.reviewer: danielgluck
 audience: ITPro
 ms.topic: overview
 ms.service: sharepoint-online
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - MS-Compliance
 - MS-Compliance-Assurance
 - MCAT
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-ms.date: 2026-08-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-28T00:00:00Z
 document_id: 12de3d9c-cb30-d359-a00b-3e0d2f0503e3
 document_version_independent_id: 8b2aa1fe-827e-b805-fa2b-97f79d2ef7dc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-data-deletion.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-data-deletion
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-data-deletion.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: f5f5dcef-84c8-33cc-eca1-646213bc5173
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-data-deletion.md
 ---
 
-# Microsoft 365 SharePoint Data Deletion - SharePoint in Microsoft 365 | Microsoft Learn
+# Microsoft 365 SharePoint Data Deletion - SharePoint in Microsoft 365
 
 SharePoint stores objects as abstracted code within application databases. When a user uploads a file to SharePoint, SharePoint disassembles the file and translates it into application code. SharePoint stores the code in multiple tables across multiple databases. In SharePoint, all content that a customer uploads is broken into chunks, encrypted (potentially with multiple AES 256-bit keys), and distributed across the datacenter. For specific details about the chunking and encryption process, see [Encryption in the Microsoft Cloud](/en-us/microsoft-365/compliance/office-365-encryption-in-the-microsoft-cloud-overview).
 

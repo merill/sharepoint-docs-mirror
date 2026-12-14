@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Get ready for Microsoft Copilot with SharePoint Advanced Management - SharePoint in Microsoft 365 | Microsoft Learn
+description: Prepare for Microsoft Copilot with SharePoint Advanced Management to reduce oversharing, govern access, and manage lifecycle—start improving readiness now.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 9f91a504-61b0-ae0b-5453-aee6499d516a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-16T00:00:00.0000000Z
+ms.date: 2026-07-16T00:00:00Z
 ms.update-cycle: 180-days
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: microsoft-365-copilot
 ms.collection:
@@ -25,38 +27,25 @@ ms.collection:
 - Tier2
 - trust-pod
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Prepare for Microsoft Copilot with SharePoint Advanced Management to reduce oversharing, govern access, and manage lifecycle—start improving readiness now.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: 830827f2-61de-eed1-823d-60ed9c4dd5bc
 document_version_independent_id: 3dbd4ce2-9f86-67af-8e81-2a61a19a6912
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/get-ready-copilot-sharepoint-advanced-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-ready-copilot-sharepoint-advanced-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/get-ready-copilot-sharepoint-advanced-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 9f91a504-61b0-ae0b-5453-aee6499d516a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/get-ready-copilot-sharepoint-advanced-management.md
 ---
 
-# Get ready for Microsoft Copilot with SharePoint Advanced Management - SharePoint in Microsoft 365 | Microsoft Learn
+# Get ready for Microsoft Copilot with SharePoint Advanced Management - SharePoint in Microsoft 365
 
 Microsoft Copilot and agents work best for your organization when your content is up to date and well governed. Copilot and agents retrieve data from Microsoft Graph and respect existing permissions, sharing settings, and policies.
 

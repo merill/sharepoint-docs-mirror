@@ -1,58 +1,47 @@
 ---
-layout: Conceptual
 title: Set up the SharePoint in Teams experience in a specific language - SharePoint in Microsoft 365 | Microsoft Learn
+description: Set up the SharePoint app in Teams experience in a specific language
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-language
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 0becbb08-fb86-dbf1-cc75-378ada911950
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-06T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-10-06T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: install-set-up-deploy
 ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.localizationpriority: high
-ms.collection:
-- Strat_SP_modern
+ms.collection: Strat_SP_modern
 search.appverid:
 - SPO160
 - MET150
-description: Set up the SharePoint app in Teams experience in a specific language
-locale: en-us
 document_id: c2cee890-7e24-f4d9-f543-8df0aeffa50c
 document_version_independent_id: e05ec0e5-8eea-fa72-60ec-d76654f33125
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-language.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/sharepoint-app-in-teams-language
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-language.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0becbb08-fb86-dbf1-cc75-378ada911950
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-language.md
 ---
 
-# Set up the SharePoint in Teams experience in a specific language - SharePoint in Microsoft 365 | Microsoft Learn
+# Set up the SharePoint in Teams experience in a specific language - SharePoint in Microsoft 365
 
 The SharePoint app in Teams experience is available in most major languages used in Microsoft 365. Use this article to learn more about how to create and deploy the SharePoint app in Teams experience in a specific language, other than your organization’s default language.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Overview of how to plan, build, and launch the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+description: Overview for how to plan, build, and launch the SharePoint app in Teams for your organization
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-setup-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 046352e4-0cbd-e3ca-699d-3aaef0621548
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-03T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-03T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,27 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Overview for how to plan, build, and launch the SharePoint app in Teams for your organization
-locale: en-us
 document_id: 66d5a2ac-48c6-b1df-75c9-ab72f173a12a
 document_version_independent_id: 2d992504-c597-15ed-93f8-152d470a95da
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-setup-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/sharepoint-app-in-teams-setup-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-setup-overview.md
-platformId: 046352e4-0cbd-e3ca-699d-3aaef0621548
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-setup-overview.md
 ---
 
-# Overview of how to plan, build, and launch the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+# Overview of how to plan, build, and launch the SharePoint app in Teams - SharePoint in Microsoft 365
 
 The SharePoint app in Teams helps engage and empower different user groups like frontline workers and information workers across your organization. It helps keep them updated on news, announcements, and provides access to important resources from a desktop, mobile, or tablet device. Once established, end users can access these resources and information from within Microsoft Teams desktop, mobile, and web.
 

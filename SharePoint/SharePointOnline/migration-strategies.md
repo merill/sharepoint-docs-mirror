@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Migration strategies for moving to Microsoft Purview risk and compliance solutions from older information management and records management for SharePoint for Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article explains how to plan your migration, understand the modern solution, and decide which modern solution to use.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/migration-strategies
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: fe412891-98e1-d253-91d3-57d3d1ac9ad7
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: kyrachurney
 author: kyracatwork
 manager: roygles
-ms.date: 2025-01-29T00:00:00.0000000Z
+ms.date: 2025-01-29T00:00:00Z
 audience: Admin
 ms.topic: overview
 ms.service: sharepoint-online
@@ -27,37 +29,24 @@ ms.assetid: 63a0b501-ba59-44b7-a35c-999f3be057b2
 ms.collection:
 - purview-compliance
 - Tier3
-ms.custom:
-- seo-marvel-apr2020
-description: This article explains how to plan your migration, understand the modern solution, and decide which modern solution to use.
-locale: en-us
+ms.custom: seo-marvel-apr2020
 document_id: 0e5bc573-0d64-c3b8-a4bb-39debf82889f
 document_version_independent_id: 1fe5cbc4-70ab-f362-5cf7-c53c6c13a94b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/migration-strategies.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: migration-strategies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/migration-strategies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: fe412891-98e1-d253-91d3-57d3d1ac9ad7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/migration-strategies.md
 ---
 
-# Migration strategies for moving to Microsoft Purview risk and compliance solutions from older information management and records management for SharePoint for Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Migration strategies for moving to Microsoft Purview risk and compliance solutions from older information management and records management for SharePoint for Microsoft 365 - SharePoint in Microsoft 365
 
 Before you begin, it's important to plan your migration. You might need to interact with multiple stakeholders within your organization depending on the use case. It's important for you to carefully design your migration strategy. We've provided a few examples to help guide your next steps.
 

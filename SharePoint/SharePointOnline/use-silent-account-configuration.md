@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Silently configure user accounts - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how IT admins can enable silent account configuration when deploying the OneDrive sync app in an enterprise.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/use-silent-account-configuration
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 8aee4b54-e0b4-b13c-2dbf-3b4b4bf5933e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-05T00:00:00.0000000Z
+ms.date: 2025-04-05T00:00:00Z
 ms.reviewer: wsproule
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: ITPro
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -28,35 +30,23 @@ ms.assetid: 64aa1f56-d7f6-4500-a408-1fde8fe6db36
 ms.custom:
 - seo-marvel-apr2020
 - onedrive-toc
-description: Learn how IT admins can enable silent account configuration when deploying the OneDrive sync app in an enterprise.
-locale: en-us
 document_id: 17aec87c-a56c-91c0-b2d5-5f9f11322c1e
 document_version_independent_id: 439abe40-cdab-e480-0df9-30aa183ef521
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/use-silent-account-configuration.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-silent-account-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/use-silent-account-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 8aee4b54-e0b4-b13c-2dbf-3b4b4bf5933e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/use-silent-account-configuration.md
 ---
 
-# Silently configure user accounts - SharePoint in Microsoft 365 | Microsoft Learn
+# Silently configure user accounts - SharePoint in Microsoft 365
 
 This article is for IT admins who would like to silently configure user accounts when deploying the new OneDrive sync app (OneDrive.exe) to managed Windows computers in their enterprise. This feature works for computers that are joined to Microsoft Entra ID.
 

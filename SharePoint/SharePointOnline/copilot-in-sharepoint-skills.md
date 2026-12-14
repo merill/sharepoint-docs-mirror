@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Extend Copilot in SharePoint with skills - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create and use skills to extend Copilot in SharePoint with repeatable, multi-step workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-skills
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: c12aaf4c-7fc5-7e7b-8d12-3b9d7c256f8e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.update-cycle: 180-days
 ms.author: akashravi
 author: joekomban
 manager: corywink
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -22,35 +24,24 @@ ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365copilot
-search.appverid:
-- MET150
-description: Learn how to create and use skills to extend Copilot in SharePoint with repeatable, multi-step workflows.
-locale: en-us
+search.appverid: MET150
 document_id: f0b85caa-c634-5a16-d7f3-f56be1616dee
 document_version_independent_id: e3bb41a1-294e-4e3a-fcc0-9b5cb89128d2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/copilot-in-sharepoint-skills.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-sharepoint-skills
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/copilot-in-sharepoint-skills.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: c12aaf4c-7fc5-7e7b-8d12-3b9d7c256f8e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/copilot-in-sharepoint-skills.md
 ---
 
-# Extend Copilot in SharePoint with skills - SharePoint in Microsoft 365 | Microsoft Learn
+# Extend Copilot in SharePoint with skills - SharePoint in Microsoft 365
 
 Skills extend Copilot in SharePoint by turning a repeatable, multistep workflow into a reusable asset. Skills can support an individual's way of working or a shared process on a SharePoint site.
 

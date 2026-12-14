@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Intro to file collaboration in Microsoft 365, powered by SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about file collaboration in Microsoft 365, powered by SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/intro-to-file-collaboration
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: c118432a-42f1-2978-385a-129f1c5a4234
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-05-13T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2025-05-13T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -30,35 +32,23 @@ search.appverid:
 - BSA160
 - GSP150
 - MET150
-description: Learn about file collaboration in Microsoft 365, powered by SharePoint.
-locale: en-us
 document_id: 0bfac5d0-d4b5-fe62-66bb-34dc24f7c692
 document_version_independent_id: 954116d0-fc5a-6c13-0c24-cc7906b65157
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/intro-to-file-collaboration.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intro-to-file-collaboration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/intro-to-file-collaboration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c118432a-42f1-2978-385a-129f1c5a4234
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/intro-to-file-collaboration.md
 ---
 
-# Intro to file collaboration in Microsoft 365, powered by SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Intro to file collaboration in Microsoft 365, powered by SharePoint - SharePoint in Microsoft 365
 
 Are you getting the most out of file collaboration in Microsoft 365, or are your users still storing files locally or on network file shares and sending them around in email? Maybe you're paying for another cloud storage service and not taking advantage of the space you get with your Microsoft 365 subscription. This article describes the benefits and key features of file collaboration in Microsoft 365. It also covers the steps to plan for and adopt Microsoft 365 file collaboration in your organization.
 

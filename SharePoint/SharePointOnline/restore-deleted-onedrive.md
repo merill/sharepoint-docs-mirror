@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Restore a deleted OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to restore a deleted user's OneDrive when the deleted user no longer appears in the Microsoft 365 admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restore-deleted-onedrive
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 21dea730-8e26-14e6-18c3-f292b8e06277
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-02-07T00:00:00.0000000Z
+ms.date: 2025-02-07T00:00:00Z
 ms.reviewer: jmcdowe
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -29,35 +31,23 @@ search.appverid:
 - ODB160
 - MET150
 ms.assetid: e487f40d-5321-46a8-9504-92b600b65cb9
-description: Learn how to restore a deleted user's OneDrive when the deleted user no longer appears in the Microsoft 365 admin center.
-locale: en-us
 document_id: 42531982-8c57-550c-e108-f72992368510
 document_version_independent_id: 5c90f1d2-e171-a242-737d-9f3113f12eb2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restore-deleted-onedrive.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restore-deleted-onedrive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restore-deleted-onedrive.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 21dea730-8e26-14e6-18c3-f292b8e06277
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restore-deleted-onedrive.md
 ---
 
-# Restore a deleted OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Restore a deleted OneDrive - SharePoint in Microsoft 365
 
 When you delete a user in the Microsoft 365 admin center (or when a user is removed through Active Directory synchronization), the user's OneDrive is retained for the number of days you specify in the [SharePoint admin center](https://go.microsoft.com/fwlink/?linkid=2185219). (For info, see [Set the default file retention for deleted OneDrive users](set-retention).) The default is 30 days. During this time, other users can still access shared content. At the end of the time period, the OneDrive remains in a deleted state for 93 days and can only be restored by a SharePoint Administrator.
 

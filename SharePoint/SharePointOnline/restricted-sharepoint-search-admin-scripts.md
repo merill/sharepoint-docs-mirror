@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Restricted SharePoint Search Admin PowerShell Scripts - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use PowerShell scripts as a SharePoint Administrator or higher in Microsoft 365 to get current mode of Restricted SharePoint Search, enable/disable Restricted SharePoint search, add to or remove from the allowed list, and get the list of current sites in the allowed list.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restricted-sharepoint-search-admin-scripts
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: c2e6fd00-c32e-150b-5c53-8bc010eaa7b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ms.update-cycle: 180-days
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
@@ -26,33 +29,23 @@ ms.collection:
 - magic-ai-copilot
 - trust-pod
 - M365-sam
-description: Learn how to use PowerShell scripts as a SharePoint Administrator or higher in Microsoft 365 to get current mode of Restricted SharePoint Search, enable/disable Restricted SharePoint search, add to or remove from the allowed list, and get the list of current sites in the allowed list.
-locale: en-us
 document_id: e27389f2-43cf-c7c1-7cd3-dfd2d4f2a4da
 document_version_independent_id: 173dfe6a-75b6-134d-e8e5-f96228d1ecc9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restricted-sharepoint-search-admin-scripts.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restricted-sharepoint-search-admin-scripts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restricted-sharepoint-search-admin-scripts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: c2e6fd00-c32e-150b-5c53-8bc010eaa7b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restricted-sharepoint-search-admin-scripts.md
 ---
 
-# Restricted SharePoint Search Admin PowerShell Scripts - SharePoint in Microsoft 365 | Microsoft Learn
+# Restricted SharePoint Search Admin PowerShell Scripts - SharePoint in Microsoft 365
 
 Important
 

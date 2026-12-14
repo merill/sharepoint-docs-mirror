@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Hide the OneDrive and SharePoint app tiles - SharePoint in Microsoft 365 | Microsoft Learn
+description: See how to show or hide links to Sites or OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/hide-app-tiles-on-app-launcher
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 62d2e67c-f792-80f8-5f37-6ca71eb1605d
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
+ms.date: 2018-07-11T00:00:00Z
 ms.reviewer: trgreen
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.custom:
 - SimpleTA
@@ -34,35 +36,23 @@ search.appverid:
 - BSA160
 - GSP150
 ms.assetid: d5e8dc9a-73f8-45e4-93b4-8e55b546a5af
-description: See how to show or hide links to Sites or OneDrive.
-locale: en-us
 document_id: 96de5069-51dc-3934-ec44-cae3ab121476
 document_version_independent_id: 21955afd-18c1-20f0-061f-f552f71fbfc1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/hide-app-tiles-on-app-launcher.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hide-app-tiles-on-app-launcher
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/hide-app-tiles-on-app-launcher.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 62d2e67c-f792-80f8-5f37-6ca71eb1605d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/hide-app-tiles-on-app-launcher.md
 ---
 
-# Hide the OneDrive and SharePoint app tiles - SharePoint in Microsoft 365 | Microsoft Learn
+# Hide the OneDrive and SharePoint app tiles - SharePoint in Microsoft 365
 
 By default, the OneDrive and SharePoint app tiles appear in the app launcher and on the Microsoft 365 admin center. If your subscription doesn't include one of these services, or if you don't want users using one of them, you can hide the app tile for it.
 

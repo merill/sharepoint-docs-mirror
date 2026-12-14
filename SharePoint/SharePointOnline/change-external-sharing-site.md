@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Change the sharing settings for a site - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how Global and SharePoint Administrators can change site-level sharing settings.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/change-external-sharing-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: eea975cc-5ef0-bfcc-f51e-5427d4bbcb82
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -30,35 +32,23 @@ search.appverid:
 - MET150
 ms.assetid: 6288296a-b6b7-4ea4-b4ed-c297bf833e30
 customer-intent: As a SharePoint Administrator, I want to change the external sharing settings for a specific site so that I can control collaboration with people outside my organization.
-description: Learn how Global and SharePoint Administrators can change site-level sharing settings.
-locale: en-us
 document_id: 3106844b-caae-38c5-3c88-fb17a9d67536
 document_version_independent_id: 3e88e60e-24a3-cd83-9bfc-8bc3037a86ce
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/change-external-sharing-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: change-external-sharing-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/change-external-sharing-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: eea975cc-5ef0-bfcc-f51e-5427d4bbcb82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/change-external-sharing-site.md
 ---
 
-# Change the sharing settings for a site - SharePoint in Microsoft 365 | Microsoft Learn
+# Change the sharing settings for a site - SharePoint in Microsoft 365
 
 You must be at least a [SharePoint Administrator](sharepoint-admin-role) in Microsoft 365 to change the sharing settings for a site. Site owners can't change these settings.
 

@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Prerequisites for SharePoint Advanced Management - SharePoint in Microsoft 365 | Microsoft Learn
+description: Understand the prerequisites for SharePoint Advanced Management, including licensing and PowerShell requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-advanced-management-prerequisites
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 0162f877-e36b-28c3-560c-e13183950845
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: false
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: daminasy
 ms.author: deniseb
@@ -15,8 +18,7 @@ author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As an IT admin, I want to understand how prerequisites for SharePoint Advanced Management.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.localizationpriority: medium
@@ -25,33 +27,24 @@ ms.collection:
 - Tier2
 - M365-sam
 - M365-collaboration
-search.appverid:
-- MET150
-description: Understand the prerequisites for SharePoint Advanced Management, including licensing and PowerShell requirements.
-locale: en-us
+search.appverid: MET150
 document_id: 8bd493c8-731e-272f-7f6b-4678978a7d47
 document_version_independent_id: da549774-0c71-e4fa-aa79-52138cfa5a99
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-advanced-management-prerequisites.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-advanced-management-prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-advanced-management-prerequisites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 0162f877-e36b-28c3-560c-e13183950845
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-advanced-management-prerequisites.md
 ---
 
-# Prerequisites for SharePoint Advanced Management - SharePoint in Microsoft 365 | Microsoft Learn
+# Prerequisites for SharePoint Advanced Management - SharePoint in Microsoft 365
 
 To use SharePoint Advanced Management capabilities, make sure your organization meets specific licensing, role, and setup requirements. SharePoint Advanced Management helps your organization strengthen how you observe content and permissions, govern access and lifecycle policies, and secure your environment against risks like oversharing, especially in environments using Microsoft Copilot.
 

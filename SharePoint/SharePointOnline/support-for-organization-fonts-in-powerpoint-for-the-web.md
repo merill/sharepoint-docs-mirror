@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Support for organization fonts in PowerPoint and Word - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to add organization fonts to the SharePoint as Organization Asset Libraries.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/support-for-organization-fonts-in-powerpoint-for-the-web
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 6c7e2c2b-2233-f005-479f-42e1cee6e48f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2024-06-24T00:00:00.0000000Z
+ms.date: 2024-06-24T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -23,31 +25,23 @@ ms.localizationpriority: medium
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to add organization fonts to the SharePoint as Organization Asset Libraries.
-locale: en-us
 document_id: 4f7a81f0-e811-3420-5270-16bc0eb21baf
 document_version_independent_id: 8012480a-b73b-21b1-7212-911064182582
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/support-for-organization-fonts-in-powerpoint-for-the-web.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: support-for-organization-fonts-in-powerpoint-for-the-web
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/support-for-organization-fonts-in-powerpoint-for-the-web.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 6c7e2c2b-2233-f005-479f-42e1cee6e48f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/support-for-organization-fonts-in-powerpoint-for-the-web.md
 ---
 
-# Support for organization fonts in PowerPoint and Word - SharePoint in Microsoft 365 | Microsoft Learn
+# Support for organization fonts in PowerPoint and Word - SharePoint in Microsoft 365
 
 Organization fonts allow customers to create a brand for their organizations and encourage consistency in documents and presentations. Earlier, organization users could only see and use organization fonts when they were installed locally on their desktops. Now, customers with E3 or E5 licenses can take advantage of Organization Font Support in PowerPoint for the web to edit and display their fonts. When you upload your font as a SharePoint Organization Asset Library (OAL), you'll see that your organization font now renders properly on PowerPoint and Word.
 

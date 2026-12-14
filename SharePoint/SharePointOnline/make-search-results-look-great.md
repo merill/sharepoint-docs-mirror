@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Make the search results look great - SharePoint in Microsoft 365 | Microsoft Learn
+description: Presenting the search results the right way makes content easier to find. Learn how you can use the search web parts in SharePoint to help users find what they're looking for.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/make-search-results-look-great
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 91c18f81-b012-3b90-c952-d0ba47fa433c
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -24,33 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: ae5186e7-ba4a-485b-95c3-a69be0377f12
-description: Presenting the search results the right way makes content easier to find. Learn how you can use the search web parts in SharePoint to help users find what they're looking for.
-locale: en-us
 document_id: 366c691a-ad94-f998-2cf3-1bff5415b9e5
 document_version_independent_id: 19688b3c-8f9a-2d6a-073d-e2e5b00300b2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/make-search-results-look-great.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: make-search-results-look-great
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/make-search-results-look-great.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 91c18f81-b012-3b90-c952-d0ba47fa433c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/make-search-results-look-great.md
 ---
 
-# Make the search results look great - SharePoint in Microsoft 365 | Microsoft Learn
+# Make the search results look great - SharePoint in Microsoft 365
 
 Presenting the search results the right way makes content easier to find for users.
 

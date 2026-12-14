@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Plan file sync for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to plan file sync for SharePoint and OneDrive in your organization
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/plan-file-sync
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 56fb5b03-bd13-5446-d36f-a005b999cc5b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-08-19T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-08-19T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -18,37 +21,26 @@ ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: sync
 ms.localizationpriority: medium
-ms.collection:
-- essentials-get-started
+ms.collection: essentials-get-started
 ms.custom: intro-get-started
 search.appverid: MET150
-description: Learn how to plan file sync for SharePoint and OneDrive in your organization
-locale: en-us
 document_id: cdc01309-66a6-5902-c640-d0ff8a2652f4
 document_version_independent_id: d94d377a-d25d-87f8-ddd5-4a5d40212fae
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/plan-file-sync.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-file-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/plan-file-sync.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 56fb5b03-bd13-5446-d36f-a005b999cc5b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/plan-file-sync.md
 ---
 
-# Plan file sync for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan file sync for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365
 
 Even though users can upload, download, and interact with SharePoint and OneDrive files from a web browser, the ideal experience comes with the OneDrive sync app for Windows and Mac, and the iOS and Android mobile apps.
 

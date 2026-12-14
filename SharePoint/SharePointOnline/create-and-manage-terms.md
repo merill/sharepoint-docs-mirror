@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Create and manage terms in a term set - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use the SharePoint Term Store Management Tool to create and edit terms in a term store for managed metadata.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/create-and-manage-terms
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: eaa35092-442c-6285-0918-c93089e2e41b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-05-28T00:00:00.0000000Z
+ms.date: 2024-05-28T00:00:00Z
 ms.reviewer: shrganguly
 ms.author: ruihu
 author: maggierui
@@ -18,40 +21,29 @@ ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.custom: admindeeplinkSPO
 search.appverid:
 - SPO160
 - MET150
 ms.assetid: 549070a7-41c2-4210-9e9c-5fad22bd8748
-description: Learn how to use the SharePoint Term Store Management Tool to create and edit terms in a term store for managed metadata.
-locale: en-us
 document_id: c38c3945-28eb-8953-4b3f-3d6861434ad3
 document_version_independent_id: 110fe1c2-1267-a493-544d-01667fcda8b9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/create-and-manage-terms.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-and-manage-terms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/create-and-manage-terms.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: eaa35092-442c-6285-0918-c93089e2e41b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/create-and-manage-terms.md
 ---
 
-# Create and manage terms in a term set - SharePoint in Microsoft 365 | Microsoft Learn
+# Create and manage terms in a term set - SharePoint in Microsoft 365
 
 To create and manage terms, you must be a contributor, a group manager, or a term store admin. (If you have many terms that you want to add, consider [importing them](https://support.office.com/article/168fbc86-7fce-4288-9a1f-b83fc3921c18).)
 

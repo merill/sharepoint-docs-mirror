@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: IT Admins - Use OneDrive policies to control sync settings - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how admins can use OneDrive policies to configure the OneDrive sync app settings by using Group Policy.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/use-group-policy
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 81a9227c-615b-4ec7-724d-45489b99fdb3
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-09-29T00:00:00.0000000Z
+ms.date: 2026-09-29T00:00:00Z
 ms.reviewer: prbalasu
 ms.author: cagreen
 author: cartergreen
 manager: gacarini
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -33,34 +35,24 @@ search.appverid:
 - ODB150
 - MET150
 ms.assetid: 0ecb2cf5-8882-42b3-a6e9-be6bda30899c
-description: Learn how admins can use OneDrive policies to configure the OneDrive sync app settings by using Group Policy.
 ai-usage: ai-assisted
-locale: en-us
 document_id: 34f99f40-4400-1726-ad6b-a285d8cb8b9f
 document_version_independent_id: 49f1c421-03b0-480d-1d82-d8ccdf664bd3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/use-group-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-group-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/use-group-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 81a9227c-615b-4ec7-724d-45489b99fdb3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/use-group-policy.md
 ---
 
-# IT Admins - Use OneDrive policies to control sync settings - SharePoint in Microsoft 365 | Microsoft Learn
+# IT Admins - Use OneDrive policies to control sync settings - SharePoint in Microsoft 365
 
 This article describes the OneDrive Group Policy objects (GPOs) that administrators can configure by using Group Policy or by using [administrative templates in Microsoft Intune](configure-sync-intune). You can use the registry key information in this article to confirm that a setting is enabled.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Plan and implement SharePoint site navigation - SharePoint in Microsoft 365 | Microsoft Learn
+description: Use the guidance in this document to help you create the right navigation for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/plan-navigation-modern-experience
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 54751481-026d-c54f-d4fa-96b6c43f3c15
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -26,38 +28,27 @@ ms.collection:
 - enabler-strategic
 - m365initiative-spsites
 - highpri
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 search.appverid:
 - SPO160
 - MET150
-description: Use the guidance in this document to help you create the right navigation for your organization.
-locale: en-us
 document_id: e8576791-f019-67e1-3d31-fccefd6a165b
 document_version_independent_id: 4844c3bf-70cd-e5f4-2380-59db5ad32ae5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/plan-navigation-modern-experience.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-navigation-modern-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/plan-navigation-modern-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 54751481-026d-c54f-d4fa-96b6c43f3c15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/plan-navigation-modern-experience.md
 ---
 
-# Plan and implement SharePoint site navigation - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan and implement SharePoint site navigation - SharePoint in Microsoft 365
 
 The fundamental principles and practices for site and page navigation apply to classic and modern SharePoint architectures. However, your options for implementing navigation differ based on the framework for your sites and intranet. For example, the default navigation experiences available in classic SharePoint site hierarchies - sites with subsites - aren't available in the modern experience.
 

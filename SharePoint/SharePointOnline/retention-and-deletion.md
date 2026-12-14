@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: OneDrive retention and deletion - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn what happens to a user's OneDrive when the user's Microsoft 365 account for the organization is deleted.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: a3321a7f-3401-f6f6-ee75-1801c13a9f2d
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-02T00:00:00.0000000Z
+ms.date: 2026-06-02T00:00:00Z
 ms.reviewer: kapadma
 ms.author: salarson
 author: salarson
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -26,35 +28,27 @@ search.appverid:
 - ODB160
 - MET150
 ms.assetid: ef883c48-332c-42f5-8aea-f0e2366c15f9
-description: Learn what happens to a user's OneDrive when the user's Microsoft 365 account for the organization is deleted.
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkSPO
 - onedrive-toc
-locale: en-us
 document_id: 330f0ccf-dad3-a11e-f5b8-050c149e6148
 document_version_independent_id: 6323126b-d8b2-3eab-98c6-dfa570bec23c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/retention-and-deletion.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: retention-and-deletion
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/retention-and-deletion.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: a3321a7f-3401-f6f6-ee75-1801c13a9f2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/retention-and-deletion.md
 ---
 
-# OneDrive retention and deletion - SharePoint in Microsoft 365 | Microsoft Learn
+# OneDrive retention and deletion - SharePoint in Microsoft 365
 
 This article describes how you can manage a user's OneDrive when you delete the user's Microsoft 365 account for your organization, and what steps happen automatically.
 

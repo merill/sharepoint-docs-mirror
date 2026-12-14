@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: View search usage reports in modern sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how you can view search usage reports in modern sites.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/view-search-usage-reports-modern-sites
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: bd64ff19-a098-2e29-7f67-e7dc280691d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: Lovina-Saldanha
 manager: dansimp
-ms.date: 2021-06-27T00:00:00.0000000Z
+ms.date: 2021-06-27T00:00:00Z
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -24,34 +26,26 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 479cfd6b-900b-46aa-b497-c13787771d3f
-description: Learn how you can view search usage reports in modern sites.
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkSPO
-locale: en-us
 document_id: 1ada8124-63bd-7532-3cc6-28eb2c9dbc45
 document_version_independent_id: 1533d7e3-0127-2008-b567-bad28c67727c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/view-search-usage-reports-modern-sites.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: view-search-usage-reports-modern-sites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/view-search-usage-reports-modern-sites.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: bd64ff19-a098-2e29-7f67-e7dc280691d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/view-search-usage-reports-modern-sites.md
 ---
 
-# View search usage reports in modern sites - SharePoint in Microsoft 365 | Microsoft Learn
+# View search usage reports in modern sites - SharePoint in Microsoft 365
 
 If you're a SharePoint Administrator in your organization, you're probably asked questions about search usage, such as:
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Change how search results look by using result types and display templates - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how result types and display templates help users quickly distinguish between different types of search results in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/use-result-types-and-display-templates
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 8cd9b397-b166-15b9-69e3-c3f17ff6c6e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2018-04-05T00:00:00.0000000Z
+ms.date: 2018-04-05T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.collection: M365-collaboration
@@ -23,31 +25,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 0fc83eeb-28c8-4f65-afe3-0ee515296a9d
-description: Learn how result types and display templates help users quickly distinguish between different types of search results in SharePoint.
-locale: en-us
 document_id: 55be1fa6-d7e0-7ce7-bb0e-b68e6d7597db
 document_version_independent_id: 6740381f-cfd1-3c64-59c4-2eb60b12dd3b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/use-result-types-and-display-templates.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-result-types-and-display-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/use-result-types-and-display-templates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 8cd9b397-b166-15b9-69e3-c3f17ff6c6e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/use-result-types-and-display-templates.md
 ---
 
-# Change how search results look by using result types and display templates - SharePoint in Microsoft 365 | Microsoft Learn
+# Change how search results look by using result types and display templates - SharePoint in Microsoft 365
 
 To help users quickly distinguish between different types of results when they search for something in the classic search experience, we use *result types* and *display templates*. Important information is shown directly in the search results, so that users don't have to click on each result to see if they've found what they're looking for.
 

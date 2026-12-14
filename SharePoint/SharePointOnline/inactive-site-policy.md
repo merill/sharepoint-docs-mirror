@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Manage inactive sites using inactive site policies - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to manage inactive SharePoint sites using inactive site policies at scale and automate compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/inactive-site-policy
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 800da133-d084-851c-2139-16605b36580b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-08-19T00:00:00.0000000Z
+ms.date: 2026-08-19T00:00:00Z
 ms.reviewer: nvasudevan
 manager: dansimp
 ms.author: deniseb
 author: denisebmsft
 audience: Admin
 customer-intent: As a SharePoint admin, I want to ensure all inactive sites are properly managed so that resources are optimized.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.localizationpriority: medium
@@ -25,34 +27,24 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - essentials-manage
-search.appverid: 
-description: Learn how to manage inactive SharePoint sites using inactive site policies at scale and automate compliance.
-locale: en-us
+search.appverid: ''
 document_id: 74e1c8e0-a61f-6b27-cf4f-226cacef6529
 document_version_independent_id: 7bc82dc2-9098-8305-ec7f-0a7cd513b311
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/inactive-site-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: inactive-site-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/inactive-site-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 800da133-d084-851c-2139-16605b36580b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/inactive-site-policy.md
 ---
 
-# Manage inactive sites using inactive site policies - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage inactive sites using inactive site policies - SharePoint in Microsoft 365
 
 Inactive site policies help you identify SharePoint sites that aren't active for a specified period of time. Use these policies to notify site owners or site administrators, request confirmation that a site is still needed, and take enforcement actions when no response is received. You can configure an inactive sites policy in the SharePoint admin center.
 

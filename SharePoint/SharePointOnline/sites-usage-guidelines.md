@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Create guidelines for site usage - SharePoint in Microsoft 365 | Microsoft Learn
+description: Checklist to help guide users to create their SharePoint site usage guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sites-usage-guidelines
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 39087d68-57ae-dd33-586b-c6c691f841a3
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
-description: Checklist to help guide users to create their SharePoint site usage guidance.
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 author: maggierui
 manager: jtremper
 audience: admin
-ms.assetid: 
+ms.assetid: ''
 ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.collection: M365-collaboration
 ms.tgt_pltfrm: na
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.author: ruihu
 ms.localizationpriority: low
-locale: en-us
 document_id: f56a7c7c-1b7d-dd7a-684e-df2cdf991582
 document_version_independent_id: 7bb3885c-77bc-fee9-a705-b3054d31bf0a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sites-usage-guidelines.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sites-usage-guidelines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sites-usage-guidelines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 39087d68-57ae-dd33-586b-c6c691f841a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sites-usage-guidelines.md
 ---
 
-# Create guidelines for site usage - SharePoint in Microsoft 365 | Microsoft Learn
+# Create guidelines for site usage - SharePoint in Microsoft 365
 
 Using the following steps as a template, create your own custom guidance for SharePoint site owners on how sites are set up and managed in your organization. Each section provides guidance about what to include, sample text to help you get started, and links to resources to learn more about each area.
 

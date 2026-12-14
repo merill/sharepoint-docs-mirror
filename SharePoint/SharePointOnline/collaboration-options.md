@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Plan sharing and collaboration options in SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Plan the sharing and collaboration options that you want to implement as part of rolling out SharePoint and OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/collaboration-options
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: c688d4a9-2d54-434b-f1f2-e81d8e6dba32
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2022-06-10T00:00:00.0000000Z
+ms.date: 2022-06-10T00:00:00Z
 ms.reviewer: srice
 ms.author: ruihu
 author: maggierui
@@ -18,38 +21,26 @@ ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.collection: 
+ms.collection: ''
 ms.custom: intro-get-started
 search.appverid: MET150
-description: Plan the sharing and collaboration options that you want to implement as part of rolling out SharePoint and OneDrive.
-locale: en-us
 document_id: ea40ff0e-ab00-c876-0945-16890824c3e0
 document_version_independent_id: 6a4b60ab-eb93-b215-e6cd-b97ba33e0e10
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/collaboration-options.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/collaboration-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: c688d4a9-2d54-434b-f1f2-e81d8e6dba32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/collaboration-options.md
 ---
 
-# Plan sharing and collaboration options in SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan sharing and collaboration options in SharePoint and OneDrive - SharePoint in Microsoft 365
 
 SharePoint and OneDrive provide a platform for collaboration through file and folder storage and sharing.
 

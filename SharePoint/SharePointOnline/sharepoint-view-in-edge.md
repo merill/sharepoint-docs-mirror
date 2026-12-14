@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: View SharePoint files with File Explorer in Microsoft Edge - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about SharePoint view in File Explorer for Microsoft Edge.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-view-in-edge
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: df5da76b-0bc2-0726-1ee2-ab7c20694804
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-11-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-11-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -22,42 +24,29 @@ ms.localizationpriority: medium
 ms.collection:
 - Strat_SP_admin
 - M365-collaboration
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 search.appverid:
 - SPO160
 - BSA160
 - GSP150
 - MET150
-description: Learn about SharePoint view in File Explorer for Microsoft Edge.
-locale: en-us
 document_id: 2c3f9bb0-43af-b544-3fd7-71eed410cbec
 document_version_independent_id: 250786b4-90f1-0eab-c15d-2f0182d69e5e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-view-in-edge.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-view-in-edge
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-view-in-edge.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: df5da76b-0bc2-0726-1ee2-ab7c20694804
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-view-in-edge.md
 ---
 
-# View SharePoint files with File Explorer in Microsoft Edge - SharePoint in Microsoft 365 | Microsoft Learn
+# View SharePoint files with File Explorer in Microsoft Edge - SharePoint in Microsoft 365
 
 Important
 

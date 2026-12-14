@@ -1,60 +1,47 @@
 ---
-layout: Conceptual
 title: SharePoint Brand Center - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn what SharePoint brand center is, how to set it up and manage it, and learn about brand assets.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/brand-center-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 8e7a2173-2ecf-d99b-cc58-1ea7bcf156f2
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-19T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-10-19T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 ai-usage: ai-assisted
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-ms.collection:
-- M365-collaboration
-ms.custom:
-- admindeeplinkSPO
-description: Learn what SharePoint brand center is, how to set it up and manage it, and learn about brand assets.
-locale: en-us
+search.appverid: MET150
+ms.collection: M365-collaboration
+ms.custom: admindeeplinkSPO
 document_id: 90ef061a-5e63-eb3f-c2b1-68d93d00506a
 document_version_independent_id: 41389177-942d-5ea5-da01-abbbb5406e3e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/brand-center-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: brand-center-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/brand-center-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/befac1c4-b371-401f-bb32-b2c555258404
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3a42e80-4ec5-48ab-90ee-478df3614861
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8e7a2173-2ecf-d99b-cc58-1ea7bcf156f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/brand-center-overview.md
 ---
 
-# SharePoint Brand Center - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint Brand Center - SharePoint in Microsoft 365
 
 The SharePoint brand center offers a centralized branding management application that empowers your brand managers or designated brand owners to help your organization to customize the look and feel of their experiences.
 

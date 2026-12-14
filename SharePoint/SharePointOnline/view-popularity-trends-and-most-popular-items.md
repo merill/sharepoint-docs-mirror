@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: View Popularity Trends and Most Popular Items - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to view popularity trends for an item, page, subsite, or site. Popularity trends can help you identify times when the activity is high or low.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/view-popularity-trends-and-most-popular-items
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5596c4cc-e252-ff35-9ade-7174d3aecc00
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 audience: End User
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -23,38 +25,25 @@ ms.localizationpriority: medium
 search.appverid:
 - SPO160
 - MET150
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 ms.assetid: a522cc35-4e63-49da-9968-85c588878932
-description: Learn how to view popularity trends for an item, page, subsite, or site. Popularity trends can help you identify times when the activity is high or low.
-locale: en-us
 document_id: eb55f79c-8118-474e-175b-f8cfb0737bc4
 document_version_independent_id: 43071ae4-5da9-056b-9bd9-333fb100c8ef
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/view-popularity-trends-and-most-popular-items.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: view-popularity-trends-and-most-popular-items
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/view-popularity-trends-and-most-popular-items.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e2560d35-6f40-44b4-a8f1-a6691f82061d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2e5e1bdc-5c79-4dc1-9c05-485e6e6ae0ce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 5596c4cc-e252-ff35-9ade-7174d3aecc00
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/view-popularity-trends-and-most-popular-items.md
 ---
 
-# View Popularity Trends and Most Popular Items - SharePoint in Microsoft 365 | Microsoft Learn
+# View Popularity Trends and Most Popular Items - SharePoint in Microsoft 365
 
 To identify usage trends and find out at what times activity is high or low, you can view **Popularity Trends** reports for a [site](view-popularity-trends-and-most-popular-items#__view_popularity_trends_1) or a [site collection](view-popularity-trends-and-most-popular-items#__view_popularity_trends_2). The reports show historical usage information, such as number of views (hits) and unique users per day or month. Popularity Trends for [a page or item in a library](view-popularity-trends-and-most-popular-items#__view_popularity_trends) in a library show how many views the page or item has had recently.
 

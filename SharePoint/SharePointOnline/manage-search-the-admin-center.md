@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: SharePoint classic search administration overview - SharePoint in Microsoft 365 | Microsoft Learn
+description: Use the search page in the classic SharePoint admin center to customize the classic search experience for users.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-search-the-admin-center
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 13dcc3cf-522e-0af3-f94b-c84ead167200
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-07-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -25,33 +27,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 21ea5d29-6cb2-4e40-9cc8-77c05d94beb5
-description: Use the search page in the classic SharePoint admin center to customize the classic search experience for users.
-locale: en-us
 document_id: abb4771c-6c09-daca-5a88-e6f0b2e08175
 document_version_independent_id: 5156d0e5-1a97-b722-a8dd-f6c7a2ecd1e1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-search-the-admin-center.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-search-the-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-search-the-admin-center.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 13dcc3cf-522e-0af3-f94b-c84ead167200
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-search-the-admin-center.md
 ---
 
-# SharePoint classic search administration overview - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint classic search administration overview - SharePoint in Microsoft 365
 
 As a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) and [above](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365, you can customize and impact the search experiences for your users. You can define searchable managed properties in the search schema, identify high-quality pages to improve relevance, manage query rules and result sources, and remove individual results. You can also evaluate any changes by viewing reports about usage and search.
 

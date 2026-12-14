@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage access to Microsoft Entra ID-secured APIs - SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to manage permission requests to Microsoft Entra ID-secured APIs from SharePoint Framework components and scripts.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/api-access
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: accf0732-b6db-ae08-9967-2929f9ec5144
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-09-25T00:00:00.0000000Z
+ms.date: 2024-09-25T00:00:00Z
 ms.reviewer: lucaband
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -29,35 +31,23 @@ search.appverid:
 - MET150
 ms.assetid: 0b6ab336-8b83-423f-a06b-bcc52861cba0
 ms.custom: admindeeplinkSPO
-description: Learn how to manage permission requests to Microsoft Entra ID-secured APIs from SharePoint Framework components and scripts.
-locale: en-us
 document_id: b28adf02-7572-f60e-7b06-bb83c558166c
 document_version_independent_id: 08d0f581-9739-12b6-fa27-1fcf2d74ebdf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/api-access.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/api-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6b286e9d-72ab-4d74-be7d-8c3e084f9187
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75913493-3233-4b36-adc7-7cc633de096a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: accf0732-b6db-ae08-9967-2929f9ec5144
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/api-access.md
 ---
 
-# Manage access to Microsoft Entra ID-secured APIs - SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage access to Microsoft Entra ID-secured APIs - SharePoint - SharePoint in Microsoft 365
 
 When developers build SharePoint Framework solutions, they might need to connect to an API that's secured through Microsoft Entra ID. Developers can specify which Microsoft Entra applications and permissions their solution requires, and an administrator can manage the permission request from [**API access** in the SharePoint admin center](https://go.microsoft.com/fwlink/?linkid=2185223).
 

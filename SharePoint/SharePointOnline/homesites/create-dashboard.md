@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Create and edit the SharePoint app in Teams dashboard - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to edit the SharePoint app in Teams dashboard from Teams and SharePoint, apply audience targeting, and how SSO works with some dashboard cards.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/create-dashboard
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e14dc3f1-a679-ff04-b8e5-b173b5130ab6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-11-08T00:00:00.0000000Z
+ms.date: 2024-11-08T00:00:00Z
 ms.reviewer: evanatkin
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to edit the SharePoint app in Teams dashboard from Teams and SharePoint, apply audience targeting, and how SSO works with some dashboard cards.
-locale: en-us
 document_id: 9075560f-4765-ff64-7f97-59ba308a6a47
 document_version_independent_id: eb732f4b-8498-f545-f894-da6b3f13b48e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/create-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/create-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/create-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: e14dc3f1-a679-ff04-b8e5-b173b5130ab6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/create-dashboard.md
 ---
 
-# Create and edit the SharePoint app in Teams dashboard - SharePoint in Microsoft 365 | Microsoft Learn
+# Create and edit the SharePoint app in Teams dashboard - SharePoint in Microsoft 365
 
 The SharePoint app in Teams dashboard web part provides fast and easy access to information and job-related tasks. Content on the dashboard can be customized and then targeted to users in specific roles, markets, and job functions. It consists of cards that engage viewers with existing Microsoft Teams apps, partner apps, custom solutions using the SharePoint Framework (SPFx), internal links, and external links. You edit the dashboard directly from within the SharePoint app in Teams user interface.
 

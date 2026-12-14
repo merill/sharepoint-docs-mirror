@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Planning your SharePoint hub sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn about SharePoint intranet hub sites and how to plan them before you create them.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/planning-hub-sites
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 75ac2204-7a3c-0dc1-8de9-0989673b34d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.reviewer: cathed
 manager: jtremper
 ms.author: ruihu
 author: maggierui
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -23,41 +25,28 @@ ms.collection:
 - Strat_SP_admin
 - M365-collaboration
 - m365initiative-spsitemanagement
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 search.appverid:
 - SPO160
 - MET150
 ms.assetid: 4e95dcd8-7e79-4732-aa9b-2f351031b4c2
-description: In this article, you'll learn about SharePoint intranet hub sites and how to plan them before you create them.
-locale: en-us
 document_id: 99d8d3fd-3c87-c237-495d-01ac9bcd7944
 document_version_independent_id: 2c621ca7-5395-f4b8-b66a-aa8a8ab4b1e5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/planning-hub-sites.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: planning-hub-sites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/planning-hub-sites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 75ac2204-7a3c-0dc1-8de9-0989673b34d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/planning-hub-sites.md
 ---
 
-# Planning your SharePoint hub sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Planning your SharePoint hub sites - SharePoint in Microsoft 365
 
 [Hub sites](https://support.office.com/article/fe26ae84-14b7-45b6-a6d1-948b3966427f) help you organize your intranet. Getting the most value from hub sites requires some up-front planning. Read on to find out more about hub sites and how you can plan for them.
 

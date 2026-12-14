@@ -1,60 +1,49 @@
 ---
-layout: Conceptual
 title: Manage Business Connectivity Service Applications - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create BCS connections to data sources, such as SQL Azure databases or Windows Communication Foundation (WCF) web services, that are outside the SharePoint site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-business-connectivity-service-applications
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: d03b9149-da29-72cc-287b-3e88a87f0da7
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
+ms.date: 2018-07-11T00:00:00Z
 ms.reviewer: abloesch
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.custom: admindeeplinkSPO
 search.appverid:
 - SPO160
 - MET150
 ms.assetid: 2ced10aa-db9a-4828-a7a5-e47a57c3a823
-description: Learn how to create BCS connections to data sources, such as SQL Azure databases or Windows Communication Foundation (WCF) web services, that are outside the SharePoint site.
-locale: en-us
 document_id: 9db0ada5-20d0-6d95-ae15-dbbb722ddd6b
 document_version_independent_id: 2f1b6a5c-533f-a216-48e6-281cb30c7266
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-business-connectivity-service-applications.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-business-connectivity-service-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-business-connectivity-service-applications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: d03b9149-da29-72cc-287b-3e88a87f0da7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-business-connectivity-service-applications.md
 ---
 
-# Manage Business Connectivity Service Applications - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage Business Connectivity Service Applications - SharePoint in Microsoft 365
 
 In SharePoint in Microsoft 365, you can create Business Connectivity Services (BCS) connections to data sources, such as SQL Azure databases or Windows Communication Foundation (WCF) web services, that are outside the SharePoint site. Once you've created these connections, you can manage or edit BCS information in the [SharePoint admin center](https://go.microsoft.com/fwlink/?linkid=2185219). Microsoft SharePoint uses BCS together with Secure Store Services to access and retrieve data such as BDC Models from external data systems. See also [Deploy a Business Connectivity Services hybrid solution in SharePoint](hybrid/deploy-a-business-connectivity-services-hybrid-solution).
 

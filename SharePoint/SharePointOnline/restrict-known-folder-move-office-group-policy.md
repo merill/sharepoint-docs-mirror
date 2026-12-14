@@ -1,59 +1,48 @@
 ---
-layout: Conceptual
 title: Deploy Restrict Known Folder Move from Office Group Policy - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to deploy the Restrict Known Folder Move from Office Group Policy to prevent Office apps from prompting users to back up files to OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restrict-known-folder-move-office-group-policy
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 25fd249a-a2a0-b44d-add0-6ae283b2c487
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-21T00:00:00.0000000Z
+ms.date: 2025-04-21T00:00:00Z
 ms.reviewer: nirupama.m
 manager: jtremper
 ms.author: v-mactran
 author: MachelleTranMSFT
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
+ms.custom: has-azure-ad-ps-ref
 ms.collection:
 - M365-collaboration
 - Highpri
 - Tier2
-search.appverid: 
-description: Learn how to deploy the Restrict Known Folder Move from Office Group Policy to prevent Office apps from prompting users to back up files to OneDrive.
-locale: en-us
+search.appverid: ''
 document_id: bf90c5a4-61fd-37a3-f362-e75cf2b41f2d
 document_version_independent_id: f1d15809-e40b-48f9-c9ce-9e01968024a0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restrict-known-folder-move-office-group-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restrict-known-folder-move-office-group-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restrict-known-folder-move-office-group-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19e6356c-ba1e-4d22-9557-6222c183f04d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/01e6eca5-e701-4cd9-a21f-56c9258f473e
-platformId: 25fd249a-a2a0-b44d-add0-6ae283b2c487
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restrict-known-folder-move-office-group-policy.md
 ---
 
-# Deploy Restrict Known Folder Move from Office Group Policy - SharePoint in Microsoft 365 | Microsoft Learn
+# Deploy Restrict Known Folder Move from Office Group Policy - SharePoint in Microsoft 365
 
 The Restrict Known Folder Move from Office (Restrict KFM from Office) Group Policy allows administrators to control whether Office apps display prompts encouraging users to back up their files to Microsoft OneDrive.
 

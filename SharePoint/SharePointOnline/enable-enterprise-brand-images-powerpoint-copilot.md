@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: How to Enable Enterprise Brand Images with PowerPoint Copilot - SharePoint in Microsoft 365 | Microsoft Learn
+description: Self-Serve Setup Guide for Enterprise Customers to enable Brand Images with PowerPoint Copilot
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/enable-enterprise-brand-images-powerpoint-copilot
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: d8283208-2eb2-d0c0-0ea7-7c0125f152f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Self-Serve Setup Guide for Enterprise Customers to enable Brand Images with PowerPoint Copilot
 author: EH560
 ms.author: eleanl
 manager: yvhsieh
 ms.service: sharepoint-online
 ms.topic: how-to
-ms.date: 2026-06-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-26T00:00:00Z
 document_id: d5494473-1ecf-846f-37f9-e6bc641cacf5
 document_version_independent_id: 754cfb8b-dce8-9806-15f6-37b45d35d6c2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/enable-enterprise-brand-images-powerpoint-copilot.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enable-enterprise-brand-images-powerpoint-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/enable-enterprise-brand-images-powerpoint-copilot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: d8283208-2eb2-d0c0-0ea7-7c0125f152f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/enable-enterprise-brand-images-powerpoint-copilot.md
 ---
 
-# How to Enable Enterprise Brand Images with PowerPoint Copilot - SharePoint in Microsoft 365 | Microsoft Learn
+# How to Enable Enterprise Brand Images with PowerPoint Copilot - SharePoint in Microsoft 365
 
 Copilot in PowerPoint can now create on-brand presentations using your company-approved images stored in Brand Kit in Microsoft 365. Here’s how you can set up Copilot in PowerPoint to use your brand images.
 

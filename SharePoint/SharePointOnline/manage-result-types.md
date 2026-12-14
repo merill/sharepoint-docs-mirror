@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage result types - SharePoint in Microsoft 365 | Microsoft Learn
+description: Create and use result types to customize how results are displayed for particular types of documents.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-result-types
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: d3e78db1-605b-6d79-c380-34854bdc04eb
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2018-06-29T00:00:00.0000000Z
+ms.date: 2018-06-29T00:00:00Z
 audience: End User
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -24,33 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: ceccf561-e82c-495c-bf3e-b3f006ae9c8c
-description: Create and use result types to customize how results are displayed for particular types of documents.
-locale: en-us
 document_id: 7708cff4-2d62-9a20-4ec7-a2767c15d8a0
 document_version_independent_id: e66ac76a-10ac-12aa-ffc1-b15146e88ad6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-result-types.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-result-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-result-types.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: d3e78db1-605b-6d79-c380-34854bdc04eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-result-types.md
 ---
 
-# Manage result types - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage result types - SharePoint in Microsoft 365
 
 As a site collection administrator or site owner, you can create and use result types to customize how results are displayed for particular types of documents.
 

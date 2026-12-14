@@ -1,60 +1,49 @@
 ---
-layout: Conceptual
 title: Microsoft Entra B2B integration for SharePoint & OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about the SharePoint and OneDrive integration with Microsoft Entra B2B.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-azureb2b-integration
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 41c775cb-3a6f-3017-7539-b3873c96f4c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: integration
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection: M365-collaboration
 ms.custom:
 - Adm_O365
 - seo-marvel-apr2020
-description: In this article, you learn about the SharePoint and OneDrive integration with Microsoft Entra B2B.
 ai-usage: ai-assisted
-locale: en-us
 document_id: 71747405-a38b-c475-7915-bb10242b689f
 document_version_independent_id: ccf67a68-63d7-9d04-69c7-728fabb3be24
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-azureb2b-integration.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-azureb2b-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-azureb2b-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 41c775cb-3a6f-3017-7539-b3873c96f4c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-azureb2b-integration.md
 ---
 
-# Microsoft Entra B2B integration for SharePoint & OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Microsoft Entra B2B integration for SharePoint & OneDrive - SharePoint in Microsoft 365
 
 Important
 

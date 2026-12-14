@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Create an organization news site - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn how to specify a site as an official or authoritative organization news site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/organization-news-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f38c1db0-a2a3-74ef-3996-d3704f4520be
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2019-05-22T00:00:00.0000000Z
+ms.date: 2019-05-22T00:00:00Z
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -21,35 +23,25 @@ ms.localizationpriority: medium
 search.appverid:
 - SPO160
 - MET150
-ms.collection:
-- M365-collaboration
-ms.custom:
-- seo-marvel-apr2020
-description: In this article, you'll learn how to specify a site as an official or authoritative organization news site.
-locale: en-us
+ms.collection: M365-collaboration
+ms.custom: seo-marvel-apr2020
 document_id: afaab219-ec0f-143b-b418-36fea8322393
 document_version_independent_id: 2054b3a7-5acd-fd32-4517-442a48abbff4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/organization-news-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: organization-news-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/organization-news-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: f38c1db0-a2a3-74ef-3996-d3704f4520be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/organization-news-site.md
 ---
 
-# Create an organization news site - SharePoint in Microsoft 365 | Microsoft Learn
+# Create an organization news site - SharePoint in Microsoft 365
 
 To specify SharePoint sites as "official" or "authoritative" for news in your organization, mark them as organization news sites. These posts get special visual treatment (see the "NEWS @ CONTOSO" color block below), and appear on the SharePoint start page.
 

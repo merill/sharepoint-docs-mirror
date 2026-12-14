@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Make pages load faster with caching in the Content Search Web Part - SharePoint in Microsoft 365 | Microsoft Learn
+description: Configure the Content Search Web Part to cache search results for users who belong to the same AD security groups, and do this on pages that have more than 10 page loads per 15 minutes. To learn how, see this article.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/make-pages-load-faster
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 302a7e38-39db-de9a-8325-eb5b6356d992
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 audience: End User
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ search.appverid:
 - SPO160
 - MOE150
 ms.assetid: 1211e821-3559-4fbd-b157-853ac594d890
-description: Configure the Content Search Web Part to cache search results for users who belong to the same AD security groups, and do this on pages that have more than 10 page loads per 15 minutes. To learn how, see this article.
-locale: en-us
 document_id: 1df08442-5471-b8bc-a62b-0881af528e65
 document_version_independent_id: 2a81300f-a616-dde4-be02-d30d3b782fa8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/make-pages-load-faster.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: make-pages-load-faster
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/make-pages-load-faster.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 302a7e38-39db-de9a-8325-eb5b6356d992
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/make-pages-load-faster.md
 ---
 
-# Make pages load faster with caching in the Content Search Web Part - SharePoint in Microsoft 365 | Microsoft Learn
+# Make pages load faster with caching in the Content Search Web Part - SharePoint in Microsoft 365
 
 [Configure a Content Search Web Part in SharePoint](https://support.office.com/article/0dc16de1-dbe4-462b-babb-bf8338c36c9a) (CSWP) offers much flexibility for configuring the query it contains. However, if you configure the Web Part to use a complex query, or if you have many CSWPs on a page, the page can take longer time to load. To make the page load faster, you can configure the CSWP to cache search results for users who belong to the same AD security groups. Because it's faster to look up search results in the cache than in the search index, the page loads faster.
 

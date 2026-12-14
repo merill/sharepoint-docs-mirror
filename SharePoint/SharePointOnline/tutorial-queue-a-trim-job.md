@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Queue a trim job - SharePoint in Microsoft 365 | Microsoft Learn'
+description: This article provides guidance on how to queue a trim job for a site or document library.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/tutorial-queue-a-trim-job
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4c715f5c-3eec-f18b-fc19-62e445acd7c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: rekamath
 ms.author: ruihu
 author: maggierui
 manager: jtemper
-ms.date: 2024-10-03T00:00:00.0000000Z
+ms.date: 2024-10-03T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: tutorial
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -23,33 +25,23 @@ search.appverid:
 - SPO160
 - SPS150
 - MET150
-description: This article provides guidance on how to queue a trim job for a site or document library.
-locale: en-us
 document_id: aaf00d42-2221-cb18-ea51-f1ba08784824
 document_version_independent_id: 8a87ccd6-bf4e-151f-b5a6-acfad4d6577b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/tutorial-queue-a-trim-job.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial-queue-a-trim-job
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/tutorial-queue-a-trim-job.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 4c715f5c-3eec-f18b-fc19-62e445acd7c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/tutorial-queue-a-trim-job.md
 ---
 
-# Tutorial: Queue a trim job - SharePoint in Microsoft 365 | Microsoft Learn
+# Tutorial: Queue a trim job - SharePoint in Microsoft 365
 
 In this tutorial, you'll learn how to trim existing versions from a site or library by queuing a trim job using PowerShell. You'll learn how to:
 

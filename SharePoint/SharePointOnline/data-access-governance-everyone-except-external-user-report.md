@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Data access governance reports - get the 'Everyone except external users' (EEEU) activity report for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to get the 'Everyone except external users' (EEEU) activity report to monitor sharing activities for SharePoint sites in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/data-access-governance-everyone-except-external-user-report
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 17528942-b4d0-2968-7bb0-6a6b6c5142f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-12T00:00:00.0000000Z
+ms.date: 2026-05-12T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -26,36 +29,25 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn how to get the 'Everyone except external users' (EEEU) activity report to monitor sharing activities for SharePoint sites in your organization.
-locale: en-us
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 document_id: a5704c50-b1a0-529b-9563-04eb64ad2301
 document_version_independent_id: 3502750c-6fcd-65f1-6935-11e2cb94cd4b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/data-access-governance-everyone-except-external-user-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-access-governance-everyone-except-external-user-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/data-access-governance-everyone-except-external-user-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 17528942-b4d0-2968-7bb0-6a6b6c5142f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/data-access-governance-everyone-except-external-user-report.md
 ---
 
-# Data access governance reports - get the 'Everyone except external users' (EEEU) activity report for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Data access governance reports - get the 'Everyone except external users' (EEEU) activity report for SharePoint sites - SharePoint in Microsoft 365
 
 "Everyone except external users" (EEEU) is a built-in SharePoint group that automatically includes all internal users but excludes any external users (guests). The EEEU report is one of the two types of [data access governance activity reports](data-access-governance-reports) that are available with [SharePoint Advanced Management](advanced-management).
 

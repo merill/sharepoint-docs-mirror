@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Introduction to managed metadata - SharePoint in Microsoft 365 | Microsoft Learn
+description: Managed metadata enables enhanced search and navigation, creating terms that become document attributes and let users progressively refine search parameters.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/managed-metadata
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e5a3b527-c71f-e28f-cb31-254213555db7
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,48 +14,36 @@ ms.reviewer: shrganguly
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 audience: End User
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: lists
 ms.localizationpriority: medium
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 search.appverid:
 - SPO160
 - MET150
 ms.assetid: a180fa28-6405-4679-9ec3-81d2028c4efc
-description: Managed metadata enables enhanced search and navigation, creating terms that become document attributes and let users progressively refine search parameters.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: c4d14723-ab30-719c-c69d-e42f94a680b5
 document_version_independent_id: 182bf188-87f6-f966-4e86-77ef8927905c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/managed-metadata.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: managed-metadata
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/managed-metadata.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: e5a3b527-c71f-e28f-cb31-254213555db7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/managed-metadata.md
 ---
 
-# Introduction to managed metadata - SharePoint in Microsoft 365 | Microsoft Learn
+# Introduction to managed metadata - SharePoint in Microsoft 365
 
 Metadata is information about information. For example, a book's title and author is metadata. Metadata can be many kinds of information -- a location, a date, or a catalog item number. When you use SharePoint products, you can manage the metadata centrally. You can organize the metadata in a way that makes sense in your business and use the metadata to make it easier to find what you want.
 

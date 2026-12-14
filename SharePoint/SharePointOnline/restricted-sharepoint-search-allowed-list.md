@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Curate the allowed list for Restricted SharePoint Search - SharePoint in Microsoft 365 | Microsoft Learn
+description: 'Learn how to use SharePoint Admin Center active sites report and SharePoint Advanced Management Data Access Governance report to find the most active and shared sites for the Restricted SharePoint Search allowed list. '
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restricted-sharepoint-search-allowed-list
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 195a4d66-126e-05ce-031f-df172b633991
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ms.update-cycle: 180-days
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
@@ -25,33 +28,23 @@ ms.collection:
 - magic-ai-copilot
 - trust-pod
 - M365-sam
-description: 'Learn how to use SharePoint Admin Center active sites report and SharePoint Advanced Management Data Access Governance report to find the most active and shared sites for the Restricted SharePoint Search allowed list. '
-locale: en-us
 document_id: 16e1cbce-140a-9b64-61e5-154cfabb1ffd
 document_version_independent_id: e51580d2-2514-6e0d-ee4c-bd091e3d36b6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restricted-sharepoint-search-allowed-list.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restricted-sharepoint-search-allowed-list
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restricted-sharepoint-search-allowed-list.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 195a4d66-126e-05ce-031f-df172b633991
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restricted-sharepoint-search-allowed-list.md
 ---
 
-# Curate the allowed list for Restricted SharePoint Search - SharePoint in Microsoft 365 | Microsoft Learn
+# Curate the allowed list for Restricted SharePoint Search - SharePoint in Microsoft 365
 
 Important
 

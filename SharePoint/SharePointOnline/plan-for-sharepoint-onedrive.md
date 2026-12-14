@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Plan for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: Start here if you're planning to roll out SharePoint and OneDrive in a medium to large organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/plan-for-sharepoint-onedrive
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5a6c5a48-cfff-c0a9-7821-ffcbad2b9675
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-09-17T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-09-17T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -24,33 +27,23 @@ ms.collection:
 - essentials-get-started
 ms.custom: intro-get-started
 search.appverid: MET150
-description: Start here if you're planning to roll out SharePoint and OneDrive in a medium to large organization.
-locale: en-us
 document_id: e626d955-0658-b6ad-c66f-935ceec43d1a
 document_version_independent_id: 372415fa-d0a0-0225-8fd3-a29053fe7a5b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/plan-for-sharepoint-onedrive.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-for-sharepoint-onedrive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/plan-for-sharepoint-onedrive.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 5a6c5a48-cfff-c0a9-7821-ffcbad2b9675
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/plan-for-sharepoint-onedrive.md
 ---
 
-# Plan for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan for SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365
 
 This article and the other articles in this section include the core planning considerations for rolling out OneDrive and SharePoint in a medium to large organization.
 

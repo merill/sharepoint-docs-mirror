@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Version history limits for document library and OneDrive overview - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article provides guidance on how version history limits are applied at organization, site, library or OneDrive user account level.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/document-library-version-history-limits
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: a8397662-8c0d-693b-82e1-282b2d660a1f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: rekamath
 ms.author: ruihu
 author: maggierui
 manager: jtemper
-ms.date: 2024-10-03T00:00:00.0000000Z
+ms.date: 2024-10-03T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: platform
@@ -23,35 +25,23 @@ search.appverid:
 - SPO160
 - SPS150
 - MET150
-description: This article provides guidance on how version history limits are applied at organization, site, library or OneDrive user account level.
-locale: en-us
 document_id: 626df1aa-b00a-f131-9b91-a31a45a6941a
 document_version_independent_id: 87788642-4b47-a533-45ee-8c639cf71c99
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/document-library-version-history-limits.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: document-library-version-history-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/document-library-version-history-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: a8397662-8c0d-693b-82e1-282b2d660a1f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/document-library-version-history-limits.md
 ---
 
-# Version history limits for document library and OneDrive overview - SharePoint in Microsoft 365 | Microsoft Learn
+# Version history limits for document library and OneDrive overview - SharePoint in Microsoft 365
 
 Version history limits control how versions are stored in a SharePoint document library or OneDrive account. Limits can be set at organization, site, library or OneDrive user account level allowing admins and site owners the ability to better manage content recovery and auditing requirements. Global and SharePoint admins in Microsoft 365 can set version history limits at the organization level. These settings apply universally to all new libraries, whether on existing or new SharePoint sites, and on default libraries on new OneDrive sites. Site owners can overwrite organization-level version settings by [configuring version settings for sites](site-version-limits) they own. Site owners can overwrite organization or site settings by [configuring version settings for libraries and lists](https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37) they own.
 

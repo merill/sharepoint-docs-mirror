@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: SharePoint app in Teams News notifications - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how News notifications are presented in the SharePoint app in Teams across the desktop, mobile, and web environments
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-news-notifications
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: fdbcbef7-2ab0-1cd4-48d4-8dd71fe9af59
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-08-23T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-08-23T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how News notifications are presented in the SharePoint app in Teams across the desktop, mobile, and web environments
-locale: en-us
 document_id: 71e3240e-bc72-4712-f81e-0fa55f50f60c
 document_version_independent_id: 861c19cc-072f-f3e5-1c78-baff34c8e324
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-news-notifications.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/sharepoint-app-in-teams-news-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-news-notifications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: fdbcbef7-2ab0-1cd4-48d4-8dd71fe9af59
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-news-notifications.md
 ---
 
-# SharePoint app in Teams News notifications - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint app in Teams News notifications - SharePoint in Microsoft 365
 
 The SharePoint app in Teams delivers News notifications via Microsoft Teams and links users to the SharePoint in Teams app through the notification. This document describes when notifications are sent, and the conditions that need to be met for receiving notifications.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Control Microsoft Lists - SharePoint in Microsoft 365 | Microsoft Learn
+description: Control settings in the Lists app.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/control-lists
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 473e532e-9ed6-cd76-ee9e-198e1e2807cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-22T00:00:00.0000000Z
+ms.date: 2025-04-22T00:00:00Z
 ms.reviewer: hasaladi
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -22,33 +24,24 @@ ms.localizationpriority: medium
 search.appverid:
 - SPO160
 - MET150
-ms.collection:
-- M365-collaboration
-description: Control settings in the Lists app.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: cf2d4570-0024-e5c0-035a-8827759aeabc
 document_version_independent_id: 42e2105b-5ede-3d22-139d-96cc61cf4ec5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/control-lists.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: control-lists
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/control-lists.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 473e532e-9ed6-cd76-ee9e-198e1e2807cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/control-lists.md
 ---
 
-# Control Microsoft Lists - SharePoint in Microsoft 365 | Microsoft Learn
+# Control Microsoft Lists - SharePoint in Microsoft 365
 
 As at least a [SharePoint Administrator](sharepoint-admin-role) in Microsoft 365, you can control settings for Microsoft Lists. You can:
 

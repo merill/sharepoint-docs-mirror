@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: How SharePoint page recommendations are generated - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how page recommendations are determined.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint_page-recommendations
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 387ddfe4-83af-78bc-e20d-e1743661fd4a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.reviewer: patkel
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -26,31 +28,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how page recommendations are determined.
-locale: en-us
 document_id: 173d4704-81ff-4501-81b7-ef1f00d06c80
 document_version_independent_id: 65e585b9-07b6-1efd-39ee-c5ad5c01f547
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint_page-recommendations.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint_page-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint_page-recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 387ddfe4-83af-78bc-e20d-e1743661fd4a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint_page-recommendations.md
 ---
 
-# How SharePoint page recommendations are generated - SharePoint in Microsoft 365 | Microsoft Learn
+# How SharePoint page recommendations are generated - SharePoint in Microsoft 365
 
 SharePoint recommendations on modern pages help you and your users discover pages and news in your organization. At the bottom of news posts and pages, you see recommendations especially for you or your users. Recommendations show below the heading **You may also be interested in**.
 

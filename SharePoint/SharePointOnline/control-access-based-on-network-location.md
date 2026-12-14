@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Network location-based access to SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to control access to SharePoint and OneDrive data based on network location.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/control-access-based-on-network-location
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5c374b32-8261-1f04-3113-885883dee489
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.reviewer: samust
 ms.author: deniseb
 author: denisebmsft
@@ -36,33 +39,23 @@ search.appverid:
 - GSP150
 - MET150
 ms.assetid: b5a5f1f1-1174-4c6b-91d0-9273a6b6971f
-description: Learn how to control access to SharePoint and OneDrive data based on network location.
-locale: en-us
 document_id: 4128fad9-2907-9f45-592f-2336dbd25ee3
 document_version_independent_id: 6e105343-1f95-c061-dc48-187c2fb6870d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/control-access-based-on-network-location.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: control-access-based-on-network-location
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/control-access-based-on-network-location.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 5c374b32-8261-1f04-3113-885883dee489
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/control-access-based-on-network-location.md
 ---
 
-# Network location-based access to SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Network location-based access to SharePoint and OneDrive - SharePoint in Microsoft 365
 
 As an IT admin, you can control access to SharePoint and OneDrive resources in Microsoft 365 based on defined network locations that you trust. This is also known as a location-based policy.
 

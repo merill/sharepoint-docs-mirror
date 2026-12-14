@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: How UPN changes affect OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how changing a User Principal Name (UPN) affects the OneDrive URL and OneDrive features.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/upn-changes
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 0afb29e8-1d72-f2dc-8e80-64aaeda3931e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-04T00:00:00.0000000Z
+ms.date: 2025-04-04T00:00:00Z
 ms.reviewer: jmcdowe
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -33,31 +35,23 @@ search.appverid:
 - MBS150
 - ODB150
 - MET150
-description: In this article, you learn how changing a User Principal Name (UPN) affects the OneDrive URL and OneDrive features.
-locale: en-us
 document_id: 5b07ffde-4d60-0e08-25dd-ba8b58b8c113
 document_version_independent_id: 297155de-ff15-48b1-7db4-0eef0658ef4a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/upn-changes.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upn-changes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/upn-changes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 0afb29e8-1d72-f2dc-8e80-64aaeda3931e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/upn-changes.md
 ---
 
-# How UPN changes affect OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# How UPN changes affect OneDrive - SharePoint in Microsoft 365
 
 A User Principal Name (UPN) is made up of two parts, the prefix (user account name) and the suffix Domain Name System (DNS). For example:
 

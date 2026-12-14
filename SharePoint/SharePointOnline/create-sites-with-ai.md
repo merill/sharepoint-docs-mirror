@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Create sites with AI - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create SharePoint sites using AI with Copilot in Microsoft SharePoint, including prerequisites, prompts, and common scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/create-sites-with-ai
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 7e581535-cad1-f43a-2a53-264ce4a99ab2
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Learn how to create SharePoint sites using AI with Copilot in Microsoft SharePoint, including prerequisites, prompts, and common scenarios.
 author: 695643216
 manager: chichantsai
 ms.author: oadeyemo
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
 ms.topic: how-to
-ms.date: 2026-10-23T00:00:00.0000000Z
+ms.date: 2026-10-23T00:00:00Z
 ms.update-cycle: 180-days
 audience: Admin
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365copilot
-f1.keywords:
-- NOCSH
-search.appverid:
-- MET150
-locale: en-us
+f1.keywords: NOCSH
+search.appverid: MET150
 document_id: 5e7024e7-474b-efbd-5b8d-941dc966d859
 document_version_independent_id: 809e31fc-ceb0-6cac-0a61-503f0e6b8b41
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/create-sites-with-ai.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-sites-with-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/create-sites-with-ai.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 7e581535-cad1-f43a-2a53-264ce4a99ab2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/create-sites-with-ai.md
 ---
 
-# Create sites with AI - SharePoint in Microsoft 365 | Microsoft Learn
+# Create sites with AI - SharePoint in Microsoft 365
 
 Copilot in Microsoft SharePoint makes it faster and easier to create SharePoint sites and solutions using natural language. Describe what you need, and Copilot in SharePoint recommends a structure—including pages, lists, libraries, and more. You can review and adjust the AI-generated plan through chat before anything is created. Once you approve the plan, your site is ready in minutes, complete with sample data.
 

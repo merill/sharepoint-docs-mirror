@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Site policy comparison reports for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about reports that can help you compare site policies of input or reference sites against target sites in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/site-policy-comparison
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4adc3bb4-0716-f63d-2bec-77e6b3ea2b96
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-08-27T00:00:00.0000000Z
+ms.date: 2025-08-27T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -25,35 +28,26 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn about reports that can help you compare site policies of input or reference sites against target sites in SharePoint.
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 customer-intent: As a SharePoint admin, I want to compare site policies across multiple sites to ensure consistency and compliance.
-locale: en-us
 document_id: 2236497a-93c5-38b4-f190-9ccdfb8a9aa5
 document_version_independent_id: 3ade54e5-de32-5638-8533-1193c93fabc0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/site-policy-comparison.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: site-policy-comparison
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/site-policy-comparison.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 4adc3bb4-0716-f63d-2bec-77e6b3ea2b96
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/site-policy-comparison.md
 ---
 
-# Site policy comparison reports for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Site policy comparison reports for SharePoint sites - SharePoint in Microsoft 365
 
 As a best practice, SharePoint admins should use the same security policies for similar sites. Usually, admins organize sites by department, location, or nature of content, and then apply consistent security settings. For example, a site containing legal contracts should have strict security measures, such as [preventing external sharing](/en-us/microsoft-365/solutions/microsoft-365-limit-sharing), applying [conditional access](/en-us/sharepoint/authentication-context-example), [restricting access to specific groups](/en-us/sharepoint/restricted-access-control), and [blocking downloads](/en-us/sharepoint/block-download-from-sites). However, when there are hundreds or thousands of sites, it can be challenging for SharePoint admins to find sites with similar content and ensure they all have the right security policies.
 

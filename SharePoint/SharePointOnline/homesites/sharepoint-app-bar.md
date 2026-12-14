@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Set up global navigation in the SharePoint app bar - SharePoint in Microsoft 365 | Microsoft Learn
+description: Use the SharePoint app bar to enhance intranet way finding, and display and create personalized content
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-bar
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 761a64f5-9c7b-a15e-23a9-7888c6aaab09
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-11-06T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-11-06T00:00:00Z
+ms.reviewer: ''
 ms.author: 695643216
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: install-set-up-deploy
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,31 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Use the SharePoint app bar to enhance intranet way finding, and display and create personalized content
-locale: en-us
 document_id: 6d5a12d7-72af-262d-c6dd-22ee30ee5595
 document_version_independent_id: 03f1d3d3-2526-f7cd-38fd-f4a2a039a8e3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/sharepoint-app-bar.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/sharepoint-app-bar
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/sharepoint-app-bar.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 761a64f5-9c7b-a15e-23a9-7888c6aaab09
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/sharepoint-app-bar.md
 ---
 
-# Set up global navigation in the SharePoint app bar - SharePoint in Microsoft 365 | Microsoft Learn
+# Set up global navigation in the SharePoint app bar - SharePoint in Microsoft 365
 
 Help users find important content and resources no matter where they are in SharePoint. The SharePoint app bar improves the global way-finding and creation experiences while dynamically displaying personalized favorites and recents. The app bar is on the left-hand side anywhere in modern SharePoint sites.
 

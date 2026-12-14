@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Difference between classic & modern search experiences - SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article provides an overview of the difference between the classic and modern search experiences in Microsoft SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/differences-classic-modern-search
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 0d0af1f5-53f3-e4cf-3339-ed047cb95d6f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-08-17T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-08-17T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -26,31 +28,23 @@ search.appverid:
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkSPO
-description: This article provides an overview of the difference between the classic and modern search experiences in Microsoft SharePoint.
-locale: en-us
 document_id: e29f89b7-afd4-1b65-f3ad-c802c7dd5a47
 document_version_independent_id: 0f3e61c4-6b03-dccb-6067-09ed98228f62
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/differences-classic-modern-search.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: differences-classic-modern-search
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/differences-classic-modern-search.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 0d0af1f5-53f3-e4cf-3339-ed047cb95d6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/differences-classic-modern-search.md
 ---
 
-# Difference between classic & modern search experiences - SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Difference between classic & modern search experiences - SharePoint - SharePoint in Microsoft 365
 
 SharePoint in Microsoft 365 has both a classic and a modern search experience. Microsoft Search in SharePoint is the modern search experience. Both search experiences use the same search index to find results.
 

@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: View Agent Activity in the Agent Governance Overview - SharePoint in Microsoft 365 | Microsoft Learn
+description: Use the Agent governance overview in the SharePoint admin center to see how agents and Copilot access your content. Learn how to spot risks and reduce oversharing.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/agent-governance-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f84caaf4-87f4-2a83-b608-61c456a42f91
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Use the Agent governance overview in the SharePoint admin center to see how agents and Copilot access your content. Learn how to spot risks and reduce oversharing.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -18,34 +20,23 @@ ms.author: nibandyo
 ms.reviewer: stephkent
 manager: leeclontz
 ai-usage: ai-assisted
-locale: en-us
 document_id: 881a9eec-804e-f98e-224a-d8990b823a05
 document_version_independent_id: 66672a4d-e34d-cf51-1944-f2331ff53902
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/agent-governance-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-governance-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/agent-governance-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: f84caaf4-87f4-2a83-b608-61c456a42f91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/agent-governance-overview.md
 ---
 
-# View Agent Activity in the Agent Governance Overview - SharePoint in Microsoft 365 | Microsoft Learn
+# View Agent Activity in the Agent Governance Overview - SharePoint in Microsoft 365
 
 The Agent governance **Overview** page in the SharePoint admin center gives you one place to see how agents and Microsoft 365 Copilot use your organization's content. It shows which agents are most active, which sites and content they access most, and how that access breaks down by sensitivity label and department. From the same page, you can go straight to the governance controls that help you reduce oversharing and protect sensitive content.
 

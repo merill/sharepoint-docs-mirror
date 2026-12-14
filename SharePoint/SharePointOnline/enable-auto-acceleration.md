@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Enable auto-acceleration in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Enable auto-acceleration to send users directly to your identity provider to sign in.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/enable-auto-acceleration
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5d93e83a-ef9f-1086-2566-13cfa7cfb2d4
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-07-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -25,31 +27,23 @@ search.appverid:
 - BSA160
 - MET150
 ms.assetid: 74985ebf-39e1-4c59-a74a-dcdfd678ef83
-description: Enable auto-acceleration to send users directly to your identity provider to sign in.
-locale: en-us
 document_id: 21bd120e-26c1-3a5a-499b-8dbd01a435e6
 document_version_independent_id: 2ced3050-f8ce-a5c3-a292-e0d668e4a47a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/enable-auto-acceleration.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enable-auto-acceleration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/enable-auto-acceleration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 5d93e83a-ef9f-1086-2566-13cfa7cfb2d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/enable-auto-acceleration.md
 ---
 
-# Enable auto-acceleration in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Enable auto-acceleration in SharePoint - SharePoint in Microsoft 365
 
 Auto-acceleration is a feature in SharePoint that lets you specify the default identity provider endpoint for your organization. When a user accesses a resource, instead of signing in to login.microsoftonline.com, the user is sent directly to the identity provider (IdP). When you set up Integrated Windows Authentication on Active Directory Federation Services (AD FS) and the user's computer belongs to the domain, the user can sign in without entering credentials, as if they were accessing a resource within the network.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Planning considerations for a global intranet - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about setting up a SharePoint intranet for a global organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/set-up-global-intranet
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ad12b749-0f7a-641c-24c4-57f49014e9d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -30,33 +32,23 @@ search.appverid:
 - BSA160
 - GSP150
 - MET150
-description: Learn about setting up a SharePoint intranet for a global organization.
-locale: en-us
 document_id: 6bf54ef5-8856-1194-7201-3e8498ba47ec
 document_version_independent_id: 73ce3fa2-ee38-8be7-be2e-295785c23d1b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/Set-up-global-intranet.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-global-intranet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/Set-up-global-intranet.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: ad12b749-0f7a-641c-24c4-57f49014e9d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/Set-up-global-intranet.md
 ---
 
-# Planning considerations for a global intranet - SharePoint in Microsoft 365 | Microsoft Learn
+# Planning considerations for a global intranet - SharePoint in Microsoft 365
 
 If your organization has team members in multiple locations around the world, you have additional considerations and options as you plan for your SharePoint intelligent intranet. For example, you may want different branding for individual regions. You may want to target content to team members in certain countries/regions. You may want to provide sites in multiple languages. Or you may need to comply with data residency requirements in certain countries/regions. Here are options to consider which can be used independently or in combination to meet the needs of your global intranet and create the best experience for your users.
 

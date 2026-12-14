@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Change settings for the Search Box Web Part - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to customize the Search Box Web Part.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/search-box-web-part
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1fe98704-c7a8-605f-d3ab-9d577bdcfd15
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -24,31 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 1915c232-3a41-440a-b5be-b1cdf364b607
-description: Learn how to customize the Search Box Web Part.
-locale: en-us
 document_id: 59d40f45-9586-afac-1d76-d86901fe8c20
 document_version_independent_id: e6ee601b-56af-a579-d91b-dc01ccfa1317
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/search-box-web-part.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: search-box-web-part
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/search-box-web-part.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 1fe98704-c7a8-605f-d3ab-9d577bdcfd15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/search-box-web-part.md
 ---
 
-# Change settings for the Search Box Web Part - SharePoint in Microsoft 365 | Microsoft Learn
+# Change settings for the Search Box Web Part - SharePoint in Microsoft 365
 
 The Search Box Web Part shows a text box where users can enter words or phrases to search for information. By default, the Search Box Web Part is used on the home page for the Search Center (default.aspx), and all default search results pages (**Everything**, **People**, **Conversations**, and **Videos**).
 

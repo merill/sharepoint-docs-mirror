@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Restrict OneDrive access by security group - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to allow only users in specified security groups to access the OneDrive service.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/limit-access
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5ca64f04-a19a-9a62-aef7-d5440cb549ab
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.reviewer: nibandyo
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As a SharePoint administrator, I want to restrict all OneDrive access to specific security groups.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -27,36 +29,28 @@ ms.collection:
 - M365-collaboration
 - essentials-compliance
 - essentials-security
-search.appverid: 
-ms.assetid: 
+search.appverid: ''
+ms.assetid: ''
 ms.custom:
 - admindeeplinkSPO
 - onedrive-toc
-description: Learn how to allow only users in specified security groups to access the OneDrive service.
-locale: en-us
 document_id: 33c02128-4157-692a-e161-7208faf41756
 document_version_independent_id: 8e50bb47-75c6-09d3-d751-59f69adb3d8c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/limit-access.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: limit-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/limit-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 5ca64f04-a19a-9a62-aef7-d5440cb549ab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/limit-access.md
 ---
 
-# Restrict OneDrive access by security group - SharePoint in Microsoft 365 | Microsoft Learn
+# Restrict OneDrive access by security group - SharePoint in Microsoft 365
 
 You can restrict access and sharing of OneDrive content to users in specified Microsoft Entra ID security groups. Even if other users outside of these security groups are licensed for OneDrive, they won't have access to their own OneDrive or any shared OneDrive content when this policy is in effect. OneDrive access restriction at tenant level is applied when a user attempts to open a OneDrive or a file.
 

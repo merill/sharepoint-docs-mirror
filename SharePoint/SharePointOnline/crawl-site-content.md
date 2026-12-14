@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manually request crawling and reindexing of a site, a library or a list - SharePoint in Microsoft 365 | Microsoft Learn
+description: Manually request crawling and full reindexing of a site by clicking the Reindex site button. All of the site content is marked as changed and will be picked up during the next crawl and reindexed.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/crawl-site-content
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ba35e581-3e67-d84c-b401-55d2524ba609
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2025-04-15T00:00:00.0000000Z
+ms.date: 2025-04-15T00:00:00Z
 audience: End User
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -24,33 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 9afa977d-39de-4321-b4ca-8c7c7e6d264e
-description: Manually request crawling and full reindexing of a site by clicking the Reindex site button. All of the site content is marked as changed and will be picked up during the next crawl and reindexed.
-locale: en-us
 document_id: d18cdf74-1e86-aa79-3282-69ffc9cdd282
 document_version_independent_id: 39cea6c4-be38-1908-7815-aa9ee552cedf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/crawl-site-content.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: crawl-site-content
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/crawl-site-content.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: ba35e581-3e67-d84c-b401-55d2524ba609
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/crawl-site-content.md
 ---
 
-# Manually request crawling and reindexing of a site, a library or a list - SharePoint in Microsoft 365 | Microsoft Learn
+# Manually request crawling and reindexing of a site, a library or a list - SharePoint in Microsoft 365
 
 In SharePoint, content is automatically crawled based on a defined crawl schedule. The crawler picks up content that has changed since the last crawl and updates the index. You'll want to manually request crawling and full reindexing of a site, a document library, or a list after a schema change has occurred.
 

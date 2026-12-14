@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Remove users from SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to troubleshoot user profile removal issues in SharePoint and Remove users from SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/remove-users
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 73863d8f-07c6-1780-dcaa-10e7f25eeb0b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-05-29T00:00:00.0000000Z
+ms.date: 2025-05-29T00:00:00Z
 ms.reviewer: jmcdowe
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: troubleshooting-general
 ms.custom:
 - ViewUserProfiles
@@ -31,33 +33,23 @@ search.appverid:
 - GSP150
 - MET150
 ms.assetid: 494bec9c-6654-41f0-920f-f7f937ea9723
-description: In this article, you learn how to troubleshoot user profile removal issues in SharePoint and Remove users from SharePoint.
-locale: en-us
 document_id: 50aa0393-41e2-de3b-4380-74bf012a7914
 document_version_independent_id: 09b51e37-62d7-01f8-9d34-723b03b8ee80
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/remove-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remove-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/remove-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 73863d8f-07c6-1780-dcaa-10e7f25eeb0b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/remove-users.md
 ---
 
-# Remove users from SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Remove users from SharePoint - SharePoint in Microsoft 365
 
 This article describes how to remove users so they no longer appear in SharePoint. It should be used to troubleshoot Profile Property synchronization or mismatched ID issues only as advised by Microsoft Customer Support Services.
 

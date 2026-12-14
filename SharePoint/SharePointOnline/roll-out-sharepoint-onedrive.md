@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Roll out SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to roll out SharePoint and OneDrive in your organization, including how to set up a pilot program.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/roll-out-sharepoint-onedrive
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 6a790be6-15e3-1923-593e-5bafddf018d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2022-06-10T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2022-06-10T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -21,33 +24,23 @@ ms.localizationpriority: medium
 ms.collection: essentials-get-started
 ms.custom: intro-get-started
 search.appverid: MET150
-description: Learn how to roll out SharePoint and OneDrive in your organization, including how to set up a pilot program.
-locale: en-us
 document_id: 29132bb6-9add-b0dd-28ac-6e186ae58d1c
 document_version_independent_id: 5ebb3f43-e18c-f7e2-f43f-b6967ea7df7a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/roll-out-sharepoint-onedrive.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: roll-out-sharepoint-onedrive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/roll-out-sharepoint-onedrive.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 6a790be6-15e3-1923-593e-5bafddf018d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/roll-out-sharepoint-onedrive.md
 ---
 
-# Roll out SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Roll out SharePoint and OneDrive - SharePoint in Microsoft 365
 
 Be sure you've reviewed these SharePoint and OneDrive deployment resources before you start your rollout.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Enable File Requests in SharePoint or OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to enable a file request in OneDrive or Sharepoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/enable-file-requests
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cc803b72-36ec-ef33-53de-a985fd777e05
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -27,34 +29,24 @@ ms.custom:
 search.appverid:
 - SPO160
 - MET150
-ms.assetid: 
-description: Learn how to enable a file request in OneDrive or Sharepoint.
-locale: en-us
+ms.assetid: ''
 document_id: 1fb80c7f-b87a-6910-b145-1261ce7be4fc
 document_version_independent_id: 6085e0fb-1eb5-3a33-9771-11a4b4c6bee2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/enable-file-requests.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enable-file-requests
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/enable-file-requests.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: cc803b72-36ec-ef33-53de-a985fd777e05
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/enable-file-requests.md
 ---
 
-# Enable File Requests in SharePoint or OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Enable File Requests in SharePoint or OneDrive - SharePoint in Microsoft 365
 
 By using the [file request feature](https://support.microsoft.com/office/create-a-file-request-f54aa7f8-2589-4421-b351-d415fc3b83af) in OneDrive or SharePoint, users can request files by sending a link where others can upload files. When users upload files, they can't view, edit, delete, or download files in the folder or see who else uploaded.
 

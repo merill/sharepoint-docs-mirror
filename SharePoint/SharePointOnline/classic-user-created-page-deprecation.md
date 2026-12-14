@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Deprecation of Classic SharePoint Pages - SharePoint in Microsoft 365 | Microsoft Learn
+description: Guidance for customers regarding retirement of classic SharePoint pages.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/classic-user-created-page-deprecation
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: afcb9050-ad77-9984-0c3c-d99c2192c1de
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Guidance for customers regarding retirement of classic SharePoint pages.
 author: shiongzuo
 ms.author: jihongzuo
 manager: liangz
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 ms.topic: upgrade-and-migration-article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
-locale: en-us
 document_id: c725a8cb-998e-9b41-de87-8ff2fe67c64c
 document_version_independent_id: 55cddaa0-5855-685b-7b4e-4caec26230e3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/classic-user-created-page-deprecation.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: classic-user-created-page-deprecation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/classic-user-created-page-deprecation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: afcb9050-ad77-9984-0c3c-d99c2192c1de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/classic-user-created-page-deprecation.md
 ---
 
-# Deprecation of Classic SharePoint Pages - SharePoint in Microsoft 365 | Microsoft Learn
+# Deprecation of Classic SharePoint Pages - SharePoint in Microsoft 365
 
 Microsoft SharePoint continues to evolve to help organizations create and manage content more securely, easily and intelligently. As part of this evolution, new changes will be introduced to classic publishing sites, classic user-created pages, and custom scripting in SharePoint Online to reduce security and governance risks associated with legacy customization models, and help organizations move to more secure, manageable, and mobile-ready [modern SharePoint experiences](guide-to-sharepoint-modern-experience).
 

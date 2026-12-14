@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Use the Announcements web part in the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+description: Create, schedule, and manage targeted messages with the Announcements web part in the SharePoint app in Teams to reach your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/announcements-web-part
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 85406f0c-0dca-367f-9360-bfc75a9b7bb0
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-11-02T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-11-02T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Create, schedule, and manage targeted messages with the Announcements web part in the SharePoint app in Teams to reach your organization.
-locale: en-us
 document_id: e6b1b8bc-79fd-d817-b481-538214c94812
 document_version_independent_id: 79620032-47dc-5579-a313-c5733c39051b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/announcements-web-part.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/announcements-web-part
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/announcements-web-part.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 85406f0c-0dca-367f-9360-bfc75a9b7bb0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/announcements-web-part.md
 ---
 
-# Use the Announcements web part in the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+# Use the Announcements web part in the SharePoint app in Teams - SharePoint in Microsoft 365
 
 Announcements allow you to create, manage, and schedule time-sensitive messages for the SharePoint app in Teams to users in your organization. Use this web part to create and then display announcements. Typically, you add this web part to the top section of the home site's homepage for visibility.
 

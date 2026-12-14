@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Data access governance reports - get sharing links activity report for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to get sharing links activity report to monitor sharing activities for SharePoint sites in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/data-access-governance-sharing-links-report
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: a482b4c8-e2a1-fe9c-f4bc-8e4197ae01c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-04-03T00:00:00.0000000Z
+ms.date: 2026-04-03T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -26,36 +29,25 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn how to get sharing links activity report to monitor sharing activities for SharePoint sites in your organization.
-locale: en-us
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 document_id: dabeea9b-39ab-aac5-e7cb-bce267a36ecc
 document_version_independent_id: 93ec8ec0-ef0c-9bcf-3762-e354ca6d8e2b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/data-access-governance-sharing-links-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-access-governance-sharing-links-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/data-access-governance-sharing-links-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: a482b4c8-e2a1-fe9c-f4bc-8e4197ae01c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/data-access-governance-sharing-links-report.md
 ---
 
-# Data access governance reports - get sharing links activity report for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Data access governance reports - get sharing links activity report for SharePoint sites - SharePoint in Microsoft 365
 
 Sharing links activity reports are one of the two types of Data access governance activity reports available with [SharePoint Advanced Management](advanced-management). These reports help you identify sites where users have created the most new sharing links in the last 28 days. Combined with other Data access governance reports, this report helps you monitor sharing activities and identify potential oversharing risks in your organization.
 

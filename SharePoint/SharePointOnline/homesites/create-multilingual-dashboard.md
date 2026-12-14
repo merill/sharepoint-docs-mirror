@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Create a SharePoint app in Teams dashboard in more than one language - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create a SharePoint app in Teams dashboard in more than one language
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/create-multilingual-dashboard
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 6d47a265-48d2-e33d-7c7b-16d4c95f53b6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-16T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-16T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,27 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to create a SharePoint app in Teams dashboard in more than one language
-locale: en-us
 document_id: 4538c613-1a12-2aa8-76d2-4efe36bbc214
 document_version_independent_id: ca663c39-148f-ca7c-93f8-a0706d0ea47e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/create-multilingual-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/create-multilingual-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/create-multilingual-dashboard.md
-platformId: 6d47a265-48d2-e33d-7c7b-16d4c95f53b6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/create-multilingual-dashboard.md
 ---
 
-# Create a SharePoint app in Teams dashboard in more than one language - SharePoint in Microsoft 365 | Microsoft Learn
+# Create a SharePoint app in Teams dashboard in more than one language - SharePoint in Microsoft 365
 
 Create a SharePoint app in Teams dashboard that can be viewed in multiple languages. Start by enabling the multilingual experience, select languages, and then assign translators.
 

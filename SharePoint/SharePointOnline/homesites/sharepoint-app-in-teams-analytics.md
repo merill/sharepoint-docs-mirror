@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: SharePoint app in Teams analytics - SharePoint in Microsoft 365 | Microsoft Learn
+description: View usage data for SharePoint app in Teams to learn more about usage trends.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-analytics
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 89070dd5-d383-d986-96b7-c6e1411e114c
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.reviewer: evanatkin
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -27,33 +29,23 @@ search.appverid:
 - SPO160
 - MET150f
 ms.custom: intro-overview
-description: View usage data for SharePoint app in Teams to learn more about usage trends.
-locale: en-us
 document_id: da682e02-6b9a-2ebd-48cc-cce8a2991760
 document_version_independent_id: 6693c4d0-519d-7580-554d-e08b2d3625c6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-analytics.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/sharepoint-app-in-teams-analytics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-analytics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 89070dd5-d383-d986-96b7-c6e1411e114c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-analytics.md
 ---
 
-# SharePoint app in Teams analytics - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint app in Teams analytics - SharePoint in Microsoft 365
 
 Understand how and when users engage with components of the SharePoint app in Teams experience by using analytics. Review data on overall traffic, usage, and engagement across each of your organization's SharePoint app in Teams experiences. Data can be further filtered to view a specified range or downloaded as an analytics report in Excel.
 

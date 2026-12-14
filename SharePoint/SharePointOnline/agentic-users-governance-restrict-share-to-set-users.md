@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Restrict content collaboration by agentic users (preview) - SharePoint in Microsoft 365 | Microsoft Learn
+description: Restrict agentic user sharing in SharePoint and OneDrive so agents share content only with their managers. Learn how to turn on this guardrail in Agent 365.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/agentic-users-governance-restrict-share-to-set-users
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 835b42e9-67d8-50a5-41c6-9b560e9df0f8
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Restrict agentic user sharing in SharePoint and OneDrive so agents share content only with their managers. Learn how to turn on this guardrail in Agent 365.
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.topic: how-to
 author: nibandyo
 ms.author: nibandyo
@@ -20,36 +22,24 @@ ms.service: sharepoint-online
 ms.subservice: sync
 ms.collection: bap-ai-copilot
 ms.localizationpriority: medium
-ms.custom:
-- sfi-ga-nochange
-locale: en-us
+ms.custom: sfi-ga-nochange
 document_id: 8f604bc9-279a-986d-6ca1-4b207013fc28
 document_version_independent_id: 90f4d246-5414-a14e-062c-6369d97d86dc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/agentic-users-governance-restrict-share-to-set-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agentic-users-governance-restrict-share-to-set-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/agentic-users-governance-restrict-share-to-set-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-platformId: 835b42e9-67d8-50a5-41c6-9b560e9df0f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/agentic-users-governance-restrict-share-to-set-users.md
 ---
 
-# Restrict content collaboration by agentic users (preview) - SharePoint in Microsoft 365 | Microsoft Learn
+# Restrict content collaboration by agentic users (preview) - SharePoint in Microsoft 365
 
 Prevent agents from sharing Microsoft 365 content outside your organization.
 

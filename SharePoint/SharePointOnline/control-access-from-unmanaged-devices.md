@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Control access from unmanaged devices - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how administrators can block or limit access to SharePoint and OneDrive content on devices that aren't compliant or joined to a domain.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b2162a22-7fc8-934d-3b43-f6bf17bb6e50
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-01-26T00:00:00.0000000Z
+ms.date: 2026-01-26T00:00:00Z
 ms.reviewer: samust
 ms.author: deniseb
 author: denisebmsft
@@ -27,36 +30,26 @@ search.appverid:
 - MET150
 - BSA160
 ms.assetid: 5ae550c4-bd20-4257-847b-5c20fb053622
-description: Learn how administrators can block or limit access to SharePoint and OneDrive content on devices that aren't compliant or joined to a domain.
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkSPO
-locale: en-us
 document_id: 2f2abda5-9273-1a56-91b6-e4e77d5706b0
 document_version_independent_id: 6a85f2a5-b892-55f7-b49a-4ab15f1e8b73
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/control-access-from-unmanaged-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: control-access-from-unmanaged-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/control-access-from-unmanaged-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: b2162a22-7fc8-934d-3b43-f6bf17bb6e50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/control-access-from-unmanaged-devices.md
 ---
 
-# Control access from unmanaged devices - SharePoint in Microsoft 365 | Microsoft Learn
+# Control access from unmanaged devices - SharePoint in Microsoft 365
 
 With at least the permissions of a [SharePoint Administrator](sharepoint-admin-role) in Microsoft 365, you can block or limit access to SharePoint and OneDrive content from unmanaged devices (those not [hybrid AD joined](/en-us/azure/active-directory/devices/overview#hybrid-azure-ad-joined-devices) or compliant in Intune). You can block or limit access for:
 

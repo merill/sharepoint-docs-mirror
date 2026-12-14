@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Customize query suggestions in SharePoint search - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to add phrases that you want the system to suggest to users as they search for an item, and how to add phrases that you don't want the system to suggest to users. Also, learn how to turn this feature on or off.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-query-suggestions
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 73cc8c75-cdd4-c96e-8706-a63b1eef9f04
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-07-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -24,33 +27,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 9ef0f859-3b92-41e9-b393-cb43d6094c7b
-description: Learn how to add phrases that you want the system to suggest to users as they search for an item, and how to add phrases that you don't want the system to suggest to users. Also, learn how to turn this feature on or off.
-locale: en-us
 document_id: 393443ee-bbb2-09d5-c16c-2522ca855c57
 document_version_independent_id: 44ae935c-f080-d1ce-4c2c-463121fb7911
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-query-suggestions.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-query-suggestions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-query-suggestions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 73cc8c75-cdd4-c96e-8706-a63b1eef9f04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-query-suggestions.md
 ---
 
-# Customize query suggestions in SharePoint search - SharePoint in Microsoft 365 | Microsoft Learn
+# Customize query suggestions in SharePoint search - SharePoint in Microsoft 365
 
 Query spelling suggestions are words that appear below the search box as a user types a query. SharePoint automatically creates query suggestions from frequently entered queries that resulted in a click on a search result. For example, if you've repeatedly entered the query word "coffee" and then clicked a search result each time, "coffee" automatically becomes a query suggestion.
 

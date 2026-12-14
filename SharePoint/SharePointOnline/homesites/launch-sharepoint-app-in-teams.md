@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Launch the SharePoint app in Teams for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+description: Prepare your organization to launch the SharePoint app in Teams
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/launch-sharepoint-app-in-teams
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cc8101b1-51bd-61df-0b53-8dabf532591e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-06T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-10-06T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Prepare your organization to launch the SharePoint app in Teams
-locale: en-us
 document_id: 5e20c4d8-bbd2-cfd8-41f1-c11c4a2aeddb
 document_version_independent_id: 6dac2bd2-9352-0c53-0e49-3c0e1d671753
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/launch-sharepoint-app-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/launch-sharepoint-app-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/launch-sharepoint-app-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cc8101b1-51bd-61df-0b53-8dabf532591e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/launch-sharepoint-app-in-teams.md
 ---
 
-# Launch the SharePoint app in Teams for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+# Launch the SharePoint app in Teams for your organization - SharePoint in Microsoft 365
 
 After your organization has finished the [planning](plan-sharepoint-app-in-teams), [building](build-sharepoint-app-in-teams), and testing the SharePoint app in Teams, it’s time to let the rest of the organization know that it's available for use.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Sharing & permissions in the SharePoint modern experience - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn about the available options for sharing and permissions in the SharePoint modern experience.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/modern-experience-sharing-permissions
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f257f866-c52a-b188-6616-d12c33fd9e34
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-10-09T00:00:00.0000000Z
+ms.date: 2024-10-09T00:00:00Z
 ms.reviewer: srice
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -29,35 +31,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.localizationpriority: high
-description: In this article, you'll learn about the available options for sharing and permissions in the SharePoint modern experience.
-locale: en-us
 document_id: 1c667543-9b4d-52bb-5cc6-e2dc9c092e9e
 document_version_independent_id: b005a5f1-7616-4d94-f230-8c3bd78baaeb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/modern-experience-sharing-permissions.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: modern-experience-sharing-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/modern-experience-sharing-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: f257f866-c52a-b188-6616-d12c33fd9e34
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/modern-experience-sharing-permissions.md
 ---
 
-# Sharing & permissions in the SharePoint modern experience - SharePoint in Microsoft 365 | Microsoft Learn
+# Sharing & permissions in the SharePoint modern experience - SharePoint in Microsoft 365
 
 Traditionally, SharePoint permissions have been managed through a set of permissions groups within a site (Owners, Members, Visitors, etc.). In SharePoint in Microsoft 365, this remains true for some types of sites, but additional options are available and SharePoint is part of a much broader set of capabilities for [secure collaboration with Microsoft 365](/en-us/microsoft-365/solutions/setup-secure-collaboration-with-teams).
 

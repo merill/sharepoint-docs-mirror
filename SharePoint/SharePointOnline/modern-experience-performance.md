@@ -1,57 +1,46 @@
 ---
-layout: Conceptual
 title: Performance in the modern SharePoint experience - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn about performance improvements made in the SharePoint modern experience.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/modern-experience-performance
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 86b61f46-4f73-b68c-dfb5-950db9b92ad1
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2019-03-19T00:00:00.0000000Z
+ms.date: 2019-03-19T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: platform
 ms.collection: M365-collaboration
 ms.localizationpriority: medium
 search.appverid: MET150
-ms.custom:
-- seo-marvel-apr2020
-description: In this article, you'll learn about performance improvements made in the SharePoint modern experience.
-locale: en-us
+ms.custom: seo-marvel-apr2020
 document_id: 926a5527-6540-8327-daba-11816f75985b
 document_version_independent_id: f37be970-f22a-5559-2a8b-adc27d71300d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/modern-experience-performance.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: modern-experience-performance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/modern-experience-performance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/befac1c4-b371-401f-bb32-b2c555258404
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3a42e80-4ec5-48ab-90ee-478df3614861
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 86b61f46-4f73-b68c-dfb5-950db9b92ad1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/modern-experience-performance.md
 ---
 
-# Performance in the modern SharePoint experience - SharePoint in Microsoft 365 | Microsoft Learn
+# Performance in the modern SharePoint experience - SharePoint in Microsoft 365
 
 The modern experience in Microsoft SharePoint is designed to be compelling, flexible and – importantly - more performant. Both SharePoint performance as a whole and the performance of individual SharePoint components such as search, lists and document libraries are affected by many factors, all of which contribute to the decisive performance metric: perceived end user latency, or the speed with which pages are rendered in the client browser. The SharePoint modern experience incorporates key performance improvements that help to minimize latency and improve SharePoint page responsiveness:
 

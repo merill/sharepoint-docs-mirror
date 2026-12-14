@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: SharePoint Advanced Management features in Microsoft Copilot licenses - SharePoint in Microsoft 365 | Microsoft Learn
+description: Get the details about SharePoint Advanced Management features that are included with Microsoft Copilot licenses.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-advanced-management-features-copilot-license
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f6361738-7a2f-a26b-af71-34faf61c9448
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: false
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: daminasy
 ms.author: deniseb
@@ -15,8 +18,7 @@ author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As an IT admin, I want to understand what SharePoint Advanced Management capabilities are included with Microsoft Copilot licenses.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -26,35 +28,24 @@ ms.collection:
 - Tier2
 - M365-sam
 - M365-collaboration
-search.appverid:
-- MET150
-description: Get the details about SharePoint Advanced Management features that are included with Microsoft Copilot licenses.
-locale: en-us
+search.appverid: MET150
 document_id: 26912410-ef1d-3409-ac82-3421da850b21
 document_version_independent_id: 718474d3-8790-d3c5-1ba2-d57678fdbf89
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-advanced-management-features-copilot-license.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-advanced-management-features-copilot-license
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-advanced-management-features-copilot-license.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: f6361738-7a2f-a26b-af71-34faf61c9448
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-advanced-management-features-copilot-license.md
 ---
 
-# SharePoint Advanced Management features in Microsoft Copilot licenses - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint Advanced Management features in Microsoft Copilot licenses - SharePoint in Microsoft 365
 
 If your organization assigns at least one Microsoft Copilot license to a user, SharePoint administrators get access to the [SharePoint Advanced Management](advanced-management) (SAM) features that support your Copilot deployment. This article summarizes those features and availability across business and government cloud environments.
 

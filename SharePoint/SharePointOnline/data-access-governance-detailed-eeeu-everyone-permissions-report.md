@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Data access governance reports - get sites and files shared via special SharePoint groups - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to get item-level permission details for content shared with 'Everyone except external users' (EEEU) and 'Everyone'.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/data-access-governance-detailed-eeeu-everyone-permissions-report
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 013b632e-b3bd-7981-ae85-cf1c662459da
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-07-30T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -26,35 +29,26 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn how to get item-level permission details for content shared with 'Everyone except external users' (EEEU) and 'Everyone'.
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 ai-usage: ai-assisted
-locale: en-us
 document_id: f9a1abf6-c8f1-260f-270d-4eb8c3a2c466
 document_version_independent_id: af07d49a-a908-0b14-0414-770d554af691
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/data-access-governance-detailed-eeeu-everyone-permissions-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-access-governance-detailed-eeeu-everyone-permissions-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/data-access-governance-detailed-eeeu-everyone-permissions-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 013b632e-b3bd-7981-ae85-cf1c662459da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/data-access-governance-detailed-eeeu-everyone-permissions-report.md
 ---
 
-# Data access governance reports - get sites and files shared via special SharePoint groups - SharePoint in Microsoft 365 | Microsoft Learn
+# Data access governance reports - get sites and files shared via special SharePoint groups - SharePoint in Microsoft 365
 
 The **Sites and files shared via special SharePoint groups** report is one of the [Data access governance snapshot reports](data-access-governance-reports#what-are-snapshot-reports) available with [SharePoint Advanced Management](advanced-management). This report provides exact item-level permission details for every item where the special SharePoint groups **Everyone except external users** (EEEU) or **Everyone** are the recipients.
 

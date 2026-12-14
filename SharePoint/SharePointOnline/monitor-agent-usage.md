@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Monitor agent usage in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to monitor agent usage in SharePoint as a site member, or as SharePoint admin. Monitor individual agent files with file statistics, Search function, and site usage. Monitor agent usage at the organization level with SharePoint Online Management Shell, SharePoint Advanced Management, Purview agent audit log, and Microsoft Cost Management.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/monitor-agent-usage
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 8d5cc247-93e9-d261-2142-0f742f3593ab
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-15T00:00:00.0000000Z
+ms.date: 2026-10-15T00:00:00Z
 ms.update-cycle: 180-days
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: deniseb
 author: cjtancortex
 manager: corywink
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -26,35 +28,24 @@ ms.collection:
 - Tier2
 - M365-sam
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how to monitor agent usage in SharePoint as a site member, or as SharePoint admin. Monitor individual agent files with file statistics, Search function, and site usage. Monitor agent usage at the organization level with SharePoint Online Management Shell, SharePoint Advanced Management, Purview agent audit log, and Microsoft Cost Management.
-locale: en-us
+search.appverid: MET150
 document_id: 86301439-9286-5502-d5b9-f422a604c360
 document_version_independent_id: c25fb97d-6c72-7b86-dfc2-f3eca2e1a6cf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/monitor-agent-usage.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitor-agent-usage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/monitor-agent-usage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 8d5cc247-93e9-d261-2142-0f742f3593ab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/monitor-agent-usage.md
 ---
 
-# Monitor agent usage in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Monitor agent usage in SharePoint - SharePoint in Microsoft 365
 
 Important
 

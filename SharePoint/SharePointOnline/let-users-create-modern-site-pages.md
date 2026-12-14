@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Allow users to create modern pages - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to allow or prevent users from adding modern pages on SharePoint sites.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/let-users-create-modern-site-pages
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 3718e965-41d2-2d32-1ebe-ba10c3151ba3
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -30,31 +32,23 @@ search.appverid:
 - BSA160
 - MET150
 ms.assetid: c41d9cc8-c5c0-46b4-8b87-ea66abc6e63b
-description: In this article, you learn how to allow or prevent users from adding modern pages on SharePoint sites.
-locale: en-us
 document_id: 6de79eee-3a56-4611-7654-0be9c9ccdf51
 document_version_independent_id: 9c60ba38-755e-b1a9-eef2-c91bd600840e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/let-users-create-modern-site-pages.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: let-users-create-modern-site-pages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/let-users-create-modern-site-pages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 3718e965-41d2-2d32-1ebe-ba10c3151ba3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/let-users-create-modern-site-pages.md
 ---
 
-# Allow users to create modern pages - SharePoint in Microsoft 365 | Microsoft Learn
+# Allow users to create modern pages - SharePoint in Microsoft 365
 
 Using modern pages in Microsoft SharePoint is a great way to share ideas using images, Office files, video, and more. Users can [Add a page to a site](https://support.office.com/article/b3d46deb-27a6-4b1e-87b8-df851e503dec) quickly and easily, and modern pages look great on any device.
 

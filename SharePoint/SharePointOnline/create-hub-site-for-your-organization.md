@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Guided walkthrough- Creating a Hub site for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create a hub site for your organization in SharePoint
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/create-hub-site-for-your-organization
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ad55f115-97e6-f525-2a94-b15726c728d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-24T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to create a hub site for your organization in SharePoint
-locale: en-us
 document_id: 8604976f-0985-9b7e-ea4a-71fa55786c86
 document_version_independent_id: ed6320b7-b086-444a-fac6-d0a3f142d123
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/create-hub-site-for-your-organization.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-hub-site-for-your-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/create-hub-site-for-your-organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: ad55f115-97e6-f525-2a94-b15726c728d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/create-hub-site-for-your-organization.md
 ---
 
-# Guided walkthrough- Creating a Hub site for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+# Guided walkthrough- Creating a Hub site for your organization - SharePoint in Microsoft 365
 
 In this article, we show you elements of an example Hub site to inspire you, and help you learn how to create similar sites for your own organization. Hub sites empower visitors to find information and resources fast. This example Hub site offers news, links to key resources, events, and contacts. This example of a Human Resources hub site also suggests a custom app for employee time-off requests
 

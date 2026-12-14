@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Generate structured documents in a SharePoint document library - SharePoint in Microsoft 365 | Microsoft Learn
+description: Structured document generation lets you turn Word document templates into intelligent, AI-powered forms.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-structured-document-generation
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 18eeb1d1-e759-8cb2-97f4-af080aa6f4b2
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Structured document generation lets you turn Word document templates into intelligent, AI-powered forms.
 manager: corywink
 author: cjtancortex
 ms.author: shrganguly
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
 ms.topic: article
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.update-cycle: 180-days
 audience: Admin
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365copilot
-f1.keywords:
-- NOCSH
-search.appverid:
-- MET150
-locale: en-us
+f1.keywords: NOCSH
+search.appverid: MET150
 document_id: 61c33d2c-cb7f-5aee-62c5-ab45c88010f6
 document_version_independent_id: 34cdcba2-17d4-e84d-2a2e-bcf27525573a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/copilot-in-sharepoint-structured-document-generation.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-sharepoint-structured-document-generation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/copilot-in-sharepoint-structured-document-generation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 18eeb1d1-e759-8cb2-97f4-af080aa6f4b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/copilot-in-sharepoint-structured-document-generation.md
 ---
 
-# Generate structured documents in a SharePoint document library - SharePoint in Microsoft 365 | Microsoft Learn
+# Generate structured documents in a SharePoint document library - SharePoint in Microsoft 365
 
 Structured document generation lets you turn Word document templates into intelligent, AI-powered forms. When a user submits a form, the system automatically generates a new document from the template with the submitted values merged into the appropriate fields. This process creates consistent, governed documents every time - without requiring manual edits to the template.
 

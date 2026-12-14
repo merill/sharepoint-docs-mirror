@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage Permission Scopes in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about effectively managing permission scopes in SharePoint, including key concepts, best practices, and the implications of breaking inheritance to maintain optimal performance and security
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-permission-scope
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ee001ca0-c127-5698-9d3a-1c3c5abbd257
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-02-11T00:00:00.0000000Z
+ms.date: 2025-02-11T00:00:00Z
 ms.reviewer: dilucesr
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -29,31 +31,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.localizationpriority: high
-description: In this article, you learn about effectively managing permission scopes in SharePoint, including key concepts, best practices, and the implications of breaking inheritance to maintain optimal performance and security
-locale: en-us
 document_id: 35845ca8-4777-6cae-b2e3-96644239c554
 document_version_independent_id: 68c0e952-21fc-aa6b-1f80-7294161b0142
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-permission-scope.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-permission-scope
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-permission-scope.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: ee001ca0-c127-5698-9d3a-1c3c5abbd257
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-permission-scope.md
 ---
 
-# Manage Permission Scopes in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage Permission Scopes in SharePoint - SharePoint in Microsoft 365
 
 Effectively managing permissions in SharePoint is essential for security and proper user access. As the number of documents in SharePoint sites increases, poor design and implementation can quickly lead to permission scope limits, negatively affecting performance. This article explains permission scopes and access control mechanisms, offering best practices for designing and managing permission scopes efficiently within SharePoint. First, let’s review some key components related to permission scopes.
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Intelligent intranet introduction - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about planning and deploying a SharePoint intranet.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/intranet-team-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: bc8f28ad-2acd-c97c-5707-b31f2ad51138
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -18,37 +21,27 @@ ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about planning and deploying a SharePoint intranet.
 ms.collection:
 - m365solution-spintranet
 - m365solution-scenario
 - highpri
-locale: en-us
 document_id: 91eac3ca-b2e9-1591-629c-670bee1f709e
 document_version_independent_id: 06a0ddf7-3e07-0681-777b-4257dd5bd668
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/intranet-team-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intranet-team-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/intranet-team-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: bc8f28ad-2acd-c97c-5707-b31f2ad51138
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/intranet-team-overview.md
 ---
 
-# Intelligent intranet introduction - SharePoint in Microsoft 365 | Microsoft Learn
+# Intelligent intranet introduction - SharePoint in Microsoft 365
 
 Your intranet might include your organization's main landing page, portals for corporate communications, and individual sites for departments or divisions (like IT or HR). In this article, we look at the high-level tasks needed to create and maintain a successful intranet with SharePoint in Microsoft 365.
 

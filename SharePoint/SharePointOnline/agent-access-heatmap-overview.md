@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Agent access heatmap overview (preview) - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn what the agent access heatmap is, the key concepts behind it, and how it shows which Microsoft 365 content agents use, whose content it is, how sensitive it is, and whether agents read or update it.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/agent-access-heatmap-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 7f105a5f-9dd9-43f4-3ab6-07a46df71118
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Learn what the agent access heatmap is, the key concepts behind it, and how it shows which Microsoft 365 content agents use, whose content it is, how sensitive it is, and whether agents read or update it.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.collection: bap-ai-copilot
@@ -16,34 +18,23 @@ author: nibandyo
 ms.author: nibandyo
 ms.reviewer: stephkent
 manager: leeclontz
-locale: en-us
 document_id: f1e549e6-eda3-feb9-952f-68a2a7254972
 document_version_independent_id: 082a4b63-d2ce-64cf-fd0c-2f06e81b8c8a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/agent-access-heatmap-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agent-access-heatmap-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/agent-access-heatmap-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 7f105a5f-9dd9-43f4-3ab6-07a46df71118
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/agent-access-heatmap-overview.md
 ---
 
-# Agent access heatmap overview (preview) - SharePoint in Microsoft 365 | Microsoft Learn
+# Agent access heatmap overview (preview) - SharePoint in Microsoft 365
 
 Important
 

@@ -1,50 +1,47 @@
 ---
-layout: Conceptual
 title: What is permissions inheritance? - SharePoint in Microsoft 365 | Microsoft Learn
+description: What is permissions inheritance in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/what-is-permissions-inheritance
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: d7aeb918-a0e6-037e-2f09-bd67aaab820a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 ROBOTS: NOINDEX
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: reference
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.collection: M365-collaboration
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: 06bb1ed1-d150-42f4-9600-fb261d4b590c
-description: What is permissions inheritance in SharePoint.
-locale: en-us
 document_id: 1a18d328-f487-b16c-11d7-07bd63d88eb7
 document_version_independent_id: 15445bd1-b63a-6fa3-a605-72d3e906aaf5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/what-is-permissions-inheritance.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: what-is-permissions-inheritance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/what-is-permissions-inheritance.md
-platformId: d7aeb918-a0e6-037e-2f09-bd67aaab820a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/what-is-permissions-inheritance.md
 ---
 
-# What is permissions inheritance? - SharePoint in Microsoft 365 | Microsoft Learn
+# What is permissions inheritance? - SharePoint in Microsoft 365
 
 While SharePoint offers extensive customization options for site permissions, including changing inheritance, don't break inheritance. Use the built-in SharePoint groups for communication sites, and manage team site permissions through the associated Microsoft 365 group. Use sharing links to share individual files and folders with people outside the site. This approach makes administration much easier. For more information about managing permissions in the SharePoint modern experience, see [Sharing and permissions in the SharePoint modern experience](modern-experience-sharing-permissions).
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Deploy OneDrive apps using Microsoft Endpoint Configuration Manager - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn how to deploy OneDrive apps using Microsoft Endpoint Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/deploy-on-windows
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: be4b1606-26d8-6ba9-0a87-c37407c1dd66
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-04T00:00:00.0000000Z
+ms.date: 2025-04-04T00:00:00Z
 ms.reviewer: baladell
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: install-set-up-deploy
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -32,33 +34,23 @@ search.appverid:
 - MBS150
 - ODB150
 ms.assetid: 3f3a511c-30c6-404a-98bf-76f95c519668
-description: In this article, you'll learn how to deploy OneDrive apps using Microsoft Endpoint Configuration Manager.
-locale: en-us
 document_id: 068634d0-772a-1818-61bf-05927956e49d
 document_version_independent_id: 799a77c7-b615-cb97-1867-769fc5ddb3b3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/deploy-on-windows.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-on-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/deploy-on-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: be4b1606-26d8-6ba9-0a87-c37407c1dd66
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/deploy-on-windows.md
 ---
 
-# Deploy OneDrive apps using Microsoft Endpoint Configuration Manager - SharePoint in Microsoft 365 | Microsoft Learn
+# Deploy OneDrive apps using Microsoft Endpoint Configuration Manager - SharePoint in Microsoft 365
 
 You can use Microsoft Endpoint Configuration Manager to deploy the new OneDrive sync app (OneDrive.exe), and the mobile apps for iOS and Android. Before you begin deploying, make sure you have reviewed the planning information and deployment options in the [Plan file sync for SharePoint and OneDrive in Microsoft 365](plan-file-sync).
 

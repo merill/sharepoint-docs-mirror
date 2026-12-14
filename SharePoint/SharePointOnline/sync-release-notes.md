@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: OneDrive Sync release notes - SharePoint in Microsoft 365 | Microsoft Learn
+description: Release notes for OneDrive sync client
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sync-release-notes
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: c9aab9d3-1f55-877a-c078-2dc2cc9565a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Release notes for OneDrive sync client
 author: kaylangan
 ms.author: kangan
 manager: gacarini
 ms.service: onedrive
 ms.topic: release-notes
-ms.date: 2026-12-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-04T00:00:00Z
 document_id: dfd91433-e4bc-7aa9-a32e-edca3183815c
 document_version_independent_id: 9865c764-d912-b7db-cf91-299ad8e2a71f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sync-release-notes.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sync-release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sync-release-notes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: c9aab9d3-1f55-877a-c078-2dc2cc9565a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sync-release-notes.md
 ---
 
-# OneDrive Sync release notes - SharePoint in Microsoft 365 | Microsoft Learn
+# OneDrive Sync release notes - SharePoint in Microsoft 365
 
 Note
 
@@ -56,7 +51,7 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.
 
 | Ring | Released | Rolling Out |
 | --- | --- | --- |
-| Production | 26.212.1029.0006 ([amd64](https://go.microsoft.com/fwlink/?linkid=844652) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359340)) | 26.213.1101.0009 ([amd64](https://go.microsoft.com/fwlink/?linkid=860984) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359137)) |
+| Production | 26.213.1101.0009 ([amd64](https://go.microsoft.com/fwlink/?linkid=844652) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359340)) | 26.218.1108.0006 ([amd64](https://go.microsoft.com/fwlink/?linkid=860984) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359137)) |
 | Deferred | 26.189.0928.0011 ([amd64](https://oneclient.sfx.ms/Win/Installers/26.189.0928.0011/amd64/OneDriveSetup.exe) | [arm64](https://oneclient.sfx.ms/Win/Installers/26.189.0928.0011/arm64/OneDriveSetup.exe)) | 26.204.1019.0009 ([amd64](https://oneclient.sfx.ms/Win/Installers/26.204.1019.0009/amd64/OneDriveSetup.exe) | [arm64](https://oneclient.sfx.ms/Win/Installers/26.204.1019.0009/arm64/OneDriveSetup.exe)) *Target Date: Jan 18, 2027 (candidate, not yet rolling out)* |
 
 **What's New**
@@ -68,6 +63,10 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.
 - **Improved max path handling for OneDrive shortcuts:** OneDrive now uses the correct root path when checking Folder Shortcuts against the maximum path length, so fewer files are incorrectly flagged as exceeding the limit. (Version 26.119.0622.0003)
 
 ## Windows Production Ring
+
+#### 26.218.1108.0006 (December 4, 2026)
+
+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.
 
 #### 26.213.1101.0009 (December 2, 2026)
 
@@ -549,7 +548,7 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.
 
 | Ring | Released | Rolling Out |
 | --- | --- | --- |
-| Production | 26.213.1101.0006 ([universal](https://go.microsoft.com/fwlink/?linkid=823060)) | 26.213.1101.0009 ([universal](https://go.microsoft.com/fwlink/?linkid=861011)) |
+| Production | 26.213.1101.0009 ([universal](https://go.microsoft.com/fwlink/?linkid=823060)) | 26.218.1108.0006 ([universal](https://go.microsoft.com/fwlink/?linkid=861011)) |
 | Deferred | 26.189.0928.0011 ([universal](https://oneclient.sfx.ms/Mac/Installers/26.189.0928.0011/universal/OneDrive.pkg)) | 26.204.1019.0009 ([universal](https://oneclient.sfx.ms/Mac/Installers/26.204.1019.0009/universal/OneDrive.pkg)) *Target Date: Jan 18, 2027 (candidate, not yet rolling out)* |
 
 **Download:**[Standalone](https://go.microsoft.com/fwlink/?linkid=823060) | [Mac App Store](https://go.microsoft.com/fwlink/p/?LinkId=248255)
@@ -561,6 +560,10 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.
 - **Search files in OneDrive Activity Center and Spotlight:** Find locally available and online-only OneDrive files by name or keyword. Eligible personal accounts can also find photos by describing what they show. View results as thumbnails and filter by file type. On macOS 26 or later, type OneDrive in Spotlight, press Tab, and enter a search term. (Version 26.189.0928.0007)
 
 ## macOS Production Ring
+
+#### 26.218.1108.0006 (December 4, 2026)
+
+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.
 
 #### 26.213.1101.0009 (December 2, 2026)
 

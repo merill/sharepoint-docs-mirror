@@ -1,13 +1,15 @@
 ---
-layout: Conceptual
 title: SharePoint Authoritative Sites in Copilot Search - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to designate Authoritative SharePoint Sites so users can identify trusted organizational sources in Copilot Search.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-authoritative-sites
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e2fb72af-207a-6332-3cda-e49b7417cefc
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Learn how to designate Authoritative SharePoint Sites so users can identify trusted organizational sources in Copilot Search.
 author: Shlata0203
 ms.author: shlata
 ms.reviewer: karlha
@@ -15,7 +17,7 @@ manager: dansimp
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
 ms.topic: how-to
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.update-cycle: 180-days
 audience: Admin
 ms.localizationpriority: medium
@@ -23,38 +25,25 @@ ms.collection:
 - m365-sam
 - M365-collaboration
 - m365copilot
-f1.keywords:
-- NOCSH
-search.appverid:
-- MET150
-locale: en-us
+f1.keywords: NOCSH
+search.appverid: MET150
 document_id: 3c20ad42-c47e-2e6c-ee87-7c7760684dd5
 document_version_independent_id: 5c198893-cac0-b1c9-1e86-710a50d540d3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-authoritative-sites.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-authoritative-sites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-authoritative-sites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: e2fb72af-207a-6332-3cda-e49b7417cefc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-authoritative-sites.md
 ---
 
-# SharePoint Authoritative Sites in Copilot Search - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint Authoritative Sites in Copilot Search - SharePoint in Microsoft 365
 
 Authoritative sites help administrators identify official, organization-managed SharePoint sources. When you mark a site as authoritative, Copilot Search experiences recognize its content as trusted.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage the Viva Connections spotlight - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to manage the spotlight found above the Viva Connections dashboard by pinning links to content items and selecting SharePoint sites to pull news from.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/manage-spotlight
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: eda70fad-42ac-571b-d9bd-3ebe63aa0b6f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-16T00:00:00.0000000Z
+ms.date: 2025-04-16T00:00:00Z
 ms.reviewer: evanatkin
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -26,27 +28,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to manage the spotlight found above the Viva Connections dashboard by pinning links to content items and selecting SharePoint sites to pull news from.
-locale: en-us
 document_id: f1a3b18b-2499-e0df-6bdc-e698b6ae00e2
 document_version_independent_id: 0efa4952-1535-8511-eed8-591631b40112
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/manage-spotlight.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/manage-spotlight
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/manage-spotlight.md
-platformId: eda70fad-42ac-571b-d9bd-3ebe63aa0b6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/manage-spotlight.md
 ---
 
-# Manage the Viva Connections spotlight - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage the Viva Connections spotlight - SharePoint in Microsoft 365
 
 The Viva Connections spotlight dynamically displays content from the home site, news from SharePoint sites, or links to articles or sites above the dashboard in your Connections experience. Experience owners and admins can dynamically populate extra content in the spotlight by selecting SharePoint sites to automatically pull news posts from or by pinning links to content sources, to display up to 11 items at a time.
 

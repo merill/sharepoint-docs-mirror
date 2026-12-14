@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Install the sync app per-machine (Windows) - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to install the OneDrive sync app once for a Windows PC with multiple users.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/per-machine-installation
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cc676573-2815-3573-0afa-fb172e129da6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-11-05T00:00:00.0000000Z
+ms.date: 2024-11-05T00:00:00Z
 ms.reviewer: garezni
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: install-set-up-deploy
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -29,35 +31,23 @@ ms.collection:
 - Strat_OD_admin
 - M365-collaboration
 ms.assetid: 6891b561-a52d-4ade-9f39-b492285e2c9b
-description: In this article, you learn how to install the OneDrive sync app once for a Windows PC with multiple users.
-locale: en-us
 document_id: d03e432e-17b8-cdf8-5cd1-158f19d493e4
 document_version_independent_id: 699feed2-7123-c54d-8e01-4be30466f3e4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/per-machine-installation.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: per-machine-installation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/per-machine-installation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: cc676573-2815-3573-0afa-fb172e129da6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/per-machine-installation.md
 ---
 
-# Install the sync app per-machine (Windows) - SharePoint in Microsoft 365 | Microsoft Learn
+# Install the sync app per-machine (Windows) - SharePoint in Microsoft 365
 
 By default, the OneDrive sync app installs per-user, meaning that you need to install the app for each user on a machine. With the per-machine installation option, you need to install the app once on a PC. This option is especially useful for computers with multiple users and for when you don't want executable files running from a user profile.
 

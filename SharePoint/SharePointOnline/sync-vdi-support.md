@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Use the sync app on virtual desktops - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the OneDrive sync app support for desktop virtualization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sync-vdi-support
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 85eee39b-f045-a76f-ec77-9badef8917ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-08-10T00:00:00.0000000Z
+ms.date: 2025-08-10T00:00:00Z
 ms.reviewer: garezni
 ms.author: ishanikumar
 author: ishanikumar
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -27,35 +29,23 @@ search.appverid:
 ms.collection:
 - Strat_OD_admin
 - M365-collaboration
-description: Learn about the OneDrive sync app support for desktop virtualization.
-locale: en-us
 document_id: 5e538936-5a60-99cb-4ba0-0ff1f79d0d39
 document_version_independent_id: 855d9555-fe75-f7d6-1c33-bb8e2f9ae7d2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sync-vdi-support.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sync-vdi-support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sync-vdi-support.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57ef615f-6bf1-4904-b6dc-96bb1d32c7e9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1aea571c-6f95-42f8-b87e-c4d3aaf4bd7d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-platformId: 85eee39b-f045-a76f-ec77-9badef8917ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sync-vdi-support.md
 ---
 
-# Use the sync app on virtual desktops - SharePoint in Microsoft 365 | Microsoft Learn
+# Use the sync app on virtual desktops - SharePoint in Microsoft 365
 
 For all [supported operating systems](https://support.office.com/article/cc0cb2b8-f446-445c-9b52-d3c2627d681e), the OneDrive sync app supports:
 

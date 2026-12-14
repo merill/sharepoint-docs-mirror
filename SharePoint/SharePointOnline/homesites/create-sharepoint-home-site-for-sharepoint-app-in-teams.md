@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Create a SharePoint home site for the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+description: Create a SharePoint home site for the SharePoint app in Teams
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/create-sharepoint-home-site-for-sharepoint-app-in-teams
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 57cbe345-e894-8d00-97a0-7feecb2e0ffe
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-16T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-16T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,31 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Create a SharePoint home site for the SharePoint app in Teams
-locale: en-us
 document_id: 20ffadce-839f-e0e6-f694-14e0a562b959
 document_version_independent_id: 75ae0074-38d4-a8b0-4cff-7a67e05ed594
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/create-sharepoint-home-site-for-sharepoint-app-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/create-sharepoint-home-site-for-sharepoint-app-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/create-sharepoint-home-site-for-sharepoint-app-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 57cbe345-e894-8d00-97a0-7feecb2e0ffe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/create-sharepoint-home-site-for-sharepoint-app-in-teams.md
 ---
 
-# Create a SharePoint home site for the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+# Create a SharePoint home site for the SharePoint app in Teams - SharePoint in Microsoft 365
 
 Use this guided walkthrough to create a SharePoint home site for your organization so you can use the SharePoint app in Teams. Before you start, learn more about [planning SharePoint home site content](sharepoint-app-in-teams-plan) and [how to launch a healthy portal](/en-us/sharepoint/portal-health).
 

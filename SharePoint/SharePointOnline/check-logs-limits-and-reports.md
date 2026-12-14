@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Check logs, limits and reports - SharePoint in Microsoft 365 | Microsoft Learn
+description: See if the crawler has added content to the search index, and if your users are finding what they're looking for in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/check-logs-limits-and-reports
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b1b27536-feda-34ee-9bf2-1bb2ff758252
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2017-06-14T00:00:00.0000000Z
+ms.date: 2017-06-14T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: platform
@@ -25,33 +27,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 581ea83b-5cb8-4603-80c1-e86eb59909c1
-description: See if the crawler has added content to the search index, and if your users are finding what they're looking for in SharePoint.
-locale: en-us
 document_id: 29e17f59-b027-4994-a928-4ef9f5db58cd
 document_version_independent_id: 10c23c98-44d1-c53d-a6ab-86345cafed85
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/check-logs-limits-and-reports.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: check-logs-limits-and-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/check-logs-limits-and-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: b1b27536-feda-34ee-9bf2-1bb2ff758252
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/check-logs-limits-and-reports.md
 ---
 
-# Check logs, limits and reports - SharePoint in Microsoft 365 | Microsoft Learn
+# Check logs, limits and reports - SharePoint in Microsoft 365
 
 See if the crawler has added content to the search index, and if your users are finding what they're looking for in SharePoint.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage settings and permissions when SharePoint and Teams are integrated - SharePoint in Microsoft 365 | Microsoft Learn
+description: Manage settings and permissions when SharePoint and Teams are integrated.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-teams-sharepoint-experiences
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 640f3b04-72a6-6bb1-459a-939babfec3dc
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-05-07T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-05-07T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -22,37 +24,27 @@ ms.localizationpriority: medium
 ms.collection:
 - Strat_SP_admin
 - M365-collaboration
-ms.custom: 
+ms.custom: ''
 search.appverid:
 - SPO160
 - MET150
-description: Manage settings and permissions when SharePoint and Teams are integrated.
-locale: en-us
 document_id: 9e46ced8-c494-5828-13b1-68d9118e838e
 document_version_independent_id: 044b07e7-3af2-6a3e-bec8-d46f7e6fdc1c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-teams-sharepoint-experiences.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-teams-sharepoint-experiences
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-teams-sharepoint-experiences.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 640f3b04-72a6-6bb1-459a-939babfec3dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-teams-sharepoint-experiences.md
 ---
 
-# Manage settings and permissions when SharePoint and Teams are integrated - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage settings and permissions when SharePoint and Teams are integrated - SharePoint in Microsoft 365
 
 In this article, learn how to manage settings and permissions when Teams and SharePoint are integrated together. Learn more about [integrations between SharePoint and Teams, basic terminology, and structure.](teams-connected-sites)
 

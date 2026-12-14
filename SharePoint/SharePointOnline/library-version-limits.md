@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set version limits for a document library - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article provides guidance on how admins can set version limits for a document library.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/library-version-limits
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 6f8fcd3c-e75f-8ea1-a3b3-d133db99741f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: rekamath
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2024-10-03T00:00:00.0000000Z
+ms.date: 2024-10-03T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: libraries
@@ -23,33 +25,23 @@ search.appverid:
 - SPO160
 - SPS150
 - MET150
-description: This article provides guidance on how admins can set version limits for a document library.
-locale: en-us
 document_id: c8cae62d-15ac-7206-5b90-feeaa5a19e83
 document_version_independent_id: e6a6dfe7-b449-6a13-0a90-30ff84dc033c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/library-version-limits.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: library-version-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/library-version-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 6f8fcd3c-e75f-8ea1-a3b3-d133db99741f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/library-version-limits.md
 ---
 
-# Set version limits for a document library - SharePoint in Microsoft 365 | Microsoft Learn
+# Set version limits for a document library - SharePoint in Microsoft 365
 
 The default version history limits for new document libraries are set by either the organization-level limits or the site-level limits. If the site has its own version history limit, it means the site breaks inheritance from the organization. However, to meet specific content requirements, site admins can decide to [configure versioning for a library](https://support.microsoft.com/en-us/office/enable-and-configure-versioning-for-a-list-or-library-1555d642-23ee-446a-990a-bcab618c7a37).
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Create a site - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article describes how users with at least SharePoint admin permissions can create sites in the SharePoint admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/create-site-collection
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: d0895c8a-1c2e-4d3b-2d25-a2c3cb826e0f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
+ms.date: 2026-06-24T00:00:00Z
 ms.reviewer: metorres
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.custom:
 - TellMe_Admin
@@ -38,33 +40,23 @@ search.appverid:
 - MBS150
 - MET150
 ms.assetid: 3a3d7ab9-5d21-41f1-b4bd-5200071dd539
-description: This article describes how users with at least SharePoint admin permissions can create sites in the SharePoint admin center.
-locale: en-us
 document_id: 0419db4c-9918-fcbe-53b3-4aca315e7703
 document_version_independent_id: 0eca18cd-d073-8a6c-47ba-3e3330d63167
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/create-site-collection.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-site-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/create-site-collection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d0895c8a-1c2e-4d3b-2d25-a2c3cb826e0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/create-site-collection.md
 ---
 
-# Create a site - SharePoint in Microsoft 365 | Microsoft Learn
+# Create a site - SharePoint in Microsoft 365
 
 This article explains how users with at least [SharePoint Administrator](sharepoint-admin-role) permissions in Microsoft 365 can create sites (formerly known as "site collections") in the [SharePoint admin center](https://go.microsoft.com/fwlink/?linkid=2185219). To learn about creating sites and managing users and groups using Microsoft PowerShell, see [Create SharePoint sites and add users with PowerShell](/en-us/microsoft-365/enterprise/create-sharepoint-sites-and-add-users-with-powershell).
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage the search schema in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the search schema and how you can view, create, or change managed properties, and map crawled properties to managed properties to create a customized search experience.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-search-schema
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: defacd2c-79af-92f8-5645-3214e1b2f5fd
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-05-29T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2025-05-29T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -25,31 +27,23 @@ search.appverid:
 ms.assetid: d4fab46d-ba41-4c03-9d4c-32b5b33198b6
 ms.collection: M365-collaboration
 ms.custom: admindeeplinkSPO
-description: Learn about the search schema and how you can view, create, or change managed properties, and map crawled properties to managed properties to create a customized search experience.
-locale: en-us
 document_id: b707d763-4c82-0d68-9cc7-35fb66935d25
 document_version_independent_id: 4da67e73-1af9-ed9d-f367-4048ce5897fd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-search-schema.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-search-schema
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-search-schema.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: defacd2c-79af-92f8-5645-3214e1b2f5fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-search-schema.md
 ---
 
-# Manage the search schema in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage the search schema in SharePoint - SharePoint in Microsoft 365
 
 The search schema controls what users can search for, how users can search it, and how you can present the results on your search websites. By changing the search schema, you can customize the search experience in SharePoint in Microsoft 365.
 

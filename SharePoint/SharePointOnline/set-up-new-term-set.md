@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Set up a new term set - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create a new term set for managed metadata in SharePoint
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/set-up-new-term-set
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e038db47-a9fd-2eae-dd4f-c9e79dfca1e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
+ms.date: 2018-07-11T00:00:00Z
 ms.reviewer: shrganguly
 ms.author: ruihu
 author: maggierui
@@ -25,31 +28,23 @@ search.appverid:
 - OSU150
 - MET150
 ms.assetid: 8255dbdf-1c0a-4987-88d8-8f4a0a980953
-description: Learn how to create a new term set for managed metadata in SharePoint
-locale: en-us
 document_id: 449a5cb7-2200-f64b-ee4f-c0af2c7ba7ad
 document_version_independent_id: 18da722e-9d9a-2858-e4dc-91fd99b7656c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/set-up-new-term-set.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-new-term-set
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/set-up-new-term-set.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: e038db47-a9fd-2eae-dd4f-c9e79dfca1e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/set-up-new-term-set.md
 ---
 
-# Set up a new term set - SharePoint in Microsoft 365 | Microsoft Learn
+# Set up a new term set - SharePoint in Microsoft 365
 
 To add a term set, you must be a contributor, group manager or a term store admin.
 

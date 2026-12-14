@@ -1,50 +1,47 @@
 ---
-layout: Conceptual
 title: How to create and edit permission levels - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create different permission levels for different groups of people within a site collection.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/how-to-create-and-edit-permission-levels
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 76764692-67e4-b5ac-c718-0424112a7f43
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 ROBOTS: NOINDEX
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.collection: M365-collaboration
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: 53c86040-07fa-4ea7-bc55-34ee96b437fe
-description: Learn how to create different permission levels for different groups of people within a site collection.
-locale: en-us
 document_id: db58d185-0ee0-84a4-1569-3ff03555f387
 document_version_independent_id: 95bd3846-4772-6130-a552-0f31df69053d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/how-to-create-and-edit-permission-levels.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: how-to-create-and-edit-permission-levels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/how-to-create-and-edit-permission-levels.md
-platformId: 76764692-67e4-b5ac-c718-0424112a7f43
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/how-to-create-and-edit-permission-levels.md
 ---
 
-# How to create and edit permission levels - SharePoint in Microsoft 365 | Microsoft Learn
+# How to create and edit permission levels - SharePoint in Microsoft 365
 
 While SharePoint offers extensive customization options for site permissions, including custom permission levels, use the built-in SharePoint groups for communication site permissions. Manage team site permissions through the associated Microsoft 365 group. This approach simplifies administration. For more information about managing permissions in the SharePoint modern experience, see [Sharing and permissions in the SharePoint modern experience](modern-experience-sharing-permissions).
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Overview of external sharing in SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the external sharing options in SharePoint and OneDrive in Microsoft 365. These options allow users in your organization to share content with people outside the organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/external-sharing-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b19ad0d3-f2aa-510a-ba5d-f8a8c9a93bef
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: concept-article
 ms.custom:
 - quickshare
@@ -41,35 +43,23 @@ search.appverid:
 - MET150
 ms.assetid: c8a462eb-0723-4b0b-8d0a-70feafe4be85
 customer-intent: As a SharePoint Administrator, I want to understand the external sharing options in SharePoint and OneDrive so that I can securely collaborate with people outside my organization.
-description: Learn about the external sharing options in SharePoint and OneDrive in Microsoft 365. These options allow users in your organization to share content with people outside the organization.
-locale: en-us
 document_id: 6cadc974-5434-4647-6480-996c1e40a2f8
 document_version_independent_id: 7953c446-e5ac-6a46-4ab4-7acd4b75f3b0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/external-sharing-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-sharing-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/external-sharing-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: b19ad0d3-f2aa-510a-ba5d-f8a8c9a93bef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/external-sharing-overview.md
 ---
 
-# Overview of external sharing in SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Overview of external sharing in SharePoint and OneDrive in Microsoft 365 - SharePoint in Microsoft 365
 
 Note
 

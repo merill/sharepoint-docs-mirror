@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Create a SharePoint site ownership policy - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create a SharePoint site ownership policy to manage site ownerships at scale and automate compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/site-ownership-policy
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 772ef454-7521-74a9-0bfa-4893dd2dbb55
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-14T00:00:00.0000000Z
+ms.date: 2026-05-14T00:00:00Z
 ms.reviewer: anupam.francis
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -22,34 +24,26 @@ ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - M365-sam
-ms.custom: 
+ms.custom: ''
 search.appverid: MET150
 ms.assetid: 0ecb2cf5-8882-42b3-a6e9-be6bda30899c
-description: Learn how to create a SharePoint site ownership policy to manage site ownerships at scale and automate compliance.
-locale: en-us
 document_id: cb616d25-4228-a93a-3ad8-8c19b209dc54
 document_version_independent_id: 629b400f-da41-cff6-6c26-ae5ead82d99d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/site-ownership-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: site-ownership-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/site-ownership-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 772ef454-7521-74a9-0bfa-4893dd2dbb55
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/site-ownership-policy.md
 ---
 
-# Create a SharePoint site ownership policy - SharePoint in Microsoft 365 | Microsoft Learn
+# Create a SharePoint site ownership policy - SharePoint in Microsoft 365
 
 Site ownership policies help you identify sites that don't meet your organization's ownership requirements. Use these policies to define ownership criteria, notify responsible users when sites become noncompliant, and take enforcement actions when ownership issues aren't resolved.
 

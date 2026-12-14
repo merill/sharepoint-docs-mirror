@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Assign roles and permissions to manage term sets - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the roles for managing metadata term sets on a SharePoint site, and how to assign people to those roles
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/assign-roles-and-permissions-to-manage-term-sets
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b975e402-34b2-5e6e-a3f2-c4ae2e03bc54
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
+ms.date: 2018-07-11T00:00:00Z
 ms.reviewer: shrganguly
 ms.author: ruihu
 author: maggierui
@@ -18,41 +21,30 @@ ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.custom: admindeeplinkSPO
 search.appverid:
 - SPO160
 - OSU150
 - MET150
 ms.assetid: 951216b9-81ac-4850-9ea0-7ad4c45eb231
-description: Learn about the roles for managing metadata term sets on a SharePoint site, and how to assign people to those roles
-locale: en-us
 document_id: b5356ce0-3900-09a4-c9e7-5d9804302f71
 document_version_independent_id: 7136f8c3-11d7-1bec-9355-26e42787e0b2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/assign-roles-and-permissions-to-manage-term-sets.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: assign-roles-and-permissions-to-manage-term-sets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/assign-roles-and-permissions-to-manage-term-sets.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: b975e402-34b2-5e6e-a3f2-c4ae2e03bc54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/assign-roles-and-permissions-to-manage-term-sets.md
 ---
 
-# Assign roles and permissions to manage term sets - SharePoint in Microsoft 365 | Microsoft Learn
+# Assign roles and permissions to manage term sets - SharePoint in Microsoft 365
 
 The tasks that you can do in the term store are determined by the specific role that you're assigned.
 

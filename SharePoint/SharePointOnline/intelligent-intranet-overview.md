@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Intelligent intranet overview - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn the basics of creating an intelligent intranet.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/intelligent-intranet-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 7b99f1b3-f6b7-98ea-0fcb-f715db8592ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: solution-overview
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -24,40 +26,27 @@ ms.collection:
 - Strat_SP_modern
 - M365-collaboration
 - highpri
-ms.custom:
-- seo-marvel-may2020
+ms.custom: seo-marvel-may2020
 search.appverid:
 - SPO160
 - MET150
-description: In this article, you'll learn the basics of creating an intelligent intranet.
-locale: en-us
 document_id: 4ab8a948-7330-5238-1c04-4a95db4cda5d
 document_version_independent_id: 4597b4bb-3cc6-99b2-ca68-2006cb7c73a5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/intelligent-intranet-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intelligent-intranet-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/intelligent-intranet-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 7b99f1b3-f6b7-98ea-0fcb-f715db8592ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/intelligent-intranet-overview.md
 ---
 
-# Intelligent intranet overview - SharePoint in Microsoft 365 | Microsoft Learn
+# Intelligent intranet overview - SharePoint in Microsoft 365
 
 Keep employees informed and engaged by providing a shared place to securely view and collaborate on content, and to connect and communicate with colleagues. Build community and culture within your organization by bringing people together through events, networking opportunities, and strategic communication channels. Personalize, share, and manage organizational news and shared content to drive organizational efficiencies securely on any device.
 

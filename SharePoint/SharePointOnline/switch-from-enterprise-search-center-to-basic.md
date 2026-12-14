@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Switch between an Enterprise Search Center and Basic in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to swap your default search center from Enterprise back to Basic and vice versa.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/switch-from-enterprise-search-center-to-basic
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 99c4c9bf-911a-52e9-89e2-fa0e7025e653
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2024-10-07T00:00:00.0000000Z
+ms.date: 2024-10-07T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: upgrade-and-migration-article
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.collection: M365-collaboration
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how to swap your default search center from Enterprise back to Basic and vice versa.
-locale: en-us
+search.appverid: MET150
 document_id: e3e4a666-0135-e88b-a13d-cde7265e653c
 document_version_independent_id: 6e8f4af8-1f2c-c98e-e5a6-94150b59573d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/switch-from-enterprise-search-center-to-basic.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: switch-from-enterprise-search-center-to-basic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/switch-from-enterprise-search-center-to-basic.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 99c4c9bf-911a-52e9-89e2-fa0e7025e653
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/switch-from-enterprise-search-center-to-basic.md
 ---
 
-# Switch between an Enterprise Search Center and Basic in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Switch between an Enterprise Search Center and Basic in SharePoint - SharePoint in Microsoft 365
 
 The Basic Search Center is a classic search experience. To offer your users a richer search experience, you can do one of the two things:
 

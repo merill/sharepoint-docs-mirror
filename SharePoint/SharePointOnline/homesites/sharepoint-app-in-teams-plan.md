@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Plan, build, and launch a SharePoint home site for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about how to plan, build, and launch the main SharePoint landing site for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-plan
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e0fc2e2b-f3e5-a86c-a2b7-df3b60b2cc14
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-13T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-13T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -24,37 +26,28 @@ ms.collection:
 - M365-collaboration
 - m365solution-scenario
 - m365solution-spintranet
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 search.appverid:
 - SPO160
 - MET150
 - BSA160
-description: Learn about how to plan, build, and launch the main SharePoint landing site for your organization.
-locale: en-us
 document_id: 000496c3-d564-0972-bc93-0c0c64db68d8
 document_version_independent_id: a3cc6ba7-3c3e-04b0-fdea-be4461040582
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/sharepoint-app-in-teams-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: e0fc2e2b-f3e5-a86c-a2b7-df3b60b2cc14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-plan.md
 ---
 
-# Plan, build, and launch a SharePoint home site for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan, build, and launch a SharePoint home site for your organization - SharePoint in Microsoft 365
 
 A SharePoint home site provides a customized landing experience that reflects the organization’s brand, voice, and priorities. A SharePoint home site also serves as the gateway to other portals in your organization’s intranet. It is the base SharePoint component when designing and implementing for the SharePoint app in Teams (formerly Viva Connections). Think of SharePoint home sites as an *add-on* to your intranet design. SharePoint home sites are communication sites that have special capabilities such as being marked as an official source of news in the organization. Consider making your organization's root site the SharePoint home site.
 

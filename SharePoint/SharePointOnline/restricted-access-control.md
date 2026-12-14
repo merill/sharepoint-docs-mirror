@@ -1,27 +1,28 @@
 ---
-layout: Conceptual
 title: Restrict SharePoint site access with Microsoft 365 groups and Microsoft Entra security groups - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to restrict access to SharePoint sites to members of a Microsoft 365 or Microsoft Entra security group.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restricted-access-control
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 95895a5a-633e-873d-e38f-b97ebecf78cb
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-07-30T00:00:00Z
 ms.reviewer: nibandyo
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As a SharePoint administrator, I want to restrict access to specific SharePoint sites and content by security groups.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
+ms.custom: has-azure-ad-ps-ref
 ms.collection:
 - M365-collaboration
 - M365-sam
@@ -29,36 +30,24 @@ ms.collection:
 - Tier2
 - ContentEngagementFY24
 - trust-pod
-search.appverid: 
-description: Learn how to restrict access to SharePoint sites to members of a Microsoft 365 or Microsoft Entra security group.
-locale: en-us
+search.appverid: ''
 document_id: d2a6bba1-8b74-6bf5-ba60-3871122334d6
 document_version_independent_id: c607ed10-e61d-ed04-3b44-d7e07ca8d934
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restricted-access-control.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restricted-access-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restricted-access-control.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 95895a5a-633e-873d-e38f-b97ebecf78cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restricted-access-control.md
 ---
 
-# Restrict SharePoint site access with Microsoft 365 groups and Microsoft Entra security groups - SharePoint in Microsoft 365 | Microsoft Learn
+# Restrict SharePoint site access with Microsoft 365 groups and Microsoft Entra security groups - SharePoint in Microsoft 365
 
 Restricted site access control (also referred to as *restricted access control* or *site access restriction*) helps prevent oversharing by designating access of SharePoint sites and its content to users in the specific control group. Users not in the specified group can't access the site or its content, even if they had prior permissions or a shared link. You can apply this policy on Microsoft 365 group-connected, Teams-connected, nongroup connected sites, and OneDrive by using Microsoft 365 groups or Microsoft Entra security groups.
 

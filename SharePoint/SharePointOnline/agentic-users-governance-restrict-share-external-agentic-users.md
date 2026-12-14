@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Restrict external sharing by agentic users in SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Restrict external sharing for agentic users in SharePoint and OneDrive. Learn how to configure the tenant-level policy with PowerShell to keep content internal.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/agentic-users-governance-restrict-share-external-agentic-users
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 6a7e3b4b-1958-6200-ec06-73ae87aca64f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Restrict external sharing for agentic users in SharePoint and OneDrive. Learn how to configure the tenant-level policy with PowerShell to keep content internal.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: how-to
 ms.collection: bap-ai-copilot
 author: steph-kent-ms
@@ -19,32 +21,23 @@ audience: Admin
 f1.keywords: NOCSH
 ms.service: sharepoint-online
 ms.subservice: admin
-locale: en-us
 document_id: d981ef0c-704c-62ce-1cee-e36be1efdaf8
 document_version_independent_id: 8cf48d0c-3e4d-2683-e802-86840b96d964
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/agentic-users-governance-restrict-share-external-agentic-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agentic-users-governance-restrict-share-external-agentic-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/agentic-users-governance-restrict-share-external-agentic-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 6a7e3b4b-1958-6200-ec06-73ae87aca64f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/agentic-users-governance-restrict-share-external-agentic-users.md
 ---
 
-# Restrict external sharing by agentic users in SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Restrict external sharing by agentic users in SharePoint and OneDrive - SharePoint in Microsoft 365
 
 Agentic users, also known as agents with identities, increasingly work alongside the people in your organization. Each agentic user acts as an agent that emulates human capabilities and handles complex tasks, operating much like a virtual employee. As part of Microsoft Agent 365, every agentic user gets its own identity in Microsoft 365, including a mailbox, a OneDrive account, and Teams chat.
 

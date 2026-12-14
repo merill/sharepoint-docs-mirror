@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Get started planning your intranet - SharePoint in Microsoft 365 | Microsoft Learn
+description: Get started planning, building, and launching your intranet
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/intranet-get-started
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: d7aba009-5ded-0d7a-6bda-d9364c7dc9a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -18,39 +21,27 @@ ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Get started planning, building, and launching your intranet
 ms.collection:
 - m365solution-spintranet
 - m365solution-scenario
 - highpri
-locale: en-us
 document_id: 0ab53b0f-65a9-96a1-ca88-f2f9a857eb44
 document_version_independent_id: bc85b08d-0b3c-0f29-c378-2facf12f93d6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/intranet-get-started.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intranet-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/intranet-get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d7f8710e-fbb0-4d09-b930-11c1b544a877
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d01d0bfd-3c23-4b54-82d6-f9d06ad11cbd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/deb137bf-5bfd-48db-9740-aeec6d9667dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/da7889d8-fed4-4c4c-a52d-b6a3ea4ce02a
-platformId: d7aba009-5ded-0d7a-6bda-d9364c7dc9a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/intranet-get-started.md
 ---
 
-# Get started planning your intranet - SharePoint in Microsoft 365 | Microsoft Learn
+# Get started planning your intranet - SharePoint in Microsoft 365
 
 Now that you are familiar with the key success factors, phases, roles, and tasks needed to create an intelligent intranet, review next steps and get started planning.
 

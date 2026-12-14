@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage site storage limits in SharePoint in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn how to use the SharePoint admin center to manage the storage limits for sites in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-site-collection-storage-limits
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f5636a18-b92e-7b13-0df0-c294b87909f6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-07-30T00:00:00Z
 ms.reviewer: trgreen
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -32,33 +34,23 @@ search.appverid:
 - GSP150
 - MET150
 ms.assetid: 77389c2c-8e7e-4b16-ab97-1c7103784b08
-description: In this article, you'll learn how to use the SharePoint admin center to manage the storage limits for sites in your organization.
-locale: en-us
 document_id: d657793d-ad57-3801-6586-9c36b949386f
 document_version_independent_id: ce570a07-c861-b43c-67c3-088780ee8fec
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-site-collection-storage-limits.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-site-collection-storage-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-site-collection-storage-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: f5636a18-b92e-7b13-0df0-c294b87909f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-site-collection-storage-limits.md
 ---
 
-# Manage site storage limits in SharePoint in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage site storage limits in SharePoint in Microsoft 365 - SharePoint in Microsoft 365
 
 The amount of SharePoint space your organization has is based on the number of licenses (see [SharePoint Limits](/en-us/office365/servicedescriptions/sharepoint-online-service-description/sharepoint-online-limits)) you have. If you're a Global Administrator in Microsoft 365, you can [Add storage space for your subscription](/en-us/office365/admin/subscriptions-and-billing/add-storage-space) if you run out of storage space.
 

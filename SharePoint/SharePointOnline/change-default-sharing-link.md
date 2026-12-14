@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Change the default sharing link for a site - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to change the default sharing link for a specific site. You can change this setting at the organization level and at the site level.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/change-default-sharing-link
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 774a5048-83d6-2860-528c-bbb16aacb18b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As a SharePoint Administrator, I want to change the default sharing link type for a specific site so that I can control the default permissions users see when sharing.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.custom:
 - WSSCentralAdmin_SharingLinkTypeLearnMore
@@ -34,31 +36,23 @@ search.appverid:
 - GSP150
 - MET150
 ms.assetid: 81b763af-f301-4226-8842-8d13bd07face
-description: Learn how to change the default sharing link for a specific site. You can change this setting at the organization level and at the site level.
-locale: en-us
 document_id: 7d4d52c4-16bf-1a8c-ae40-e19e82976c8a
 document_version_independent_id: 1d13e7f9-8c1d-043a-5929-3d4622b3d9e5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/change-default-sharing-link.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: change-default-sharing-link
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/change-default-sharing-link.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 774a5048-83d6-2860-528c-bbb16aacb18b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/change-default-sharing-link.md
 ---
 
-# Change the default sharing link for a site - SharePoint in Microsoft 365 | Microsoft Learn
+# Change the default sharing link for a site - SharePoint in Microsoft 365
 
 In Microsoft SharePoint, users can share files and folders by sending a link. They should select a link type based on the people to whom they want to give permission. The following link types are available:
 

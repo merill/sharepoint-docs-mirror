@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: 'Overview: SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn'
+description: Learn how to use the SharePoint app in Microsoft Teams to engage and unite your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 93f2afb8-0eca-5a13-c32d-805d591f3b89
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-23T00:00:00.0000000Z
+ms.date: 2026-06-23T00:00:00Z
 ms.reviewer: evanatkin
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -34,27 +36,23 @@ search.appverid:
 - SPO160
 - MET150f
 ms.custom: intro-overview
-description: Learn how to use the SharePoint app in Microsoft Teams to engage and unite your organization.
-locale: en-us
 document_id: 9348b124-53a4-f9be-0c80-5f9f152fd998
 document_version_independent_id: 8bc71420-80a2-8cc7-ef76-d293f9fac88c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/sharepoint-app-in-teams-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-overview.md
-platformId: 93f2afb8-0eca-5a13-c32d-805d591f3b89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-overview.md
 ---
 
-# Overview: SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+# Overview: SharePoint app in Teams - SharePoint in Microsoft 365
 
 The SharePoint app in Teams, formerly Viva Connections, brings full SharePoint capabilities into Microsoft Teams. It is built on the SharePoint home site technology. A SharePoint home site provides a customized landing experience that reflects the organization’s brand, voice, and priorities. A SharePoint home site also serves as the gateway to other portals in your organization’s intranet. The SharePoint app in Teams is customizable and can be accessed through Microsoft Teams or the web from your desktop, mobile, or table device.
 

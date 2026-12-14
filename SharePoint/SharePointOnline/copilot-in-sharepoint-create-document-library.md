@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Create document library with AI - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use and create a SharePoint document library with AI.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-create-document-library
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 795ef557-f42c-6d5e-1dfa-1aab896baee3
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-09-24T00:00:00.0000000Z
+ms.date: 2026-09-24T00:00:00Z
 ms.update-cycle: 180-days
 ms.author: karlha
 author: cjtancortex
 manager: corywink
 audience: Admin
-f1.keywords:
-- NOCSH
-ROBOTS: 
+f1.keywords: NOCSH
+ROBOTS: ''
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -23,29 +25,24 @@ ms.collection:
 - M365-collaboration
 - m365copilot
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how to use and create a SharePoint document library with AI.
-locale: en-us
+search.appverid: MET150
 document_id: fbce7038-ba63-c21d-6f11-59c906b2bd89
 document_version_independent_id: c0d11328-2cfa-0c87-31f0-ecf2a1f80d70
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/copilot-in-sharepoint-create-document-library.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-sharepoint-create-document-library
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/copilot-in-sharepoint-create-document-library.md
-platformId: 795ef557-f42c-6d5e-1dfa-1aab896baee3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/copilot-in-sharepoint-create-document-library.md
 ---
 
-# Create document library with AI - SharePoint in Microsoft 365 | Microsoft Learn
+# Create document library with AI - SharePoint in Microsoft 365
 
 By using Copilot in SharePoint to create a document library, you can go from a simple description to a well configured, metadata-rich document library. Instead of manually creating a library, defining columns, and setting up tagging rules, describe what the library is for and optionally provide a sample file. Copilot in SharePoint then generates the library name, description, and a complete metadata schema - with columns that automatically tag new documents as they're added.
 

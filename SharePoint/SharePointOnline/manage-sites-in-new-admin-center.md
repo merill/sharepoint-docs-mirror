@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage sites in the SharePoint admin center - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about tasks you can perform on the Active sites page of the SharePoint admin center, such as view site details, view and change site membership, and change a site's hub association.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-sites-in-new-admin-center
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ac725de3-4d18-68c3-0970-490ab8451a92
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-17T00:00:00.0000000Z
+ms.date: 2025-04-17T00:00:00Z
 ms.reviewer: daminasy
 ms.author: deniseb
 author: denisebmsft
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -31,33 +33,23 @@ search.appverid:
 - MET150
 - BSA160
 ms.assetid: d8c63491-0410-405c-880a-8cef7fa4480a
-description: In this article, you learn about tasks you can perform on the Active sites page of the SharePoint admin center, such as view site details, view and change site membership, and change a site's hub association.
-locale: en-us
 document_id: 3c744272-76d3-f60a-9d06-570d36ffb529
 document_version_independent_id: 24208c34-c0f1-4ab0-5d92-9c3997211729
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-sites-in-new-admin-center.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-sites-in-new-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-sites-in-new-admin-center.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ac725de3-4d18-68c3-0970-490ab8451a92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-sites-in-new-admin-center.md
 ---
 
-# Manage sites in the SharePoint admin center - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage sites in the SharePoint admin center - SharePoint in Microsoft 365
 
 The [**Active sites** page](https://go.microsoft.com/fwlink/?linkid=2185220) of the SharePoint admin center lets you view the SharePoint sites in your organization, including communication sites, channel sites, and sites that belong to Microsoft 365 groups. It also lets you [sort and filter sites](customize-admin-center-site-list), search for a site, and create new sites. The Active sites page lists the root website for each site collection.
 

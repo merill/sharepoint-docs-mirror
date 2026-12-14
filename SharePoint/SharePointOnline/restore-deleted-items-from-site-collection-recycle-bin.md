@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Restore deleted items from the site collection recycle bin - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to manage the SharePoint Site Collection recycle bin for SharePoint Online.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restore-deleted-items-from-site-collection-recycle-bin
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b6034cb9-90aa-d2c9-87d1-aa61ae60865b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Learn how to manage the SharePoint Site Collection recycle bin for SharePoint Online.
 ms.author: jillth
 author: JillTh
 manager: jmcdowe
-ms.reviewer: 
+ms.reviewer: ''
 audience: Admin
 ms.topic: how-to
 ms.service: sharepoint-online
-ms.date: 2026-08-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-28T00:00:00Z
 document_id: a2e62437-f83b-dd2d-ca9a-d43fe445544a
 document_version_independent_id: 471ff1f2-d31a-23b5-7389-63894ffb3806
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restore-deleted-items-from-site-collection-recycle-bin.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restore-deleted-items-from-site-collection-recycle-bin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restore-deleted-items-from-site-collection-recycle-bin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b6034cb9-90aa-d2c9-87d1-aa61ae60865b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restore-deleted-items-from-site-collection-recycle-bin.md
 ---
 
-# Restore deleted items from the site collection recycle bin - SharePoint in Microsoft 365 | Microsoft Learn
+# Restore deleted items from the site collection recycle bin - SharePoint in Microsoft 365
 
 When you delete items (including OneDrive files) from a SharePoint site, they're sent to the site Recycle Bin (also called the first-stage Recycle Bin), from where you can restore them if you need to. When you delete items from a site Recycle Bin, they're sent to the site collection Recycle Bin (also called the second-stage Recycle Bin). The first-stage Recycle Bin contributes to the storage-used metric while the second-stage Recycle Bin does not.
 

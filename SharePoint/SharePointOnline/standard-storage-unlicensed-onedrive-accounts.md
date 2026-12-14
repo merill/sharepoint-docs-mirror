@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Standard storage for unlicensed OneDrive accounts - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to manage Standard storage for unlicensed OneDrive accounts, including the tenant-wide active-storage period and per-account reactivation dates.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/standard-storage-unlicensed-onedrive-accounts
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1288effe-09e4-cae0-9418-d10cc8c979e6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.author: trgreen
 author: trent-green
 manager: leeclontz
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -21,35 +23,23 @@ ms.collection:
 - Strat_OD_admin
 - M365-collaboration
 - Essentials-manage
-description: Learn how to manage Standard storage for unlicensed OneDrive accounts, including the tenant-wide active-storage period and per-account reactivation dates.
-locale: en-us
 document_id: f2c6a37d-d832-fc3b-e3cc-28f86412687a
 document_version_independent_id: 6523ee1c-5128-0cd6-a348-9856255738f3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/standard-storage-unlicensed-onedrive-accounts.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standard-storage-unlicensed-onedrive-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/standard-storage-unlicensed-onedrive-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 1288effe-09e4-cae0-9418-d10cc8c979e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/standard-storage-unlicensed-onedrive-accounts.md
 ---
 
-# Standard storage for unlicensed OneDrive accounts - SharePoint in Microsoft 365 | Microsoft Learn
+# Standard storage for unlicensed OneDrive accounts - SharePoint in Microsoft 365
 
 ## Overview
 

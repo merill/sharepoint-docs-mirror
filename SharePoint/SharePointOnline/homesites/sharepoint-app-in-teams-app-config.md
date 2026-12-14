@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure the SharePoint App for Teams - SharePoint in Microsoft 365 | Microsoft Learn
+description: Instructions on how to set the landing experiences for the SharePoint Teams apps on mobile and desktop
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/sharepoint-app-in-teams-app-config
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 13e19853-cedb-ba34-7856-d3701f40672a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Instructions on how to set the landing experiences for the SharePoint Teams apps on mobile and desktop
 author: divyachapan
 ms.author: dipadur
 manager: elizapo
 ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.topic: how-to
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 23fad17d-b530-3586-b0cb-21e51dc63be2
 document_version_independent_id: a4214936-dca4-d64e-5876-6cc970db23e8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-app-config.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/sharepoint-app-in-teams-app-config
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-app-config.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 13e19853-cedb-ba34-7856-d3701f40672a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/sharepoint-app-in-teams-app-config.md
 ---
 
-# Configure the SharePoint App for Teams - SharePoint in Microsoft 365 | Microsoft Learn
+# Configure the SharePoint App for Teams - SharePoint in Microsoft 365
 
 The SharePoint app in Teams configuration flow gives home site owners control over how the app appears for everyone in their organization — both on mobile and desktop. Home site owners can choose which tabs are shown, the order they appear in, and whether the desktop experience opens with the home site or the preset layout.
 

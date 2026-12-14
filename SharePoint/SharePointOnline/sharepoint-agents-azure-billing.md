@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Set up SharePoint agents for pay-as-you-go billing - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to set up SharePoint agents for pay-as-you-go billing.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-agents-azure-billing
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e7bb8455-630c-7ebd-cc46-4e913f4f88d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-15T00:00:00.0000000Z
+ms.date: 2026-10-15T00:00:00Z
 ms.update-cycle: 180-days
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: deniseb
 author: cjtancortex
 manager: corywink
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ROBOTS: NOINDEX, NOFOLLOW
 ms.topic: how-to
 ms.service: sharepoint-online
@@ -25,27 +27,23 @@ ms.collection:
 - m365copilot
 - magic-ai-copilot
 - Tier2
-description: In this article, you learn how to set up SharePoint agents for pay-as-you-go billing.
-locale: en-us
 document_id: 3c44b12b-1235-8202-861d-99a061d49a6b
 document_version_independent_id: 590b9236-30e8-f012-1935-1d9da2195bdf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-agents-azure-billing.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-agents-azure-billing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-agents-azure-billing.md
-platformId: e7bb8455-630c-7ebd-cc46-4e913f4f88d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-agents-azure-billing.md
 ---
 
-# Set up SharePoint agents for pay-as-you-go billing - SharePoint in Microsoft 365 | Microsoft Learn
+# Set up SharePoint agents for pay-as-you-go billing - SharePoint in Microsoft 365
 
 Important
 

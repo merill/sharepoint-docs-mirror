@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Intelligent intranet roles and tasks - SharePoint in Microsoft 365 | Microsoft Learn
+description: Introduction to roles, tasks, and timelines when deploying a SharePoint intranet.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/intranet-roles-tasks
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 91b976bc-09bb-4a3a-74df-e821ba96ea14
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -18,35 +21,27 @@ ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Introduction to roles, tasks, and timelines when deploying a SharePoint intranet.
 ms.collection:
 - m365solution-spintranet
 - m365solution-scenario
 - highpri
-locale: en-us
 document_id: aade0ae3-162e-c946-bb76-58d8aab252af
 document_version_independent_id: f22dc636-f039-8be8-e524-ce146739a1d7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/intranet-roles-tasks.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intranet-roles-tasks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/intranet-roles-tasks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 91b976bc-09bb-4a3a-74df-e821ba96ea14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/intranet-roles-tasks.md
 ---
 
-# Intelligent intranet roles and tasks - SharePoint in Microsoft 365 | Microsoft Learn
+# Intelligent intranet roles and tasks - SharePoint in Microsoft 365
 
 When planning to create, or update, your organization's intranet, there will be several people involved. The best intranet teams aren't large but contain the right partners and stakeholder who can make decisions that serve the entire organization.
 

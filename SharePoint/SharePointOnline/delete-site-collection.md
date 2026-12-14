@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Delete a site - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn how to delete SharePoint sites in the SharePoint admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/delete-site-collection
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4ac30a8d-f8d5-79ce-9318-3166a740b395
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-05-28T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-05-28T00:00:00Z
+ms.reviewer: ''
 manager: jtremper
 ms.author: ruihu
 author: maggierui
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -30,35 +32,23 @@ search.appverid:
 - MET150
 ms.localizationpriority: medium
 ms.assetid: 4dc86d69-84c9-426c-b83f-e6e674722d85
-description: In this article, you'll learn how to delete SharePoint sites in the SharePoint admin center.
-locale: en-us
 document_id: a3bd11d3-f2a4-2811-09bd-449c3c3607da
 document_version_independent_id: 2f47da99-02e6-3357-ed41-b28bd5190907
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/delete-site-collection.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: delete-site-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/delete-site-collection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 4ac30a8d-f8d5-79ce-9318-3166a740b395
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/delete-site-collection.md
 ---
 
-# Delete a site - SharePoint in Microsoft 365 | Microsoft Learn
+# Delete a site - SharePoint in Microsoft 365
 
 When you, as a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) and [above](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365, delete a site (previously called a "site collection"), it's retained as a deleted site for 93 days. Deleting a site deletes everything within it, including:
 

@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Understanding permission levels in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about permission levels in SharePoint and about the permissions that are associated with each level.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/understanding-permission-levels
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 8fda7a60-ed2e-98d5-2b0b-db8947221ff9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-30T00:00:00.0000000Z
+ms.date: 2025-04-30T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: ITPro
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: reference
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.collection: M365-collaboration
 ms.localizationpriority: high
 ms.assetid: 87ecbb0e-6550-491a-8826-c075e4859848
-description: Learn about permission levels in SharePoint and about the permissions that are associated with each level.
-locale: en-us
 document_id: 2f072d4a-23e6-d73f-397e-4ffc000570a9
 document_version_independent_id: 1ee08317-82cd-9f23-a1e9-d2380fb7ff78
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/understanding-permission-levels.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: understanding-permission-levels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/understanding-permission-levels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 8fda7a60-ed2e-98d5-2b0b-db8947221ff9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/understanding-permission-levels.md
 ---
 
-# Understanding permission levels in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Understanding permission levels in SharePoint - SharePoint in Microsoft 365
 
 While SharePoint offers various permission levels for sites, use the built-in SharePoint groups for communication sites and manage team site permissions through the associated Microsoft 365 group. This approach makes administration easier. For information about managing permissions in the SharePoint modern experience, see [Sharing and permissions in the SharePoint modern experience](modern-experience-sharing-permissions).
 

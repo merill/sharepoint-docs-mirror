@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Allow only members in specific security groups to share SharePoint and OneDrive files and folders externally - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to manage security groups for sharing files and folders in SharePoint and OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-security-groups
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 7d3260f5-1f8f-bc9a-54b9-60b0fcb6fc8f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
@@ -25,33 +28,23 @@ ms.custom: admindeeplinkSPO
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to manage security groups for sharing files and folders in SharePoint and OneDrive.
-locale: en-us
 document_id: ab9f7bfd-4962-7f83-b09c-6ee338296ec3
 document_version_independent_id: d0fc2b43-93e7-a8c0-f541-557a65cc9256
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-security-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-security-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-security-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 7d3260f5-1f8f-bc9a-54b9-60b0fcb6fc8f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-security-groups.md
 ---
 
-# Allow only members in specific security groups to share SharePoint and OneDrive files and folders externally - SharePoint in Microsoft 365 | Microsoft Learn
+# Allow only members in specific security groups to share SharePoint and OneDrive files and folders externally - SharePoint in Microsoft 365
 
 As a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) or [other administrator](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365, you can restrict external sharing of SharePoint and OneDrive content so that only users in specific security groups can share externally. The users in these security groups must be allowed to invite guests in the [Microsoft Entra guest invite settings](/en-us/azure/active-directory/external-identities/external-collaboration-settings-configure).
 

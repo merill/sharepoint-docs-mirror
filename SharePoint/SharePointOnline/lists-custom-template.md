@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Custom list templates - SharePoint in Microsoft 365 | Microsoft Learn
+description: Add and remove custom templates and change who has permission to access them.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/lists-custom-template
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: dd16bda4-d8bb-c6e6-fad6-b0b1303c9f96
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.reviewer: hasaladi
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: lists
@@ -22,35 +24,24 @@ ms.localizationpriority: medium
 search.appverid:
 - SPO160
 - MET150
-ms.collection:
-- M365-collaboration
-description: Add and remove custom templates and change who has permission to access them.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 6665386e-1ad4-e9d3-565b-4b3cb3c3ea99
 document_version_independent_id: 870237f7-66ec-270e-1372-c993e8dedbe9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/lists-custom-template.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: lists-custom-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/lists-custom-template.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: dd16bda4-d8bb-c6e6-fad6-b0b1303c9f96
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/lists-custom-template.md
 ---
 
-# Custom list templates - SharePoint in Microsoft 365 | Microsoft Learn
+# Custom list templates - SharePoint in Microsoft 365
 
 As a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) and [above](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365, you can provide custom list templates for users in your organization. When users create new lists, they can select from these templates alongside the built-in templates from Microsoft. This feature enables your organization to create repeatable list solutions (in SharePoint, Teams, and within the Lists app itself).
 

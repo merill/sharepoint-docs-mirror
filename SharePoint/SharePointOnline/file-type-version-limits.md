@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: File Type Version Limits - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how SharePoint uses file-type–specific version limits to manage storage.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/file-type-version-limits
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 61743fdd-37a3-93db-2af4-1cd711695706
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Learn how SharePoint uses file-type–specific version limits to manage storage.
 author: blarrywangmsft
 manager: yigitd
 ms.author: blarrywang
 ms.service: sharepoint-online
 ms.subservice: platform
 ms.topic: concept-article
-ms.date: 2025-12-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-12T00:00:00Z
 document_id: f1efab52-cbb4-cc6e-32c7-3e3dbcaf417b
 document_version_independent_id: bfe306b1-7cec-4f02-eff4-44e6a706eeb3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/file-type-version-limits.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: file-type-version-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/file-type-version-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 61743fdd-37a3-93db-2af4-1cd711695706
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/file-type-version-limits.md
 ---
 
-# File Type Version Limits - SharePoint in Microsoft 365 | Microsoft Learn
+# File Type Version Limits - SharePoint in Microsoft 365
 
 SharePoint supports file-type–specific version history limits. It gives organizations finer control over how versions are retained by allowing certain file types to use different version limits than the default library settings.
 

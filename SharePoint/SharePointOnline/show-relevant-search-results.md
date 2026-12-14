@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Show the right search results - SharePoint in Microsoft 365 | Microsoft Learn
+description: All search results are not relevant to everyone all the time. Learn how you can help users find exactly the results they're looking for in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/show-relevant-search-results
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 3c8a5df8-e99b-e925-a108-6d2a8c557034
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-07-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -24,33 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 02b36b7c-c1e1-4d73-9a92-5658389ed4b6
-description: All search results are not relevant to everyone all the time. Learn how you can help users find exactly the results they're looking for in SharePoint.
-locale: en-us
 document_id: eff3c5a8-5f21-74fb-0492-224ca0060ff1
 document_version_independent_id: 72ec4094-8599-8e52-c8a2-1e7331a06c73
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/show-relevant-search-results.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: show-relevant-search-results
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/show-relevant-search-results.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 3c8a5df8-e99b-e925-a108-6d2a8c557034
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/show-relevant-search-results.md
 ---
 
-# Show the right search results - SharePoint in Microsoft 365 | Microsoft Learn
+# Show the right search results - SharePoint in Microsoft 365
 
 All search results are not relevant to everyone all the time. Learn how you can help users find exactly the results they're looking for in SharePoint. SharePoint has both a classic and a modern search experience, [learn about the differences between the classic and modern search experiences in SharePoint](differences-classic-modern-search).
 

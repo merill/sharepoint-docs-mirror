@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Set up a site template for your hub site - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you will learn how to run scripts on sites when they're associated with a hub site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/set-up-site-design-hub-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ff12cb3b-4c97-ba9b-e5cc-e370c3aab145
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.reviewer: metorres
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -33,33 +35,23 @@ search.appverid:
 - BCS160
 - GSP150
 - MET150
-description: In this article, you will learn how to run scripts on sites when they're associated with a hub site.
-locale: en-us
 document_id: bd09eee5-c545-e689-1194-e6b6cd70d63c
 document_version_independent_id: 81523a20-4bed-a41c-9f5e-e5b5200d2f75
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/set-up-site-design-hub-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-site-design-hub-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/set-up-site-design-hub-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: ff12cb3b-4c97-ba9b-e5cc-e370c3aab145
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/set-up-site-design-hub-site.md
 ---
 
-# Set up a site template for your hub site - SharePoint in Microsoft 365 | Microsoft Learn
+# Set up a site template for your hub site - SharePoint in Microsoft 365
 
 A site template is one or more site scripts that Microsoft SharePoint runs when a site is associated with a hub site. Actions describe changes to apply to the new site, such as creating a new list or adding nodes to the site navigation. Site templates provide reusable lists and custom actions so your users can quickly get started with the features they need.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Translate documents in OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the document translation service in OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/onedrive-document-translation
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 60646322-cfb0-fba1-85fb-55a8a322342f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,43 +14,30 @@ ms.author: chucked
 author: MachelleTranMSFT
 manager: jtremper
 ms.reviewer: karlha
-ms.date: 2025-08-01T00:00:00.0000000Z
+ms.date: 2025-08-01T00:00:00Z
 audience: admin
 ms.topic: how-to
 ms.service: onedrive
-search.appverid: 
-ms.collection:
-- enabler-strategic
+search.appverid: ''
+ms.collection: enabler-strategic
 ms.localizationpriority: medium
-description: Learn about the document translation service in OneDrive.
-locale: en-us
 document_id: 60e1d4f7-b57a-648c-651c-dc45092d9013
 document_version_independent_id: 45dd69a3-4749-66f3-45b5-482e099b712a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/onedrive-document-translation.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onedrive-document-translation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/onedrive-document-translation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 60646322-cfb0-fba1-85fb-55a8a322342f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/onedrive-document-translation.md
 ---
 
-# Translate documents in OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Translate documents in OneDrive - SharePoint in Microsoft 365
 
 Note
 

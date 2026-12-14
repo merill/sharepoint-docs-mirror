@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Allow or prevent custom scripts in SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to allow or block custom scripts on SharePoint sites to manage security and enable or restrict advanced features for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/allow-or-prevent-custom-script
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 7d7eddad-94b1-6630-c8b1-af8ec334a53c
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: lucaband
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
-ms.date: 2026-02-03T00:00:00.0000000Z
+ms.date: 2026-02-03T00:00:00Z
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.custom:
 - O365M_NoScript
@@ -32,31 +34,23 @@ search.appverid:
 - ODB150
 - BSA160
 - MET150
-description: Learn how to allow or block custom scripts on SharePoint sites to manage security and enable or restrict advanced features for your organization.
-locale: en-us
 document_id: aa561c35-c73d-32d1-a553-5c96ce179a8c
 document_version_independent_id: 819af39f-8ee0-e7f8-f591-09d464225e50
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/allow-or-prevent-custom-script.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: allow-or-prevent-custom-script
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/allow-or-prevent-custom-script.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 7d7eddad-94b1-6630-c8b1-af8ec334a53c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/allow-or-prevent-custom-script.md
 ---
 
-# Allow or prevent custom scripts in SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Allow or prevent custom scripts in SharePoint sites - SharePoint in Microsoft 365
 
 As a [SharePoint Administrator](sharepoint-admin-role) in Microsoft 365, you can temporarily allow the use of custom scripts in SharePoint sites. By using custom scripts, users can operate with some classic features, like using the script editor web part. Users can also change the look, feel, and behavior of sites and pages to meet organizational objectives or individual needs.
 

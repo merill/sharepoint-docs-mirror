@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: SharePoint Admin Agent overview - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about how to use the SharePoint Admin Agent in SharePoint Advanced Management to help you manage permissions, storage, and site lifecycle tasks more efficiently.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/content-governance-agent
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 88779be4-8be4-5f52-04f0-87fb1029f249
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-09T00:00:00.0000000Z
+ms.date: 2026-10-09T00:00:00Z
 ms.reviewer: daminasy
 ms.author: deniseb
 author: denisebmsft
@@ -26,34 +29,25 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - M365-sam
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn about how to use the SharePoint Admin Agent in SharePoint Advanced Management to help you manage permissions, storage, and site lifecycle tasks more efficiently.
-locale: en-us
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 document_id: d420782f-9f4d-961a-54fe-0dbdb7ff04a5
 document_version_independent_id: 8456f12a-24f1-d130-e086-9a59e936cd61
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/content-governance-agent.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: content-governance-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/content-governance-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 88779be4-8be4-5f52-04f0-87fb1029f249
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/content-governance-agent.md
 ---
 
-# SharePoint Admin Agent overview - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint Admin Agent overview - SharePoint in Microsoft 365
 
 The SharePoint Admin Agent is an AI-powered governance experience that helps your administrators assess and remediate content-related risks across your SharePoint and OneDrive environments. Instead of running reports manually, use natural language queries to investigate tenant-level conditions and take guided remediation actions.
 
@@ -84,7 +78,7 @@ Use the SharePoint Admin Agent to get started with these important content gover
 
 Your organization must have SharePoint Advanced Management. See [SharePoint Advanced Management prerequisites](sharepoint-advanced-management-prerequisites).
 
-To use the SharePoint Admin Agent, you must have the [SharePoint Advanced Management Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#sharepoint-advanced-management-administrator) role assigned in Microsoft Entra ID.
+To use the SharePoint Admin Agent, you must have the [SharePoint Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#sharepoint-administrator) role assigned in Microsoft Entra ID.
 
 ## Open the SharePoint Admin Agent
 

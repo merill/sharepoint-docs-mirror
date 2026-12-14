@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage result sources - SharePoint in Microsoft 365 | Microsoft Learn
+description: Result sources limit searches to certain content or to a subset of search results. You can create your own result sources, or change the predefined result sources.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-result-sources
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f8c3cb26-483c-c421-9fa2-446c1d24451e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-07-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: End User
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: platform
@@ -25,33 +27,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: fd8d6ac6-c5d0-454d-80a9-51580902b25d
-description: Result sources limit searches to certain content or to a subset of search results. You can create your own result sources, or change the predefined result sources.
-locale: en-us
 document_id: 4072d3b5-45f9-746a-2954-64006add2181
 document_version_independent_id: 66f9429e-6fd5-500b-048f-add3fdb61b5f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-result-sources.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-result-sources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-result-sources.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: f8c3cb26-483c-c421-9fa2-446c1d24451e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-result-sources.md
 ---
 
-# Manage result sources - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage result sources - SharePoint in Microsoft 365
 
 Result sources limit searches to certain content or to a subset of search results. You can also use result sources to send queries to external providers such as Bing.
 

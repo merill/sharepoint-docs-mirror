@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Upgrade agents in SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: 'Learn how to upgrade agents in SharePoint and OneDrive to Microsoft Copilot Agent Builder and Copilot in SharePoint. '
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cf814acd-eb7a-c0a4-0278-997ce93e6c5a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-12-01T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: corywink
 ms.author: cjtan
 author: cjtancortex
 manager: corywink
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ROBOTS: NOINDEX, NOFOLLOW
 ms.topic: how-to
 ms.service: sharepoint-online
@@ -26,30 +28,25 @@ ms.collection:
 - magic-ai-copilot
 - Tier2
 - M365-sam
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.localizationpriority: medium
-description: 'Learn how to upgrade agents in SharePoint and OneDrive to Microsoft Copilot Agent Builder and Copilot in SharePoint. '
-locale: en-us
 document_id: 84b4817d-7394-86ac-e738-2729f8684e8d
 document_version_independent_id: 064ea4b5-73ae-ad56-471b-76c493b863bc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/upgrade-sharepoint-agents.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-sharepoint-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/upgrade-sharepoint-agents.md
-platformId: cf814acd-eb7a-c0a4-0278-997ce93e6c5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/upgrade-sharepoint-agents.md
 ---
 
-# Upgrade agents in SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Upgrade agents in SharePoint and OneDrive - SharePoint in Microsoft 365
 
 Learn how to upgrade your agent experiences in SharePoint and OneDrive. By upgrading, your agents can leverage Copilot in SharePoint and all the functionality of the [Microsoft Copilot plugins ecosystem](/en-us/microsoft-365/copilot/extensibility).
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Use the Dashboard web part on a SharePoint home site - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use the Dashboard web part on a SharePoint home site
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/use-dashboard-web-part-on-home-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 865e989e-fa44-a96f-e67e-9b8b332bd8b0
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-21T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-21T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,31 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to use the Dashboard web part on a SharePoint home site
-locale: en-us
 document_id: 7f68bfaf-fc1a-e84b-c6b6-7daa3f7abe76
 document_version_independent_id: 2fdaaa2f-a9f4-806e-0e7f-c458b0e9d168
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/use-dashboard-web-part-on-home-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/use-dashboard-web-part-on-home-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/use-dashboard-web-part-on-home-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 865e989e-fa44-a96f-e67e-9b8b332bd8b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/use-dashboard-web-part-on-home-site.md
 ---
 
-# Use the Dashboard web part on a SharePoint home site - SharePoint in Microsoft 365 | Microsoft Learn
+# Use the Dashboard web part on a SharePoint home site - SharePoint in Microsoft 365
 
 A SharePoint home site provides a customized landing experience that reflects the organization's brand, voice, and priorities. A SharePoint home site also serves as the gateway to other portals in your organization's intranet. It is the foundation to the SharePoint app in Teams (formerly Viva Connections. When [deploying the SharePoint app in Teams](sharepoint-app-in-teams-setup-overview), you'll [set up a Dashboard](create-dashboard) and [use cards](available-dashboard-cards) to bring together resources for different audiences to provide a comprehensive view of everything they need to complete common tasks. For example, the Dashboard could include a card that allows users to access cafeteria menus, schedules, reports, shift schedules, HR policies, and more.
 

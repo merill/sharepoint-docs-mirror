@@ -1,22 +1,24 @@
 ---
-layout: Conceptual
 title: Create autofill columns - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to organize files, automate columns, and classify documents in a document library in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-create-autofill-columns
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1cfde4d8-cdde-ac11-7393-20c12427ad20
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-15T00:00:00.0000000Z
+ms.date: 2026-06-15T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: ssquires
 ms.author: chucked
 author: chuckedmonson
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
-ROBOTS: 
+f1.keywords: NOCSH
+ROBOTS: ''
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -24,29 +26,24 @@ ms.collection:
 - M365-collaboration
 - m365copilot
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how to organize files, automate columns, and classify documents in a document library in SharePoint.
-locale: en-us
+search.appverid: MET150
 document_id: 82861221-c9e3-5496-5b58-974029ff0d66
 document_version_independent_id: a504c36c-dcc8-78cd-b497-7d66ec90fd55
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/copilot-in-sharepoint-create-autofill-columns.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-sharepoint-create-autofill-columns
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/copilot-in-sharepoint-create-autofill-columns.md
-platformId: 1cfde4d8-cdde-ac11-7393-20c12427ad20
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/copilot-in-sharepoint-create-autofill-columns.md
 ---
 
-# Create autofill columns - SharePoint in Microsoft 365 | Microsoft Learn
+# Create autofill columns - SharePoint in Microsoft 365
 
 Copilot in SharePoint helps you automatically generate metadata for your document libraries using autofill columns.
 

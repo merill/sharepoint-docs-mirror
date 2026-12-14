@@ -1,22 +1,24 @@
 ---
-layout: Conceptual
 title: Manage access to agents in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to manage access to agents in SharePoint with built-in SharePoint permission models, SharePoint Advanced Management features such as restricted access control, restricted content discovery, and Microsoft Purview Data Loss Prevention (DLP).
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-access-agents-in-sharepoint
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: a4928f38-8a17-ecc3-7361-eadcf5854200
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-15T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00Z
 ms.update-cycle: 180-days
-ms.reviewer: 
-ms.author: deniseb
+ms.reviewer: ''
+ms.author: cjtan
 author: cjtancortex
 manager: corywink
 audience: Admin
 customer-intent: As a SharePoint administrator, I want to manage access to agents in SharePoint with built-in SharePoint permission models, SharePoint Advanced Management features such as restricted access control, restricted content discovery, and Microsoft Purview Data Loss Prevention (DLP).
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -27,37 +29,24 @@ ms.collection:
 - Tier2
 - M365-sam
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how to manage access to agents in SharePoint with built-in SharePoint permission models, SharePoint Advanced Management features such as restricted access control, restricted content discovery, and Microsoft Purview Data Loss Prevention (DLP).
-locale: en-us
+search.appverid: MET150
 document_id: 7ae7f971-1041-ea1b-47fb-59768eb9093c
 document_version_independent_id: f4b5d698-d50d-290f-f15c-de04c16338ea
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-access-agents-in-sharepoint.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-access-agents-in-sharepoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-access-agents-in-sharepoint.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: a4928f38-8a17-ecc3-7361-eadcf5854200
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-access-agents-in-sharepoint.md
 ---
 
-# Manage access to agents in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage access to agents in SharePoint - SharePoint in Microsoft 365
 
 Important
 
@@ -73,7 +62,7 @@ Agents in SharePoint, powered by AI, help users quickly find information and ins
 
 ## Manage who can access the agents
 
-Agents in SharePoint don't require activation. You can manage who can access agents through Copilot license assignment. Or, if your organization has the pay-as-you-go billing set up, you can control who can access agents through the security groups assigned to the billing policy. Learn more about [setting up pay-as-you-go billing for agents in SharePoint](/en-us/sharepoint/sharepoint-agents-azure-billing).
+You can manage who can access agents through Copilot license assignment. Or, if your organization has the pay-as-you-go billing set up, you can control who can access agents through the security groups assigned to the billing policy.
 
 ### Control user access through licensing
 
@@ -83,11 +72,13 @@ Admins can choose to edit the service plans under the Copilot license to specifi
 
 ### Control user access through pay-as-you-go billing
 
-For users who aren't assigned with a Microsoft Copilot license, you can control user access to agents through pay-as-you-go billing. To do so, you need to first set up SharePoint agents as a resource in Azure. Then, you set up a pay-as-you-go policy that is assigned to a security group. You can link that policy to the agent resource in SharePoint. Only users in the security group assigned to the billing policy have access to agents. For more information, see [Use agents with pay-as-you-go billing](/en-us/sharepoint/sharepoint-agents-azure-billing).
+For users who aren't assigned a Microsoft Copilot license, you can control user access to agents through pay-as-you-go billing. Follow the [capabilities and licensing model](/en-us/microsoft-365/copilot/extensibility/prerequisites#agent-capabilities-and-licensing-models) for agents in the Microsoft Copilot app. Update the SharePoint agents feature billing that you've set up for `.agent` files so you can continue using the upgraded agents.
 
-### Use file permissions on a specific agent file
+### Control who has access to the agent
 
-Agents in SharePoint are represented as [.agent files](https://support.microsoft.com/office/create-and-edit-an-agent-d16c6ca1-a8e3-4096-af49-67e1cfdddd42#where-agent-file). The permissions on the `.agent` file determine who can access or edit the agent. Only users who can create or access files on a SharePoint site can create or access agents.
+When an agent is represented as [`.agent` files](https://support.microsoft.com/office/create-and-edit-an-agent-d16c6ca1-a8e3-4096-af49-67e1cfdddd42#where-agent-file), the permissions on the `.agent` file determine who can access or edit the agent. Only users who can create or access files on a SharePoint site can create or access agents. These agents should be [upgraded](/en-us/sharepoint/upgrade-sharepoint-agents).
+
+The Microsoft 365 admin center provides [governance and lifecycle management capabilities](/en-us/microsoft-agent-365/admin/agent-actions) for agents through the Agent Registry. These capabilities enable administrators to manage agent visibility, access, distribution, and retirement across the tenant.
 
 Note
 
@@ -115,7 +106,9 @@ To prevent selected files from being used by agents, use sensitivity labels alon
 
 ### Site owner controls in SharePoint
 
-Agents that you create in SharePoint don't automatically appear in any list or published location. Users can manually go to *.agent* files to use them, just like how they discover or use Word or Excel files. Site owners can choose one main agent for their site. This agent opens when users select the Agent icon in the global header. For more information, see [Manage agents in SharePoint](https://support.microsoft.com/en-us/office/manage-agents-in-sharepoint-bcab837a-835c-4a1a-8ad4-d53a353c369f).
+Agents that are `.agent` files should be [upgraded](/en-us/sharepoint/upgrade-sharepoint-agents). These agents don't automatically appear in any list or published location. Users can manually go to `.agent` files to use them, just like how they discover or use Word or Excel files. Site owners can choose one main agent for their site. This agent opens when users select the Agent icon in the global header. For more information, see [Manage agents in SharePoint](https://support.microsoft.com/en-us/office/manage-agents-in-sharepoint-bcab837a-835c-4a1a-8ad4-d53a353c369f).
+
+Once the agent is upgraded, use the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) to place the agent on to a SharePoint page. This gives the site owner much more control over the experience.
 
 ### Turn off agents on sites with restricted content discovery
 
@@ -123,10 +116,10 @@ As a SharePoint admin, you can turn off all agent-related features on individual
 
 ### Block agents from being used in Copilot Chat
 
-Tenant admins and AI admins can manage actively used agents in SharePoint in the Microsoft 365 admin center, under the **Agents** section of the Copilot Control System (formerly known as integrated apps). This experience gives administrators a clear overview of all agents ever used in Copilot Chat, with the ability to view details and block or unblock any agent for use in Microsoft Copilot, all from one place. For more information, see [Manage Copilot agents in the Microsoft 365 admin center](/en-us/microsoft-365/admin/manage/manage-copilot-agents-integrated-apps).
+Tenant admins and AI admins can manage actively used agents in SharePoint in the Microsoft 365 admin center, under the **Agents** section of Microsoft 365 admin center. This experience gives administrators a clear overview of all agents ever used in Copilot Chat, with the ability to view details and block or unblock any agent for use in Microsoft Copilot, all from one place. For more information, see [Manage Copilot agents in the Microsoft 365 admin center](/en-us/microsoft-365/admin/manage/manage-copilot-agents-integrated-apps).
 
 ![Agent Inventory](sharepointonline/media/agents-sharepoint/agent-inventory.png)
 
 Note
 
-Currently, blocking an agent only affects its availability in Copilot Chat. It doesn't yet apply to OneDrive, SharePoint, or Teams.
+Currently, blocking a `.agent` file agent only affects its availability in Copilot Chat. It doesn't apply to OneDrive, SharePoint, or Teams. [Upgrade this agent](/en-us/sharepoint/upgrade-sharepoint-agents) to take advantage of the all the governance and lifecycle management capabilities (/microsoft-agent-365/admin/agent-actions) available in the Microsoft 365 admin center.

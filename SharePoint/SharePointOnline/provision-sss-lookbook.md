@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Provision the SharePoint Success Site from SharePoint Look Book - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to provision the SharePoint Success Site from the SharePoint Look Book.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/provision-sss-lookbook
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ae4b7810-79c9-53ec-4654-59d877844801
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to provision the SharePoint Success Site from the SharePoint Look Book.
-locale: en-us
 document_id: 351132f6-30a6-e1d5-fe95-76dc7b1f31d8
 document_version_independent_id: e007b540-c240-c1d3-daf5-88417e6fd010
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/provision-sss-lookbook.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: provision-sss-lookbook
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/provision-sss-lookbook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: ae4b7810-79c9-53ec-4654-59d877844801
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/provision-sss-lookbook.md
 ---
 
-# Provision the SharePoint Success Site from SharePoint Look Book - SharePoint in Microsoft 365 | Microsoft Learn
+# Provision the SharePoint Success Site from SharePoint Look Book - SharePoint in Microsoft 365
 
 Important
 

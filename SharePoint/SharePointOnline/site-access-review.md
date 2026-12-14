@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Initiate site access reviews for Data access governance reports - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about how to initiate site access reviews as a remedial action for data access governance for SharePoint sites.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/site-access-review
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 0bd24344-6438-a72c-9147-974c0c1bce92
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-09T00:00:00.0000000Z
-description: Learn about how to initiate site access reviews as a remedial action for data access governance for SharePoint sites.
+ms.date: 2026-07-09T00:00:00Z
 audience: Admin
 customer-intent: As a SharePoint administrator, I want to initiate site access reviews for data access governance reports.
 f1.keywords: NOCSH
@@ -23,37 +25,29 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
+ms.custom: admindeeplinkSPO
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
-search.appverid: 
-locale: en-us
+search.appverid: ''
 document_id: 1f267a9f-bb56-9c58-aede-dc75c9abb15e
 document_version_independent_id: b1399e6b-fcb9-99d8-5b8b-d9da10352b18
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/site-access-review.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: site-access-review
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/site-access-review.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 0bd24344-6438-a72c-9147-974c0c1bce92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/site-access-review.md
 ---
 
-# Initiate site access reviews for Data access governance reports - SharePoint in Microsoft 365 | Microsoft Learn
+# Initiate site access reviews for Data access governance reports - SharePoint in Microsoft 365
 
 Site access reviews in the [SharePoint admin center](https://go.microsoft.com/fwlink/?linkid=2185219) enable [IT administrators](/en-us/microsoft-365/admin/add-users/assign-admin-roles) to delegate the process of reviewing data access governance reports to site owners of overshared sites.
 

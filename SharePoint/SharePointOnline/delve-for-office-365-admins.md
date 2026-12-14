@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Delve for admins - SharePoint in Microsoft 365 | Microsoft Learn
+description: The more you and your colleagues use Microsoft 365 to work together, by viewing, editing, and sharing each other's documents, the more useful Delve will be for all of you. Learn more about how you as an admin can help users get the most out of Delve.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/delve-for-office-365-admins
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5e0403c9-42af-6371-1050-50504ae03b50
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-03-10T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2025-03-10T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -28,31 +30,23 @@ search.appverid:
 - FRP150
 - MET150
 ms.assetid: 54f87a42-15a4-44b4-9df0-d36287d9531b
-description: The more you and your colleagues use Microsoft 365 to work together, by viewing, editing, and sharing each other's documents, the more useful Delve will be for all of you. Learn more about how you as an admin can help users get the most out of Delve.
-locale: en-us
 document_id: b21ad738-c2a1-ef1f-d745-eebe907311ac
 document_version_independent_id: e931c7e1-fdb4-414b-986d-d7755fc797c4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/delve-for-office-365-admins.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: delve-for-office-365-admins
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/delve-for-office-365-admins.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 5e0403c9-42af-6371-1050-50504ae03b50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/delve-for-office-365-admins.md
 ---
 
-# Delve for admins - SharePoint in Microsoft 365 | Microsoft Learn
+# Delve for admins - SharePoint in Microsoft 365
 
 Important
 

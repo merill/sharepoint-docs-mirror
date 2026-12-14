@@ -1,59 +1,48 @@
 ---
-layout: Conceptual
 title: Business Connectivity Services (BCS) retirement in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: Microsoft is announcing its plan to retire Business Connectivity Services (BCS) in Microsoft 365 and focus on Microsoft Power Apps as its replacement technology.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/business-connectivity-services-retirement
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: aaf64576-efa7-fd0f-f01d-c37120774130
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2023-10-04T00:00:00.0000000Z
+ms.date: 2023-10-04T00:00:00Z
 ms.reviewer: troys
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
 ms.custom: admindeeplinkSPO
-ms.collection:
-- Tier3
+ms.collection: Tier3
 search.appverid:
 - SPO160
 - MET150
-description: Microsoft is announcing its plan to retire Business Connectivity Services (BCS) in Microsoft 365 and focus on Microsoft Power Apps as its replacement technology.
-locale: en-us
 document_id: 4fe7dad4-af34-03c7-1f54-92c5e7ebfb1d
 document_version_independent_id: f4125333-c348-e3f5-807f-222636c84e4c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/business-connectivity-services-retirement.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: business-connectivity-services-retirement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/business-connectivity-services-retirement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bc9163f-0a3f-4ea9-8ac5-a1945a4c162f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c929cae-d11e-42a1-8868-48f7e5aa7c42
-platformId: aaf64576-efa7-fd0f-f01d-c37120774130
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/business-connectivity-services-retirement.md
 ---
 
-# Business Connectivity Services (BCS) retirement in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Business Connectivity Services (BCS) retirement in Microsoft 365 - SharePoint in Microsoft 365
 
 SharePoint has a long history of helping users work with external data inside the SharePoint user experience, starting with the Business Data Catalog feature in SharePoint Server 2007. As SharePoint has evolved into a cloud-first service, so too have the options to integrate with external data sources. To simplify these options and provide the best experience for these scenarios going forward, Microsoft is announcing its plan to retire Business Connectivity Services (BCS) in Microsoft 365 and focus on Microsoft Power Apps as its replacement technology.
 

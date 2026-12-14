@@ -1,59 +1,52 @@
 ---
-layout: Conceptual
 title: Request recurring site attestations for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create a site attestation policy to request recurring site attestations for SharePoint sites to ensure compliance with organizational policies.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/request-site-attestations
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 05f7f1e8-a117-eba1-1dfe-98da23118135
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-26T00:00:00.0000000Z
+ms.date: 2026-06-26T00:00:00Z
 ms.reviewer: nibandyo, deeptitakyar
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As a SharePoint administrator, I want to request recurring site attestations for SharePoint sites to ensure compliance with organizational policies.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
+ms.custom: has-azure-ad-ps-ref
 ms.collection:
 - M365-collaboration
 - M365-sam
 - Highpri
 - Tier2
 - ContentEngagementFY24
-search.appverid: 
-description: Learn how to create a site attestation policy to request recurring site attestations for SharePoint sites to ensure compliance with organizational policies.
-locale: en-us
+search.appverid: ''
 document_id: d05d42aa-d414-9235-7628-f329c7131134
 document_version_independent_id: 0db28eae-0763-1b4a-c214-26056283f9f0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/request-site-attestations.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: request-site-attestations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/request-site-attestations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 05f7f1e8-a117-eba1-1dfe-98da23118135
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/request-site-attestations.md
 ---
 
-# Request recurring site attestations for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Request recurring site attestations for SharePoint sites - SharePoint in Microsoft 365
 
 Site attestation policies help you periodically verify that SharePoint sites continue to meet your organization's governance requirements. These policies request reviews from site owners or site administrators, who confirm whether a site is still needed and whether its ownership, membership, permissions, and sharing settings remain appropriate.
 

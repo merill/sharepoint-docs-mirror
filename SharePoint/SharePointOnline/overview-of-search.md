@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Overview of search in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how you can customize the search experience in Microsoft SharePoint to help users find the information they're looking for.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/overview-of-search
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 08d7fdf9-6290-1103-cc19-650779053e55
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2024-04-24T00:00:00.0000000Z
+ms.date: 2024-04-24T00:00:00Z
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -24,36 +26,26 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 479cfd6b-900b-46aa-b497-c13787771d3f
-description: Learn how you can customize the search experience in Microsoft SharePoint to help users find the information they're looking for.
 ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkSPO
-locale: en-us
 document_id: 79ad975e-61e1-b694-e5ac-b74ad0ea914d
 document_version_independent_id: 15aa9b1f-4682-f1f8-537a-87ba97956773
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/overview-of-search.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: overview-of-search
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/overview-of-search.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 08d7fdf9-6290-1103-cc19-650779053e55
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/overview-of-search.md
 ---
 
-# Overview of search in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Overview of search in SharePoint - SharePoint in Microsoft 365
 
 If you're responsible for search in your organization, learn how you can tailor the search experience to your organization and make search even better for your users.
 

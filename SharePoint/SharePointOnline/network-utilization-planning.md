@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Network utilization planning for the OneDrive sync app - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how IT admins can estimate the network bandwidth that users will need to sync their files with the OneDrive sync app.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/network-utilization-planning
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 9b43f38d-d400-7967-7e7b-f4101f1f1174
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-09-01T00:00:00.0000000Z
+ms.date: 2024-09-01T00:00:00Z
 ms.reviewer: kafeaver
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: ITPro
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -31,33 +33,23 @@ search.appverid:
 - GOB160
 - MET150
 ms.assetid: b664e743-ae8b-4a93-aefd-1b20c584a93a
-description: Learn how IT admins can estimate the network bandwidth that users will need to sync their files with the OneDrive sync app.
-locale: en-us
 document_id: 4625688b-88e8-88e1-a1c9-2492d580728f
 document_version_independent_id: 479846a7-d9fa-6b75-0496-9ccc1b6d0436
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/network-utilization-planning.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: network-utilization-planning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/network-utilization-planning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 9b43f38d-d400-7967-7e7b-f4101f1f1174
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/network-utilization-planning.md
 ---
 
-# Network utilization planning for the OneDrive sync app - SharePoint in Microsoft 365 | Microsoft Learn
+# Network utilization planning for the OneDrive sync app - SharePoint in Microsoft 365
 
 This article is for IT admins planning to deploy the OneDrive sync app and wanting to estimate the network bandwidth users will need for syncing. If you're not an IT admin, follow the steps in this article to limit the network bandwidth used for syncing your files: [Change the OneDrive sync app upload or download rate](https://support.office.com/article/71cc69da-2371-4981-8cc8-b4558bdda56e).
 

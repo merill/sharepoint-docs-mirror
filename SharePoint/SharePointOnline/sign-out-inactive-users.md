@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Sign out inactive users - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to set an idle session sign-out policy for SharePoint and OneDrive browser sessions on unmanaged devices.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sign-out-inactive-users
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 110cc4e9-a874-aae6-5c2d-4a46eb5a04b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-01-26T00:00:00.0000000Z
+ms.date: 2026-01-26T00:00:00Z
 ms.reviewer: samust
 manager: dansimp
 ms.author: deniseb
 author: denisebmsft
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -29,35 +31,23 @@ search.appverid:
 - ODB160
 - MET150
 ms.assetid: 5d94efb4-ab46-429d-a021-d71eec787522
-description: Learn how to set an idle session sign-out policy for SharePoint and OneDrive browser sessions on unmanaged devices.
-locale: en-us
 document_id: cfaf9fb8-afec-06b3-ed85-244a7af5b6dd
 document_version_independent_id: 016c6f7d-8fd1-ba7f-ab54-a0ef1d34d026
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sign-out-inactive-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sign-out-inactive-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sign-out-inactive-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 110cc4e9-a874-aae6-5c2d-4a46eb5a04b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sign-out-inactive-users.md
 ---
 
-# Sign out inactive users - SharePoint in Microsoft 365 | Microsoft Learn
+# Sign out inactive users - SharePoint in Microsoft 365
 
 This article is for [SharePoint Administrators](/en-us/sharepoint/sharepoint-admin-role) or [above](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365 who want to control user access to SharePoint and OneDrive data on unmanaged devices. Idle session sign-out lets you specify a time at which users are warned and are later signed out of Microsoft 365 after a period of browser inactivity in SharePoint and OneDrive.
 

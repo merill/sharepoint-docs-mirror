@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Enable the communication site experience on classic team sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to modernize classic team sites by enabling the communication site experience.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/modernize-classic-team-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e0f8455e-d23d-deff-b9c7-ce8c8f1fe570
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.reviewer: dipadur
 ms.author: ruihu
 author: maggierui
@@ -26,27 +29,23 @@ search.appverid:
 - SPO160
 - MET150
 - BSA160
-description: Learn how to modernize classic team sites by enabling the communication site experience.
-locale: en-us
 document_id: 7de0aaec-35e1-3b0b-b57e-4ca606220c55
 document_version_independent_id: 1503abf2-e013-c0f5-d703-0528ad4e2d17
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/modernize-classic-team-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: modernize-classic-team-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/modernize-classic-team-site.md
-platformId: e0f8455e-d23d-deff-b9c7-ce8c8f1fe570
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/modernize-classic-team-site.md
 ---
 
-# Enable the communication site experience on classic team sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Enable the communication site experience on classic team sites - SharePoint in Microsoft 365
 
 A SharePoint [communication site](https://support.office.com/en-us/article/94a33429-e580-45c3-a090-5512a8070732) is a great tool for sharing information with others in your organization. Your users can share news, reports, statuses, and other information in a visually compelling format. Now, any classic team site can have this capability too. By running a PowerShell cmdlet, you can bring modern communication site features to your classic team sites.
 

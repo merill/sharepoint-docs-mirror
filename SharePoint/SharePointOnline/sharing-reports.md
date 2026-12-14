@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Report on file and folder sharing in a SharePoint site - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create a report on file and folder sharing on a SharePoint site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharing-reports
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f0306940-168a-da4b-6f5c-cf660da923b5
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -26,35 +28,24 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-ms.custom:
-- seo-marvel-apr2020
-description: Learn how to create a report on file and folder sharing on a SharePoint site.
-locale: en-us
+ms.custom: seo-marvel-apr2020
 document_id: d6b3a83b-6891-2c36-671b-e3d634aa051c
 document_version_independent_id: 705c5543-5e3c-d16d-8014-63739c88483b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharing-reports.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharing-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharing-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: f0306940-168a-da4b-6f5c-cf660da923b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharing-reports.md
 ---
 
-# Report on file and folder sharing in a SharePoint site - SharePoint in Microsoft 365 | Microsoft Learn
+# Report on file and folder sharing in a SharePoint site - SharePoint in Microsoft 365
 
 You can create a CSV file of every unique file, user, permission, and link on a given SharePoint site or OneDrive. This report helps you understand how sharing is used and if any files or folders are shared with guests. You must be a site admin to run the report. For more reporting options, see [Microsoft Graph Data Connect](/en-us/graph/data-connect-datasets#onedrive-and-sharepoint-online).
 

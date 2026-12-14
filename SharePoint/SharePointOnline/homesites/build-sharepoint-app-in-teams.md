@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Build and test your design for the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+description: Review recommendations to help you build and test your SharePoint app in Teams design for your organization
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/build-sharepoint-app-in-teams
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 03e48cb8-00c3-4b47-1f14-bd704916b870
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-16T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-16T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Review recommendations to help you build and test your SharePoint app in Teams design for your organization
-locale: en-us
 document_id: 1b0beae5-41fa-0cca-d6b1-2e85515b0cb4
 document_version_independent_id: e089c746-b771-214d-bdab-e6e97df077e7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/build-sharepoint-app-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/build-sharepoint-app-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/build-sharepoint-app-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 03e48cb8-00c3-4b47-1f14-bd704916b870
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/build-sharepoint-app-in-teams.md
 ---
 
-# Build and test your design for the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
+# Build and test your design for the SharePoint app in Teams - SharePoint in Microsoft 365
 
 After deciding which tasks, audiences, and resources to promote using the SharePoint app in Teams in the [planning phase](plan-sharepoint-app-in-teams), you're ready to move onto the building phase.
 

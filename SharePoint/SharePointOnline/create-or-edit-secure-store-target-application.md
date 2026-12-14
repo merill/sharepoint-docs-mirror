@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Create or edit a Secure Store Target Application - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to configure a Secure Store Target Application, including application IDs and credentials for the external data source.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/create-or-edit-secure-store-target-application
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f78ea158-2229-7904-3f80-815b916c8f0e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-07-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -25,31 +27,23 @@ search.appverid:
 - MET150
 - SPO160
 ms.assetid: f724dec2-ce28-4b76-9235-31728dce64b5
-description: Learn how to configure a Secure Store Target Application, including application IDs and credentials for the external data source.
-locale: en-us
 document_id: a78da1cd-d47b-3dea-5c7e-7d7ed5061cdf
 document_version_independent_id: a92e04f1-723d-f665-d377-fc2eff3a0ba3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/create-or-edit-secure-store-target-application.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-or-edit-secure-store-target-application
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/create-or-edit-secure-store-target-application.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: f78ea158-2229-7904-3f80-815b916c8f0e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/create-or-edit-secure-store-target-application.md
 ---
 
-# Create or edit a Secure Store Target Application - SharePoint in Microsoft 365 | Microsoft Learn
+# Create or edit a Secure Store Target Application - SharePoint in Microsoft 365
 
 When you want to use external data (such as data from your other business applications or partner resources) in SharePoint, you can use Business Connectivity Services (BCS) together with Secure Store. And, you can manage BCS and Secure Store right in the [SharePoint admin center](https://go.microsoft.com/fwlink/?linkid=2185219). The external data source that you can connect to is called a Secure Store Target Application, or just a Target Application.
 

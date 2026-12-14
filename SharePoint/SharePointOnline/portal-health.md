@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Creating and launching a healthy SharePoint portal - SharePoint in Microsoft 365 | Microsoft Learn
+description: Create and launch a healthy SharePoint portal to ensure a performant viewing experience
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/portal-health
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 56f2fafb-0f36-2e44-ce31-4db7ed961803
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: andreye
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 audience: ITPro
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -23,35 +25,23 @@ ms.collection:
 - M365-collaboration
 - enabler-strategic
 - m365initiative-spsites
-description: Create and launch a healthy SharePoint portal to ensure a performant viewing experience
-locale: en-us
 document_id: a7e23d5c-f139-adcb-ed0e-cf395fda8906
 document_version_independent_id: f09f734d-de34-4120-996f-4c2eb0bb89d7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/portal-health.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: portal-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/portal-health.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/dc29fde7-b949-4135-9273-ad8e4a53d516
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/25d6050c-71f5-4b48-8bc7-575debd6530a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 56f2fafb-0f36-2e44-ce31-4db7ed961803
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/portal-health.md
 ---
 
-# Creating and launching a healthy SharePoint portal - SharePoint in Microsoft 365 | Microsoft Learn
+# Creating and launching a healthy SharePoint portal - SharePoint in Microsoft 365
 
 A **portal** is a Microsoft SharePoint site on your intranet with many site viewers who consume the content. In large organizations, you could have several, such as a company portal and an HR portal.
 

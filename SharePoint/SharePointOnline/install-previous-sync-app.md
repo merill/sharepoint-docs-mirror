@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Install the previous OneDrive sync app - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to install the previous OneDrive sync app (Groove.exe) for use with SharePoint Server.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/install-previous-sync-app
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: aa34b9bf-08a2-0169-5c4c-5b82f75d998f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-05T00:00:00.0000000Z
+ms.date: 2025-04-05T00:00:00Z
 ms.reviewer: gacarini
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: install-set-up-deploy
 ms.service: onedrive
 ms.custom: onedrive-toc
 ms.collection: M365-collaboration
 ms.localizationpriority: high
-description: In this article, you learn how to install the previous OneDrive sync app (Groove.exe) for use with SharePoint Server.
-locale: en-us
 document_id: 8bba9b1a-08ac-f38c-94af-f3a507a64ef9
 document_version_independent_id: 0073101c-5c8a-4c46-1bda-9a4b74832b45
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/install-previous-sync-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: install-previous-sync-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/install-previous-sync-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: aa34b9bf-08a2-0169-5c4c-5b82f75d998f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/install-previous-sync-app.md
 ---
 
-# Install the previous OneDrive sync app - SharePoint in Microsoft 365 | Microsoft Learn
+# Install the previous OneDrive sync app - SharePoint in Microsoft 365
 
 If your organization still uses SharePoint Server 2016 or earlier, users can't use the new OneDrive sync app (OneDrive.exe) to sync files. They need to use the previous OneDrive sync app (Groove.exe). This article helps you install Groove.exe. If your organization uses SharePoint Server 2019, users should use the new OneDrive sync app (OneDrive.exe). [Learn more](/en-us/sharepoint/install/configure-syncing-with-the-onedrive-sync-app)
 

@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Restrict access to a user's OneDrive content to people in a group - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to allow only users in specified security groups to access a user's OneDrive content.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/onedrive-site-access-restriction
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 3b0599ca-c42c-e227-4e5b-95100d0fb7db
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.reviewer: nibandyo
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As a SharePoint administrator, I want to restrict access to an individual user's OneDrive content to users in a security group or Microsoft 365 group by using a site access restriction policy.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -27,39 +29,26 @@ ms.collection:
 - M365-collaboration
 - essentials-compliance
 - essentials-security
-search.appverid: 
-ms.assetid: 
-ms.custom:
-- admindeeplinkSPO
-description: Learn how to allow only users in specified security groups to access a user's OneDrive content.
-locale: en-us
+search.appverid: ''
+ms.assetid: ''
+ms.custom: admindeeplinkSPO
 document_id: 7eb588d2-15ce-4f3f-7b4b-b70bd30b23c7
 document_version_independent_id: a9a7e6a2-f7aa-f12f-dd16-b936f812e154
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/onedrive-site-access-restriction.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onedrive-site-access-restriction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/onedrive-site-access-restriction.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 3b0599ca-c42c-e227-4e5b-95100d0fb7db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/onedrive-site-access-restriction.md
 ---
 
-# Restrict access to a user's OneDrive content to people in a group - SharePoint in Microsoft 365 | Microsoft Learn
+# Restrict access to a user's OneDrive content to people in a group - SharePoint in Microsoft 365
 
 You can restrict access to an individual user's OneDrive content to users in a security group or Microsoft 365 group by using a site access restriction policy. Users not in the specified group can't access the content, even if they had prior permissions or shared link.
 
@@ -177,7 +166,7 @@ You can share with Microsoft Entra Security or Microsoft 365 groups that are par
 
 Note
 
-Currently, you can't share a site and its content with nested security groups that are part of the restricted access control groups.
+Sharing of a site and its content is now allowed for the nested security groups that are part of the restricted access control groups.
 
 ## Configure learn more link for access denial error page
 

@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Assess your organization's content management status - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about how to assess your organization's current content management status and identify areas for improvement.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/content-management-assessment
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4583bb36-42aa-b4f6-c732-cfe279041e96
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-05T00:00:00.0000000Z
+ms.date: 2026-05-05T00:00:00Z
 ms.reviewer: daminasy
 ms.author: deniseb
 author: denisebmsft
@@ -26,34 +29,25 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn about how to assess your organization's current content management status and identify areas for improvement.
-locale: en-us
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 document_id: e1503ee2-20de-1de2-65bf-08e678047038
 document_version_independent_id: fc224ef0-3e2c-325e-e5cb-a32704c3032d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/content-management-assessment.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: content-management-assessment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/content-management-assessment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 4583bb36-42aa-b4f6-c732-cfe279041e96
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/content-management-assessment.md
 ---
 
-# Assess your organization's content management status - SharePoint in Microsoft 365 | Microsoft Learn
+# Assess your organization's content management status - SharePoint in Microsoft 365
 
 [SharePoint Advanced Management](/en-us/sharepoint/advanced-management) (SAM) provides a comprehensive set of tools for assessing and improving your organization's content management practices with actionable insights and recommendations. Content Management Assessment is the hub for these capabilities.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Guided walkthrough- Create a Giving site for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create a Giving site for your organization in SharePoint
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/create-a-giving-site-for-your-organization
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 49cee79b-891d-175f-6cbd-6d1922c5ac6d
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-24T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,31 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to create a Giving site for your organization in SharePoint
-locale: en-us
 document_id: 03b85462-8c0c-3316-4f1e-c208f9fbf11c
 document_version_independent_id: 8b482a5a-36ca-5e75-9e81-86fb59959fc0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/create-a-giving-site-for-your-organization.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-a-giving-site-for-your-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/create-a-giving-site-for-your-organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 49cee79b-891d-175f-6cbd-6d1922c5ac6d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/create-a-giving-site-for-your-organization.md
 ---
 
-# Guided walkthrough- Create a Giving site for your organization - SharePoint in Microsoft 365 | Microsoft Learn
+# Guided walkthrough- Create a Giving site for your organization - SharePoint in Microsoft 365
 
 In this article, we show you elements of an example Giving site to inspire you, and help you learn how to create similar sites for your own organization. In this example, the Giving site provides an example of how a page with thoughtful design and messaging can inspire your organization. This example page is also deployed as part of a Human Resources Hub site.
 

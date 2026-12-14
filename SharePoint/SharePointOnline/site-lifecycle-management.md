@@ -1,13 +1,15 @@
 ---
-layout: Conceptual
 title: SharePoint site lifecycle management - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how SharePoint site lifecycle management policies help you maintain healthy, secure, and compliant sites throughout their lifecycle.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/site-lifecycle-management
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f7947fc5-dc26-c6ee-b28e-20a7b09f1a5f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Learn how SharePoint site lifecycle management policies help you maintain healthy, secure, and compliant sites throughout their lifecycle.
 author: denisebmsft
 ms.author: deniseb
 ms.reviewer: deeptitakyar
@@ -15,35 +17,28 @@ manager: dansimp
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.topic: overview
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 audience: admin
 ms.collection: m365-sam
 ms.localizationpriority: medium
-locale: en-us
 document_id: b235b485-9714-7839-d01f-8c24873015cc
 document_version_independent_id: 44046014-48bd-0a95-499b-97e648c90b7b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/site-lifecycle-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: site-lifecycle-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/site-lifecycle-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: f7947fc5-dc26-c6ee-b28e-20a7b09f1a5f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/site-lifecycle-management.md
 ---
 
-# SharePoint site lifecycle management - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint site lifecycle management - SharePoint in Microsoft 365
 
 Site lifecycle management policies in [Microsoft SharePoint Advanced Management](advanced-management) help you maintain site governance at scale. These policies automate common governance tasks, so sites stay active, properly owned, and regularly reviewed throughout their lifecycle.
 

@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Prevent users from contacting Microsoft directly - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article describes how SharePoint Administrators in Microsoft 365 can disable the 'Contact support' and 'Send feedback' features in the OneDrive sync app.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/disable-contact-support-send-feedback
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1158989f-d268-8982-f04f-42566524d991
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-03-26T00:00:00.0000000Z
+ms.date: 2025-03-26T00:00:00Z
 ms.reviewer: pramod.balasu
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.custom: onedrive-toc
 ms.collection: M365-collaboration
 ms.localizationpriority: medium
-description: This article describes how SharePoint Administrators in Microsoft 365 can disable the 'Contact support' and 'Send feedback' features in the OneDrive sync app.
-locale: en-us
 document_id: b85afd14-7a27-550f-c835-eec8c208b93e
 document_version_independent_id: 0b743d9b-3bdc-dbea-c48e-48fa5bd12f14
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/disable-contact-support-send-feedback.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: disable-contact-support-send-feedback
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/disable-contact-support-send-feedback.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 1158989f-d268-8982-f04f-42566524d991
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/disable-contact-support-send-feedback.md
 ---
 
-# Prevent users from contacting Microsoft directly - SharePoint in Microsoft 365 | Microsoft Learn
+# Prevent users from contacting Microsoft directly - SharePoint in Microsoft 365
 
 Note
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Configure settings with Intune - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to configure the Microsoft OneDrive sync app by using settings catalog in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/configure-sync-intune
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 018905a8-c866-ccca-6cc7-a6ab4da28364
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-10T00:00:00.0000000Z
+ms.date: 2025-04-10T00:00:00Z
 ms.reviewer: scott.breen
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -29,35 +31,23 @@ search.appverid:
 - MED150
 - MBS150
 - ODB150
-description: In this article, you learn how to configure the Microsoft OneDrive sync app by using settings catalog in Microsoft Intune.
-locale: en-us
 document_id: 5819c062-ce62-d10b-6337-adddce29bbd5
 document_version_independent_id: ab2a560f-9389-b3cc-c9b7-459ff34d9b52
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/configure-sync-intune.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-sync-intune
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/configure-sync-intune.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 018905a8-c866-ccca-6cc7-a6ab4da28364
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/configure-sync-intune.md
 ---
 
-# Configure settings with Intune - SharePoint in Microsoft 365 | Microsoft Learn
+# Configure settings with Intune - SharePoint in Microsoft 365
 
 Profiles in Microsoft Intune let you configure settings and push them to devices in your organization. The settings catalog built into Microsoft Intune make configuring the Microsoft OneDrive sync app easier than ever.
 

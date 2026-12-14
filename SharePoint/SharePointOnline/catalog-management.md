@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Catalog management in SharePoint Advanced Management - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use Catalog management in SharePoint Advanced Management to gain insights into content distribution across your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/catalog-management
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1977d1f8-6274-1cd1-bfe2-ccf362a18658
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ms.reviewer: nvasudevan
 manager: dansimp
 ms.author: deniseb
 author: denisebmsft
 audience: Admin
 customer-intent: As a SharePoint admin, I want to gain insights into content distribution across my organization to optimize resource management.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -26,34 +28,24 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - essentials-manage
-search.appverid: 
-description: Learn how to use Catalog management in SharePoint Advanced Management to gain insights into content distribution across your organization.
-locale: en-us
+search.appverid: ''
 document_id: d0da6e46-7943-9f91-6ae2-e14f571c2921
 document_version_independent_id: 0c9f8ae7-856d-7f55-2ceb-df2adff22d12
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/catalog-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: catalog-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/catalog-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 1977d1f8-6274-1cd1-bfe2-ccf362a18658
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/catalog-management.md
 ---
 
-# Catalog management in SharePoint Advanced Management - SharePoint in Microsoft 365 | Microsoft Learn
+# Catalog management in SharePoint Advanced Management - SharePoint in Microsoft 365
 
 Catalog management in [SharePoint Advanced Management](advanced-management) helps you understand how content is organized across your SharePoint environment. It uses existing Microsoft 365 metadata to automatically group sites into meaningful categories, giving you a centralized view of your content landscape.
 

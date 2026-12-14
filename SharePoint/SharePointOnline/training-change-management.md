@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Training and change management for rolling out SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about how to help your users adopt and use SharePoint and OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/training-change-management
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: fbd08024-7ec9-9b75-1735-aa94eccc22b8
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2022-06-10T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2022-06-10T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -18,36 +21,26 @@ ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.collection: 
+ms.collection: ''
 ms.custom: intro-get-started
 search.appverid: MET150
-description: Learn about how to help your users adopt and use SharePoint and OneDrive.
-locale: en-us
 document_id: 3cc1b914-50a3-94f2-181a-8657803e5425
 document_version_independent_id: 1bb0fb78-2196-b90e-5ced-c3648fd13925
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/training-change-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: training-change-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/training-change-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: fbd08024-7ec9-9b75-1735-aa94eccc22b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/training-change-management.md
 ---
 
-# Training and change management for rolling out SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Training and change management for rolling out SharePoint and OneDrive - SharePoint in Microsoft 365
 
 Using SharePoint and OneDrive can be a significant change for your users, depending on what your current systems are. Spend time understanding your user journeys - those sequences of tasks that users regularly follow in the course of their work. Determine how using SharePoint and OneDrive fit into these journeys and use that information to create a transition plan and resources to help your users.
 

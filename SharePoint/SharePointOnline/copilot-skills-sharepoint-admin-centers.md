@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Copilot skills in the SharePoint admin center - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use Copilot skills in the SharePoint admin center to ask questions and get assistance.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/copilot-skills-sharepoint-admin-centers
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: db5f817d-6cd3-0b48-0711-c6459b73a15a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.reviewer: nvasudevan, pasalinas
 manager: dansimp
 ms.author: deniseb
 author: denisebmsft
 audience: Admin
 customer-intent: As a SharePoint admin, I want to use Copilot skills in the SharePoint admin center to ask questions and get assistance so that I can be more productive.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -26,36 +28,24 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - essentials-manage
-search.appverid: 
-description: Learn how to use Copilot skills in the SharePoint admin center to ask questions and get assistance.
-locale: en-us
+search.appverid: ''
 document_id: 832dded4-537e-3db0-d83b-176add996ba9
 document_version_independent_id: 10999780-a98f-84c8-9161-0648c35112d0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/copilot-skills-sharepoint-admin-centers.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-skills-sharepoint-admin-centers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/copilot-skills-sharepoint-admin-centers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: db5f817d-6cd3-0b48-0711-c6459b73a15a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/copilot-skills-sharepoint-admin-centers.md
 ---
 
-# Copilot skills in the SharePoint admin center - SharePoint in Microsoft 365 | Microsoft Learn
+# Copilot skills in the SharePoint admin center - SharePoint in Microsoft 365
 
 Copilot in the SharePoint admin center uses generative AI to make you more productive by simplifying administration of SharePoint and OneDrive. It helps you focus on more strategic priorities. Copilot skills in the SharePoint admin center provide natural language interactions, contextual guidance, and proactive suggestions.
 

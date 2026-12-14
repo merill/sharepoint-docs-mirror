@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Monitor agent access to SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to monitor all agents' access to SharePoint and OneDrive, including agents in SharePoint, Declarative agents, Custom agents, and more, using the agent access insights report in the SharePoint admin center or SharePoint Online Management Shell.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/insights-on-agent-access
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 8a4ae095-29ec-9722-12e6-d7fb800a804c
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-13T00:00:00.0000000Z
+ms.date: 2026-05-13T00:00:00Z
 ms.reviewer: nibandyo
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As a SharePoint admin, I want to monitor all agents' access to SharePoint and OneDrive, including agents in SharePoint, Declarative agents, Custom agents, and more, so that I can ensure security and compliance for my organization's content.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -24,36 +26,26 @@ ms.collection:
 - M365-collaboration
 - M365-sam
 - trust-pod
-ms.custom: 
-search.appverid: 
+ms.custom: ''
+search.appverid: ''
 ms.assetid: 0ecb2cf5-8882-42b3-a6e9-be6bda30899c
-description: Learn how to monitor all agents' access to SharePoint and OneDrive, including agents in SharePoint, Declarative agents, Custom agents, and more, using the agent access insights report in the SharePoint admin center or SharePoint Online Management Shell.
-locale: en-us
 document_id: e998c1e6-a22b-bd30-a1a6-71e31b07b38b
 document_version_independent_id: 5f0b476a-6600-8181-ddc8-bd3e9c750bf4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/insights-on-agent-access.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: insights-on-agent-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/insights-on-agent-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8a4ae095-29ec-9722-12e6-d7fb800a804c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/insights-on-agent-access.md
 ---
 
-# Monitor agent access to SharePoint and OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Monitor agent access to SharePoint and OneDrive - SharePoint in Microsoft 365
 
 The agent access insights report provides SharePoint administrators with rich information on how the agents access content across all SharePoint and OneDrive sites in your organization. The report includes all registered and activated agents, such as:
 

@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Data access governance reports - get site permission states snapshot report for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to get site permission states snapshot report to get the baseline of site permissions for SharePoint sites in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/data-access-governance-site-permissions-report
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 0e7e8ebe-5e37-aa19-6a7f-3d9558b15067
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-16T00:00:00.0000000Z
+ms.date: 2026-07-16T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -26,36 +29,25 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn how to get site permission states snapshot report to get the baseline of site permissions for SharePoint sites in your organization.
-locale: en-us
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 document_id: 4d49d132-9eba-86e7-4d06-e425d398965d
 document_version_independent_id: e8b59de6-404e-075c-d35d-0a6bd2e83791
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/data-access-governance-site-permissions-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-access-governance-site-permissions-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/data-access-governance-site-permissions-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 0e7e8ebe-5e37-aa19-6a7f-3d9558b15067
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/data-access-governance-site-permissions-report.md
 ---
 
-# Data access governance reports - get site permission states snapshot report for SharePoint sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Data access governance reports - get site permission states snapshot report for SharePoint sites - SharePoint in Microsoft 365
 
 Site permissions for your organization report is one of the Data access governance snapshot reports available with [SharePoint Advanced Management](advanced-management). This report provides a snapshot of your organization's current permission structure across all SharePoint and OneDrive sites, helping you understand how broadly your data is exposed and identify potential oversharing risks. This snapshot approach helps you quickly assess your overall security posture and identify sites that need immediate attention.
 

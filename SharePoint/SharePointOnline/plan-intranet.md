@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Plan an intelligent SharePoint intranet - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about how to plan a new SharePoint intranet with focus on bringing sites online quickly and getting a return on your investment.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/plan-intranet
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 256c79ee-50f1-e288-2f9d-258870d2ae28
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,38 +27,29 @@ ms.collection:
 - m365solution-spintranet
 - m365solution-scenario
 - highpri
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 search.appverid:
 - SPO160
 - BSA160
 - GSP150
 - MET150
-description: Learn about how to plan a new SharePoint intranet with focus on bringing sites online quickly and getting a return on your investment.
-locale: en-us
 document_id: 01638ec5-b81c-f3ce-9c79-020f31f5c051
 document_version_independent_id: fef6293d-ce0f-1471-8e2d-c294a752a553
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/plan-intranet.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-intranet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/plan-intranet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 256c79ee-50f1-e288-2f9d-258870d2ae28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/plan-intranet.md
 ---
 
-# Plan an intelligent SharePoint intranet - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan an intelligent SharePoint intranet - SharePoint in Microsoft 365
 
 Microsoft SharePoint offers a wide variety of options and tools to create intranet sites for your organization. Moving your intranet to SharePoint in Microsoft 365 might take a while, particularly if you already have extensive intranet content. In this article, we look at how to plan a new SharePoint intranet with a focus on quickly bringing sites online and getting a return on your investment.
 

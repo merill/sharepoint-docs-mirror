@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan version storage for document libraries - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article provides guidance on how to plan version storage for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/plan-version-storage
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: baf6d209-df03-cd5a-cf4d-e8c17d93b8cd
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: rekamath
 ms.author: serdars
 author: serdars
 manager: serdars
-ms.date: 2025-05-29T00:00:00.0000000Z
+ms.date: 2025-05-29T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -23,31 +25,23 @@ search.appverid:
 - SPO160
 - SPS150
 - MET150
-description: This article provides guidance on how to plan version storage for your organization.
-locale: en-us
 document_id: 241b855e-f90a-9c20-ca52-21c4789da192
 document_version_independent_id: e50cca36-6b23-0176-97d3-5f9ef353df00
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/plan-version-storage.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-version-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/plan-version-storage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: baf6d209-df03-cd5a-cf4d-e8c17d93b8cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/plan-version-storage.md
 ---
 
-# Plan version storage for document libraries - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan version storage for document libraries - SharePoint in Microsoft 365
 
 The Version history limits you configure need to meet your organization’s recovery objectives. In the following sections, we call out the options and decisions that you as an administrator should consider when setting up version limits for your organization.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Set up Viva Connections - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to set up Viva Connections and prepare your experience for your organization
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/set-up-admin-center
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1688d008-0544-98cc-fde1-36f9febcf002
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-11-16T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-11-16T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: install-set-up-deploy
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -30,28 +32,24 @@ ms.custom: intro-get-started
 search.appverid:
 - SPO160
 - MET150
-ROBOTS: 
-description: Learn how to set up Viva Connections and prepare your experience for your organization
-locale: en-us
+ROBOTS: ''
 document_id: a015afb5-32b8-67e4-f485-26c4dbc91897
 document_version_independent_id: 7a1cda08-f528-de3d-d176-14e423601799
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/set-up-admin-center.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/set-up-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/set-up-admin-center.md
-platformId: 1688d008-0544-98cc-fde1-36f9febcf002
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/set-up-admin-center.md
 ---
 
-# Set up Viva Connections - SharePoint in Microsoft 365 | Microsoft Learn
+# Set up Viva Connections - SharePoint in Microsoft 365
 
 [Microsoft Viva Connections](sharepoint-app-in-teams-overview) is a user experience app in Microsoft Teams that brings together relevant news, conversations, resources, and tools in one place for every person. It's built on your current Microsoft 365 ecosystem to help you engage, inform, and empower your workforce. The Viva Connections experience is deployed and accessed in Microsoft Teams, and each experience is powered by a SharePoint home site.
 

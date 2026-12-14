@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Change a site address - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to change the URL of a SharePoint site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/change-site-address
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 10a67db3-bf7b-2453-f576-9bb359669a30
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-12-22T00:00:00.0000000Z
+ms.date: 2025-12-22T00:00:00Z
 ms.reviewer: waynewin
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
 customer_intent: As a SharePoint Administrator, I want to change a site address
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -32,35 +34,23 @@ search.appverid:
 - FRP150
 - MET150
 ms.assetid: aa93f89b-ffce-4edb-aa89-22b16d6915a7
-description: Learn how to change the URL of a SharePoint site.
-locale: en-us
 document_id: 5475fd83-52fa-6d49-d08f-fc75fabee09c
 document_version_independent_id: 19ede247-e62c-9f1a-700c-4c878fec7f78
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/change-site-address.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: change-site-address
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/change-site-address.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 10a67db3-bf7b-2453-f576-9bb359669a30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/change-site-address.md
 ---
 
-# Change a site address - SharePoint in Microsoft 365 | Microsoft Learn
+# Change a site address - SharePoint in Microsoft 365
 
 Important
 

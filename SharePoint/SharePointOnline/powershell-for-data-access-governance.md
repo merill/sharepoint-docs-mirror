@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Manage Data access governance reports using SharePoint Online PowerShell - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about how to use SharePoint Online PowerShell module to manage Data access governance reports
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/powershell-for-data-access-governance
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1da07f55-fdee-fe2c-8878-0b2ef9fde7d8
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -28,36 +31,24 @@ ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkSPO
 search.appverid: MET150
-description: Learn about how to use SharePoint Online PowerShell module to manage Data access governance reports
 ai-usage: ai-assisted
-locale: en-us
 document_id: e9e539e4-579f-2de6-5111-4a40fbb760be
 document_version_independent_id: ef312b6e-73fb-1cd8-8c69-37daa230a011
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/powershell-for-data-access-governance.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: powershell-for-data-access-governance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/powershell-for-data-access-governance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1da07f55-fdee-fe2c-8878-0b2ef9fde7d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/powershell-for-data-access-governance.md
 ---
 
-# Manage Data access governance reports using SharePoint Online PowerShell - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage Data access governance reports using SharePoint Online PowerShell - SharePoint in Microsoft 365
 
 While [Data access governance](/en-us/sharepoint/data-access-governance-reports) is available in the SharePoint admin center, some organizations prefer to use PowerShell to manage settings at scale through scripting and automation. This article describes how to use the SharePoint Online PowerShell module to manage Data access governance reports.
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Plan and deploy a file collaboration environment - SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about planning and deploying a secure and productive file collaboration environment in SharePoint in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/deploy-file-collaboration
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 041e1de3-02da-0f0b-7281-0121f08faa1a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-01-22T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2025-01-22T00:00:00Z
+ms.reviewer: ''
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
@@ -26,35 +29,23 @@ ms.custom:
 - seo-marvel-apr2020
 - admindeeplinkSPO
 search.appverid: MET150
-description: In this article, you learn about planning and deploying a secure and productive file collaboration environment in SharePoint in Microsoft 365.
-locale: en-us
 document_id: 0bd782a6-36d8-d7d6-f30b-f54dc960c069
 document_version_independent_id: 9666c599-3457-c9ce-9b36-acf2157f0908
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/deploy-file-collaboration.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-file-collaboration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/deploy-file-collaboration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 041e1de3-02da-0f0b-7281-0121f08faa1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/deploy-file-collaboration.md
 ---
 
-# Plan and deploy a file collaboration environment - SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan and deploy a file collaboration environment - SharePoint - SharePoint in Microsoft 365
 
 By using Microsoft 365 services, you can create a secure and productive file collaboration environment for your users. SharePoint powers much of this environment, but the capabilities of file collaboration in Microsoft 365 go beyond the traditional SharePoint site. Teams, OneDrive, and various governance and security options all play a role in creating a rich environment where users can collaborate easily and where your organization's sensitive content remains secure.
 

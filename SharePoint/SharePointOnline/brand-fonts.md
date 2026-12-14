@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Brand fonts - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn what brand fonts are, how to add brand fonts to the brand center, and how to locate custom fonts on the web. Learn how to install and manage custom fonts, and supported font file types.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/brand-fonts
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f5e8b6df-7f41-a939-e315-3b8b6b307002
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-04-18T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-04-18T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-ms.collection:
-- M365-collaboration
+search.appverid: MET150
+ms.collection: M365-collaboration
 ms.custom:
 - admindeeplinkSPO
 - onedrive-toc
-description: Learn what brand fonts are, how to add brand fonts to the brand center, and how to locate custom fonts on the web. Learn how to install and manage custom fonts, and supported font file types.
-locale: en-us
 document_id: 045e30a0-35c1-9b20-cae7-eda5af0f61c2
 document_version_independent_id: f3e04967-8e84-a0c1-7114-b43745fdfe86
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/brand-fonts.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: brand-fonts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/brand-fonts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: f5e8b6df-7f41-a939-e315-3b8b6b307002
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/brand-fonts.md
 ---
 
-# Brand fonts - SharePoint in Microsoft 365 | Microsoft Learn
+# Brand fonts - SharePoint in Microsoft 365
 
 The choice of font can have a significant impact on the look and feel of your content. A font can convey your brand personality, tone, and style, as well as enhance the readability and aesthetics of your text. Whether you want to create a professional, elegant, playful, or creative impression, using a font that matches your brand identity can help you stand out from the crowd and connect with your audience.
 

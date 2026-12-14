@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Package biz apps into organizational list templates - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to package biz apps into organizational list templates.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/package-biz-apps-org-list-template
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 54410cb0-b943-051a-7f31-8c7808e71186
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.reviewer: hasaladi
 ms.author: v-smandalika
 author: v-smandalika
 manager: dansimp
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: lists
@@ -22,36 +24,25 @@ ms.localizationpriority: medium
 search.appverid:
 - SPO160
 - MET150
-ms.collection:
-- M365-collaboration
-description: Learn how to package biz apps into organizational list templates.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 61878c2f-1f0b-5854-978e-857c3b041efb
 document_version_independent_id: f74df08c-8f44-7a8d-8dbe-3164ae3ddebb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/package-biz-apps-org-list-template.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 interactive_type: powershell
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: package-biz-apps-org-list-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/package-biz-apps-org-list-template.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 54410cb0-b943-051a-7f31-8c7808e71186
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/package-biz-apps-org-list-template.md
 ---
 
-# Package biz apps into organizational list templates - SharePoint in Microsoft 365 | Microsoft Learn
+# Package biz apps into organizational list templates - SharePoint in Microsoft 365
 
 There are a number of steps by which you can create a packaged SharePoint list template that contains in-built custom flows. The objective is to assemble and register a packaged file that contains the site script actions needed to create the list and the flows, and a Dataverse solution archive (zip) that contains the flow definitions.
 

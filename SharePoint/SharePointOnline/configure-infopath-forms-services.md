@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Configure InfoPath Forms Services - SharePoint in Microsoft 365 | Microsoft Learn
+description: How to configure Infopath in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/configure-infopath-forms-services
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e7e836e8-5291-09c4-3ec5-c879021f7814
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-07-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.custom:
 - SPOTACfgInfoPathWebSrvcPrx
@@ -29,31 +31,23 @@ search.appverid:
 - BSA160
 - MET150
 ms.assetid: a8609546-c0d7-4956-81b6-08e93eb4b290
-description: How to configure Infopath in SharePoint.
-locale: en-us
 document_id: 450f9bd7-cf8a-779b-368a-41187574834d
 document_version_independent_id: 76da0413-17e0-94fa-e59b-e667b459cce5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/configure-infopath-forms-services.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-infopath-forms-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/configure-infopath-forms-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: e7e836e8-5291-09c4-3ec5-c879021f7814
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/configure-infopath-forms-services.md
 ---
 
-# Configure InfoPath Forms Services - SharePoint in Microsoft 365 | Microsoft Learn
+# Configure InfoPath Forms Services - SharePoint in Microsoft 365
 
 InfoPath Forms Services in SharePoint lets you deploy your organization's forms to your sites, enabling users fill out these forms in a web browser. You can configure InfoPath Forms Services in any of several ways, depending on the needs of your organization.
 

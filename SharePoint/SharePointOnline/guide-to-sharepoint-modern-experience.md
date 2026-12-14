@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Guide to the modern experience in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about the modern experience in SharePoint and how you can begin to take advantage of it.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/guide-to-sharepoint-modern-experience
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 3f5389b4-7521-40f2-17fd-9cca7dfac6d4
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-24T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -28,33 +30,23 @@ ms.custom:
 search.appverid:
 - SPO160
 - MET150
-description: In this article, you learn about the modern experience in SharePoint and how you can begin to take advantage of it.
-locale: en-us
 document_id: bafe04ef-69e9-ade6-9e2a-9e29fa918ee3
 document_version_independent_id: 27056c77-62eb-2a5a-2afd-08c2eedb844e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/guide-to-sharepoint-modern-experience.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: guide-to-sharepoint-modern-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/guide-to-sharepoint-modern-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 3f5389b4-7521-40f2-17fd-9cca7dfac6d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/guide-to-sharepoint-modern-experience.md
 ---
 
-# Guide to the modern experience in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Guide to the modern experience in SharePoint - SharePoint in Microsoft 365
 
 Microsoft SharePoint's modern experience is built to be engaging, adaptable, and faster. The modern experience lets anyone make attractive, lively sites and pages that are ready for mobile devices. But how do the classic and modern experiences differ, and how can you create a modern experience for your organization? This guide is an introduction for people who know the classic experiences in SharePoint to help you understand the modern experience and how you can start using it.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage apps using the Apps site - SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create and use the Apps site to manage custom business apps and apps from the SharePoint Store.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/use-app-catalog
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: c8b0dad6-ea8a-7eef-63ff-c27101d9853d
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-04-03T00:00:00.0000000Z
+ms.date: 2026-04-03T00:00:00Z
 ms.reviewer: yihan1
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.custom:
 - ManageAppCatalog
@@ -32,31 +34,23 @@ search.appverid:
 - BSA160
 - MET150
 ms.assetid: 0b6ab336-8b83-423f-a06b-bcc52861cba0
-description: Learn how to create and use the Apps site to manage custom business apps and apps from the SharePoint Store.
-locale: en-us
 document_id: 1bc1e9c0-2e35-3357-7f57-5bd02b0e10bc
 document_version_independent_id: 1443a95a-ce5b-024d-d942-001b83bf8d8c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/use-app-catalog.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-app-catalog
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/use-app-catalog.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: c8b0dad6-ea8a-7eef-63ff-c27101d9853d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/use-app-catalog.md
 ---
 
-# Manage apps using the Apps site - SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage apps using the Apps site - SharePoint - SharePoint in Microsoft 365
 
 As a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) or [above](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365, you can acquire solutions from the SharePoint Store or distribute custom apps that can be used across SharePoint, Microsoft Teams, and Viva Connections.
 

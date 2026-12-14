@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Information architecture principles in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Use the information you need to make decisions, learn about what is going on, access frequently used tools, and engage with colleagues to help solve specific problems
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/information-architecture-principles
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: afa19c45-cc69-25ce-2830-9e761a27488f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,38 +27,27 @@ ms.collection:
 - m365solution-spintranet
 - m365solution-scenario
 - highpri
-ms.custom:
-- seo-marvel-apr2020
+ms.custom: seo-marvel-apr2020
 search.appverid:
 - SPO160
 - MET150
-description: Use the information you need to make decisions, learn about what is going on, access frequently used tools, and engage with colleagues to help solve specific problems
-locale: en-us
 document_id: f7be5ba7-193a-2e40-87f9-c2fa2b29ac47
 document_version_independent_id: ec6f6d0f-917c-f1d9-620c-fb4f523224da
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/information-architecture-principles.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: information-architecture-principles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/information-architecture-principles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: afa19c45-cc69-25ce-2830-9e761a27488f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/information-architecture-principles.md
 ---
 
-# Information architecture principles in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Information architecture principles in SharePoint - SharePoint in Microsoft 365
 
 The most effective SharePoint sites help viewers find what they need quickly so that they can use the information they need to make decisions, learn about what is going on, access frequently used tools, and engage with colleagues to help solve specific problems.
 

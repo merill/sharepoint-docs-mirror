@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Restore deleted sites - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to restore deleted sites in the SharePoint admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restore-deleted-site-collection
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 3a53bbdc-042c-f28b-51fa-65f99fd65231
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-05-29T00:00:00.0000000Z
+ms.date: 2025-05-29T00:00:00Z
 ms.reviewer: trgreen
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -30,33 +32,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 91c18651-c017-47d1-9c27-3a22f325d6f1
-description: Learn how to restore deleted sites in the SharePoint admin center.
-locale: en-us
 document_id: 7d19f5be-8567-336b-cc14-357b20278585
 document_version_independent_id: f82afd3a-5e89-fbc2-564a-c49a507de22a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restore-deleted-site-collection.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restore-deleted-site-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restore-deleted-site-collection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 3a53bbdc-042c-f28b-51fa-65f99fd65231
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restore-deleted-site-collection.md
 ---
 
-# Restore deleted sites - SharePoint in Microsoft 365 | Microsoft Learn
+# Restore deleted sites - SharePoint in Microsoft 365
 
 Deleted SharePoint sites are retained for 93 days. After 93 days, sites and all their content and settings are permanently deleted, including lists, libraries, pages, and any subsites.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Generate version storage usage report for a site - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article provides guidance on how to generate version storage use report for a site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/version-storage-report-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4f4fa308-90ea-d37e-1ef8-996d89f00c0e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: rekamath
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2024-04-30T00:00:00.0000000Z
+ms.date: 2024-04-30T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -23,33 +25,23 @@ search.appverid:
 - SPO160
 - SPS150
 - MET150
-description: This article provides guidance on how to generate version storage use report for a site.
-locale: en-us
 document_id: c2f21ea6-6ad2-56f6-4ad1-14165d4af7f3
 document_version_independent_id: 4b88a776-2796-e89e-9037-a8f38f562170
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/version-storage-report-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: version-storage-report-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/version-storage-report-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 4f4fa308-90ea-d37e-1ef8-996d89f00c0e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/version-storage-report-site.md
 ---
 
-# Generate version storage usage report for a site - SharePoint in Microsoft 365 | Microsoft Learn
+# Generate version storage usage report for a site - SharePoint in Microsoft 365
 
 As a SharePoint admin in Microsoft 365, you can request an inventory of the versions on a site, library, or file, which can be used for various scenarios:
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: SharePoint storage management - SharePoint in Microsoft 365 | Microsoft Learn
+description: Plan SharePoint storage for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-storage-planning
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: ff7b29d0-0a8b-f8d6-aa75-1695af8c126f
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-11-18T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-11-18T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -25,31 +28,23 @@ ms.collection:
 - essentials-get-started
 ms.custom: intro-get-started
 search.appverid: MET150
-description: Plan SharePoint storage for your organization.
-locale: en-us
 document_id: fb2cad07-d52c-0c17-d124-2ea54c9afeea
 document_version_independent_id: 497a49b2-e630-c147-5542-5d6f43a77b30
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-storage-planning.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-storage-planning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-storage-planning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: ff7b29d0-0a8b-f8d6-aa75-1695af8c126f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-storage-planning.md
 ---
 
-# SharePoint storage management - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint storage management - SharePoint in Microsoft 365
 
 Manage your organization's SharePoint storage by understanding usage, keeping the content you need, and reducing unnecessary growth. This guide helps tenant administrators choose when to trim versions, archive inactive content, delete eligible content, or add capacity.
 

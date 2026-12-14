@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Redirect and move Windows known folders to OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn how to redirect users' Documents folders or other known folders to OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/redirect-known-folders
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cc9db121-2eca-3dd8-59ab-277d86691a22
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-03-27T00:00:00.0000000Z
+ms.date: 2025-03-27T00:00:00Z
 ms.reviewer: gacarini
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: upgrade-and-migration-article
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -31,33 +33,23 @@ search.appverid:
 - GOB160
 - MET150
 ms.assetid: e1b3963c-7c6c-4694-9f2f-fb8005d9ef12
-description: In this article, you learn how to redirect users' Documents folders or other known folders to OneDrive.
-locale: en-us
 document_id: fd9bb99f-256c-f719-8d64-5c95b1a97d15
 document_version_independent_id: 18673c5f-127d-1f38-3d6f-575434ab516a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/redirect-known-folders.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: redirect-known-folders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/redirect-known-folders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: cc9db121-2eca-3dd8-59ab-277d86691a22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/redirect-known-folders.md
 ---
 
-# Redirect and move Windows known folders to OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Redirect and move Windows known folders to OneDrive - SharePoint in Microsoft 365
 
 This article is for IT admins managing the OneDrive sync app.
 

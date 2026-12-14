@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Generate Enterprise App Insights reports - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to generate App insights reports to view how non-Microsoft applications registered on your Microsoft Entra admin center access your SharePoint content.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/app-insights
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1eab0828-ed84-9f21-bbd7-e733e0e07707
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: false
-ms.date: 2025-11-21T00:00:00.0000000Z
+ms.date: 2025-11-21T00:00:00Z
 ms.reviewer: goagarwal
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As a SharePoint admin, I want to generate App insights reports to monitor non-Microsoft applications accessing SharePoint content.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -26,34 +28,24 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - SAM-FY25
-search.appverid: 
-description: Learn how to generate App insights reports to view how non-Microsoft applications registered on your Microsoft Entra admin center access your SharePoint content.
-locale: en-us
+search.appverid: ''
 document_id: 8d4afccf-4c57-fe47-6a3c-abcb0314b840
 document_version_independent_id: f13de7dd-52c6-5576-5cf8-d386e54726e8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/app-insights.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-insights
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/app-insights.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 1eab0828-ed84-9f21-bbd7-e733e0e07707
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/app-insights.md
 ---
 
-# Generate Enterprise App Insights reports - SharePoint in Microsoft 365 | Microsoft Learn
+# Generate Enterprise App Insights reports - SharePoint in Microsoft 365
 
 App insights is a [SharePoint Advanced Management](advanced-management) feature that lets [IT administrators](/en-us/microsoft-365/admin/add-users/about-admin-roles) gain insights on the various non-Microsoft applications registered to your Microsoft Entra admin center and how they access your SharePoint content. This report can help you maintain and protect the integrity of your content.
 

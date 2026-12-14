@@ -1,57 +1,46 @@
 ---
-layout: Conceptual
 title: Brand center font packages - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn what font packages are, default font packages, components of a font package, the accessibility consideration for font packages, and supported custom font packages in SharePoint sites and Viva Connections.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/brand-center-font-packages
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 3522cf3c-3b10-134e-5368-7ed8bcd4942a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-24T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-ms.collection:
-- M365-collaboration
-ms.custom:
-- admindeeplinkSPO
-description: Learn what font packages are, default font packages, components of a font package, the accessibility consideration for font packages, and supported custom font packages in SharePoint sites and Viva Connections.
-locale: en-us
+search.appverid: MET150
+ms.collection: M365-collaboration
+ms.custom: admindeeplinkSPO
 document_id: 054ff79f-c7c0-9781-1175-9655acf568f0
 document_version_independent_id: 77582957-2a97-648e-78b4-ac4e92673479
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/brand-center-font-packages.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: brand-center-font-packages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/brand-center-font-packages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f9c81c94-fdaa-47dc-ad7e-52a0e091c49d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/52821d50-1594-4b9b-a309-b3590ae40b15
-platformId: 3522cf3c-3b10-134e-5368-7ed8bcd4942a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/brand-center-font-packages.md
 ---
 
-# Brand center font packages - SharePoint in Microsoft 365 | Microsoft Learn
+# Brand center font packages - SharePoint in Microsoft 365
 
 A font package is a collection of fonts that are packaged together. Font packages are used in SharePoint and Viva Connections to control how the fonts look in different areas within each product.
 

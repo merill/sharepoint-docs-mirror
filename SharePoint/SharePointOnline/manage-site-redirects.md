@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Manage site redirects - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to view and delete site redirects in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-site-redirects
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4946e45a-3bec-28b3-563d-fda864fad2b4
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-12-22T00:00:00.0000000Z
+ms.date: 2025-12-22T00:00:00Z
 ms.reviewer: adwood
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
 customer_intent: As a SharePoint Administrator, I want to manage site redirects so that I can free up old URLs or ensure users are routed correctly.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - Strat_SP_admin
 - M365-collaboration
-ms.custom:
-- seo-marvel-apr2020
-description: Learn how to view and delete site redirects in SharePoint.
-locale: en-us
+ms.custom: seo-marvel-apr2020
 document_id: 3cfb6e9b-57d4-749f-a1d0-5f5c24e141ce
 document_version_independent_id: e67e1021-7801-477b-1642-43c283742e59
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-site-redirects.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-site-redirects
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-site-redirects.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 4946e45a-3bec-28b3-563d-fda864fad2b4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-site-redirects.md
 ---
 
-# Manage site redirects - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage site redirects - SharePoint in Microsoft 365
 
 When you [change a SharePoint site address](change-site-address), such as [moving a site to a different geo location](/en-us/office365/enterprise/move-sharepoint-between-geo-locations), or [swapping a site](modern-root-site#replace-your-root-site), we automatically create redirects to ensure that prior URLs continue to work. These redirects are sites that use a special site template at the prior site URL.
 

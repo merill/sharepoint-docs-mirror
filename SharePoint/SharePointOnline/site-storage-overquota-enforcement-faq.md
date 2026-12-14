@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: OneDrive for Business Storage Quota Bug Fixes FAQ - SharePoint in Microsoft 365 | Microsoft Learn
+description: FAQ for how OneDrive for Business enforces per-user storage quotas based on user license, what happens when limits are exceeded, and how to restore access.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/site-storage-overquota-enforcement-faq
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5d9fb15d-15e4-2bb7-94e2-183602f1be83
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: FAQ for how OneDrive for Business enforces per-user storage quotas based on user license, what happens when limits are exceeded, and how to restore access.
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 author: JillTh
 ms.author: JillTh
 ms.reviewer: JillTh
 manager: jmcdowe
 ms.topic: faq
 ms.service: onedrive
-locale: en-us
 document_id: 3b50cbe8-57b4-9a29-2947-eae12d4a2958
 document_version_independent_id: d2de3bdd-0958-db2d-6aa4-64b955b5897f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/site-storage-overquota-enforcement-faq.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: site-storage-overquota-enforcement-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/site-storage-overquota-enforcement-faq.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 5d9fb15d-15e4-2bb7-94e2-183602f1be83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/site-storage-overquota-enforcement-faq.md
 ---
 
-# OneDrive for Business Storage Quota Bug Fixes FAQ - SharePoint in Microsoft 365 | Microsoft Learn
+# OneDrive for Business Storage Quota Bug Fixes FAQ - SharePoint in Microsoft 365
 
 This article answers common questions about recent changes to how OneDrive for Business enforces per-user storage quotas, ensuring they align with each user's license entitlement. These updates address previous inconsistencies and improve quota enforcement reliability.
 

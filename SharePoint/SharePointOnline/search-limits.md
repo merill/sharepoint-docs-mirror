@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Search limits for SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about Search limits for SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/search-limits
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b28515a8-627c-cc14-11d2-8434f16d4f88
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-11-14T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-11-14T00:00:00Z
+ms.reviewer: ''
 ms.author: jtremper
 author: maggierui
 manager: jtremper
@@ -23,33 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 7c06e9ed-98b6-4304-a900-14773a8fa32f
-description: Learn about Search limits for SharePoint.
-locale: en-us
 document_id: 171ee42a-95a9-6543-dd99-696ba7025cd0
 document_version_independent_id: a3b3b40f-b808-7ac6-b420-a9b7bb0361fb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/search-limits.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: search-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/search-limits.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: b28515a8-627c-cc14-11d2-8434f16d4f88
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/search-limits.md
 ---
 
-# Search limits for SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Search limits for SharePoint - SharePoint in Microsoft 365
 
 As an admin who manages SharePoint (for more info, see [SharePoint search administration overview](manage-search-the-admin-center)), you should also be aware of limits to search. For example, there are limits to the number of entries you can have in a custom search dictionary or the number of rows that are returned as part of a search.
 

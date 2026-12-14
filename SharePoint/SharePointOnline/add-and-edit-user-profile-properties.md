@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Add and edit user profile properties in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to add and edit properties on SharePoint user profiles that are configured from information that your organization supplies to the Microsoft 365 directory service.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/add-and-edit-user-profile-properties
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cd3a11cd-6092-a52c-9584-c24f2bff7ccc
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-01-16T00:00:00.0000000Z
+ms.date: 2025-01-16T00:00:00Z
 ms.reviewer: waynewin
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -29,35 +31,23 @@ search.appverid:
 - GSP150
 - MET150
 ms.assetid: 85091402-737f-4bb9-99a7-bc5f194502a8
-description: Learn how to add and edit properties on SharePoint user profiles that are configured from information that your organization supplies to the Microsoft 365 directory service.
-locale: en-us
 document_id: 089de41e-64c6-4698-5a2e-deafe6fac8ea
 document_version_independent_id: 99812440-95be-2284-4b90-3088f55b3772
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/add-and-edit-user-profile-properties.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: add-and-edit-user-profile-properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/add-and-edit-user-profile-properties.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: cd3a11cd-6092-a52c-9584-c24f2bff7ccc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/add-and-edit-user-profile-properties.md
 ---
 
-# Add and edit user profile properties in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Add and edit user profile properties in SharePoint - SharePoint in Microsoft 365
 
 If your organization uses the cloud identity model, your user accounts are stored in Microsoft Entra ID and you can manage most user profile info in the Microsoft 365 admin center. For info, see [Edit or change a user in Microsoft 365](/en-us/office365/admin/add-users/change-a-user-name-and-email-address). You can also manage user profiles (including adding user pictures and defining user managers) in the Microsoft Entra admin center. For info, see [Add or change profile information for a user in Microsoft Entra ID](/en-us/azure/active-directory/fundamentals/active-directory-users-profile-azure-portal). If you need to create custom user profile properties, such as languages spoken, emergency contact info, or sales account, you can use user properties in SharePoint. Note that these properties are NOT synced back to Microsoft Entra ID.
 

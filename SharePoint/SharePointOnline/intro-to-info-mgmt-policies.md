@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Introduction to information management policies - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use information management policies to control and track things like how long content is retained or what actions users can take with that content.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/intro-to-info-mgmt-policies
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 54fb4dcb-bde3-7abb-d5ac-5275b5b52772
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.author: kyrachurney
 author: kyracatwork
 manager: roygles
-ms.date: 2014-05-16T00:00:00.0000000Z
+ms.date: 2014-05-16T00:00:00Z
 audience: Admin
 ms.topic: overview
 ms.service: sharepoint-online
@@ -27,35 +29,24 @@ ms.assetid: 63a0b501-ba59-44b7-a35c-999f3be057b2
 ms.collection:
 - purview-compliance
 - Tier3
-ms.custom:
-- seo-marvel-apr2020
-description: Learn how to use information management policies to control and track things like how long content is retained or what actions users can take with that content.
-locale: en-us
+ms.custom: seo-marvel-apr2020
 document_id: 4486f09c-cf60-7dc7-44e4-289ddbe13890
 document_version_independent_id: 4795c327-2340-03a1-cc25-2073c317d758
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/intro-to-info-mgmt-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intro-to-info-mgmt-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/intro-to-info-mgmt-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 54fb4dcb-bde3-7abb-d5ac-5275b5b52772
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/intro-to-info-mgmt-policies.md
 ---
 
-# Introduction to information management policies - SharePoint in Microsoft 365 | Microsoft Learn
+# Introduction to information management policies - SharePoint in Microsoft 365
 
 Note
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: About user profile synchronization - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article describes the user profile sync process for SharePoint in Microsoft 365, and the properties that are synced into user profiles.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/user-profile-sync
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4133c659-d7e9-7b2b-eff1-e3a7d27a8369
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: amysim
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2025-01-15T00:00:00.0000000Z
+ms.date: 2025-01-15T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -23,36 +25,24 @@ ms.localizationpriority: medium
 search.appverid:
 - SPO160
 - MET150
-ms.assetid: 
-description: This article describes the user profile sync process for SharePoint in Microsoft 365, and the properties that are synced into user profiles.
-locale: en-us
+ms.assetid: ''
 document_id: 54ff426d-6bba-75ea-970b-03f16fe191b5
 document_version_independent_id: 51db9ad2-9e46-4391-601a-062b640b00d2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/user-profile-sync.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-profile-sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/user-profile-sync.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 4133c659-d7e9-7b2b-eff1-e3a7d27a8369
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/user-profile-sync.md
 ---
 
-# About user profile synchronization - SharePoint in Microsoft 365 | Microsoft Learn
+# About user profile synchronization - SharePoint in Microsoft 365
 
 Microsoft SharePoint uses the Active Directory synchronization job to import user and group attribute information into the User Profile Application (UPA). When a new user is added to Microsoft Entra ID, the user account information is sent to the SharePoint directory store and the UPA sync process creates a profile in the User Profile Application based on a predetermined set of attributes. Once the profile has been created, any modifications to these attributes will be synced as part of regularly scheduled sync process.
 

@@ -1,59 +1,47 @@
 ---
-layout: Conceptual
 title: Brand font licensing - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about brand center font licensing.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/brand-font-licensing
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5bcae9dc-61d4-5e92-e499-06aca909b599
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-04-19T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2024-04-19T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-ms.collection:
-- M365-collaboration
+search.appverid: MET150
+ms.collection: M365-collaboration
 ms.custom:
 - admindeeplinkSPO
 - onedrive-toc
-description: Learn about brand center font licensing.
-locale: en-us
 document_id: 662c628d-cb7e-537e-110a-9103a1263cb7
 document_version_independent_id: 712e14b8-f040-2a26-7669-a6f6bacf999c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/brand-font-licensing.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: brand-font-licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/brand-font-licensing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5bcae9dc-61d4-5e92-e499-06aca909b599
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/brand-font-licensing.md
 ---
 
-# Brand font licensing - SharePoint in Microsoft 365 | Microsoft Learn
+# Brand font licensing - SharePoint in Microsoft 365
 
 Fonts are a kind of software. Like many other kinds of software, you get a license to use font files instead of buying them. Different vendors have different licenses for their fonts, but most licenses, including the ones for the fonts Microsoft provides with applications and Windows, don't let you put the fonts in applications or share them with others.
 

@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Restricted SharePoint Search - SharePoint in Microsoft 365 | Microsoft Learn
+description: A temporary solution that can help prevent some SharePoint sites from showing up in enterprise search and Copilot chat or agentic responses.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restricted-sharepoint-search
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: fb3ee31c-e37c-06fa-19d1-7c1ac47b6362
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: ngrevious, yangpan, shsingar
 ms.author: deniseb
@@ -25,35 +28,23 @@ ms.collection:
 - magic-ai-copilot
 - trust-pod
 - M365-sam
-description: A temporary solution that can help prevent some SharePoint sites from showing up in enterprise search and Copilot chat or agentic responses.
-locale: en-us
 document_id: 6b169cda-8456-66f8-cbbd-176277d95a98
 document_version_independent_id: 5ab9a3d0-e324-1d48-2d3b-a697c6ad21ef
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restricted-sharepoint-search.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restricted-sharepoint-search
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restricted-sharepoint-search.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: fb3ee31c-e37c-06fa-19d1-7c1ac47b6362
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restricted-sharepoint-search.md
 ---
 
-# Restricted SharePoint Search - SharePoint in Microsoft 365 | Microsoft Learn
+# Restricted SharePoint Search - SharePoint in Microsoft 365
 
 Important
 

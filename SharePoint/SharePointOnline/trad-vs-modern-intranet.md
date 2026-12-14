@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: How to think about your intelligent intranet - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you'll learn about how to think about your intelligent intranet.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/trad-vs-modern-intranet
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f2056418-fe7f-dfd6-2aed-6c14fce23e8b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -24,40 +26,27 @@ ms.collection:
 - m365solution-spintranet
 - m365solution-scenario
 - highpri
-ms.custom:
-- seo-marvel-may2020
+ms.custom: seo-marvel-may2020
 search.appverid:
 - SPO160
 - MET150
-description: In this article, you'll learn about how to think about your intelligent intranet.
-locale: en-us
 document_id: 13aaec58-60db-9674-1a9e-62a3f035cb0a
 document_version_independent_id: c73cf807-c272-7b14-f9fe-1cf0e62a4b77
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/trad-vs-modern-intranet.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: trad-vs-modern-intranet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/trad-vs-modern-intranet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e4f48d48-dfb7-4973-a019-e504674667cb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/495840e0-c52f-49d2-a584-185aefeb98c7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f2056418-fe7f-dfd6-2aed-6c14fce23e8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/trad-vs-modern-intranet.md
 ---
 
-# How to think about your intelligent intranet - SharePoint in Microsoft 365 | Microsoft Learn
+# How to think about your intelligent intranet - SharePoint in Microsoft 365
 
 These days, there's an abundance of discussions about best practices to modernize your intranet - designing an intranet the new way, in the “modern” way, in the intelligent way - and so on. There aren't many discussions about what modern means as a concept, how modern thinking relates to technology, and how to apply modern principals to your organization's intranet.
 

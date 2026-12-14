@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Manage user profiles in the SharePoint admin center - SharePoint in Microsoft 365 | Microsoft Learn
+description: Use the SharePoint admin center to create and edit custom user properties, add or remove admins on OneDrive accounts, manage audiences, and disable OneDrive creation.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/manage-user-profiles
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: a9735a0f-77f2-1a3f-7885-c1a85ba4e880
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-30T00:00:00.0000000Z
+ms.date: 2025-04-30T00:00:00Z
 ms.reviewer: waynewin
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.custom:
 - ViewUserProfiles
@@ -35,35 +37,23 @@ search.appverid:
 - GSP150
 - MET150
 ms.assetid: 494bec9c-6654-41f0-920f-f7f937ea9723
-description: Use the SharePoint admin center to create and edit custom user properties, add or remove admins on OneDrive accounts, manage audiences, and disable OneDrive creation.
-locale: en-us
 document_id: be31bf07-922b-7307-a30e-f09d00fb79f3
 document_version_independent_id: a42d0699-1acf-808c-0d86-dc3516f4dfaf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/manage-user-profiles.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-user-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/manage-user-profiles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: a9735a0f-77f2-1a3f-7885-c1a85ba4e880
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/manage-user-profiles.md
 ---
 
-# Manage user profiles in the SharePoint admin center - SharePoint in Microsoft 365 | Microsoft Learn
+# Manage user profiles in the SharePoint admin center - SharePoint in Microsoft 365
 
 This article is for [SharePoint Administrators](/en-us/sharepoint/sharepoint-admin-role) and [above](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365.
 

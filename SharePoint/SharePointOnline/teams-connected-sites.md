@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Teams and SharePoint integration - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how Microsoft Teams is integrated with SharePoint and how the two work together.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/teams-connected-sites
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 215e8ba8-3878-ec05-2ad2-2d7726d03705
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-25T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-25T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: integration
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how Microsoft Teams is integrated with SharePoint and how the two work together.
-locale: en-us
 document_id: 92bc6df5-e361-4aeb-6eb4-20a8c017fa39
 document_version_independent_id: 1c50aa81-9779-8725-963a-5dc94a60940d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/teams-connected-sites.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-connected-sites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/teams-connected-sites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 215e8ba8-3878-ec05-2ad2-2d7726d03705
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/teams-connected-sites.md
 ---
 
-# Teams and SharePoint integration - SharePoint in Microsoft 365 | Microsoft Learn
+# Teams and SharePoint integration - SharePoint in Microsoft 365
 
 In this article, learn about how Teams and SharePoint work together.
 

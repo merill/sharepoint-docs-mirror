@@ -1,13 +1,15 @@
 ---
-layout: Conceptual
 title: Review application access with App Intelligence - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how SharePoint administrators can prioritize and investigate non-Microsoft app access with App Intelligence.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/app-intelligence
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 15ccacfd-9166-37e5-9b6a-b01c37bebf92
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-description: Learn how SharePoint administrators can prioritize and investigate non-Microsoft app access with App Intelligence.
 author: kadambg
 ms.author: kadgoswami
 ms.reviewer: stephkent
@@ -15,35 +17,24 @@ manager: jmcdowe
 ms.service: sharepoint-online
 ms.collection: bap-ai-copilot
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-11T00:00:00Z
 document_id: 244b699e-c1fe-1410-ee65-3e7e9202aee4
 document_version_independent_id: 7091d017-2c53-8329-2ffb-dcf5adcf07a5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/app-intelligence.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-intelligence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/app-intelligence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 15ccacfd-9166-37e5-9b6a-b01c37bebf92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/app-intelligence.md
 ---
 
-# Review application access with App Intelligence - SharePoint in Microsoft 365 | Microsoft Learn
+# Review application access with App Intelligence - SharePoint in Microsoft 365
 
 App Intelligence helps SharePoint administrators review how non-Microsoft applications access SharePoint content. It brings together available application permissions and activity to help you prioritize applications for review and understand why they might need attention.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Plan and set up SharePoint Knowledge Base (preview) - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how SharePoint Knowledge Base (preview) gives a project team a single source of truth, and how to plan for licensing, Copilot Credits, and permissions.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-knowledge-base
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: fcd920cf-d4d3-2e8e-889e-fae0d8883b4b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-23T00:00:00.0000000Z
+ms.date: 2026-10-23T00:00:00Z
 ms.reviewer: lsuresh
 ms.author: katelynhelms
 author: katelynhelms
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -22,37 +24,24 @@ ms.collection:
 - M365-collaboration
 - m365copilot
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how SharePoint Knowledge Base (preview) gives a project team a single source of truth, and how to plan for licensing, Copilot Credits, and permissions.
-locale: en-us
+search.appverid: MET150
 document_id: df8b5fa0-509b-74b2-80e2-440a445f6d7c
 document_version_independent_id: 4512eddd-7fed-51a6-8a16-2b89febd161f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-knowledge-base.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-knowledge-base
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-knowledge-base.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: fcd920cf-d4d3-2e8e-889e-fae0d8883b4b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-knowledge-base.md
 ---
 
-# Plan and set up SharePoint Knowledge Base (preview) - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan and set up SharePoint Knowledge Base (preview) - SharePoint in Microsoft 365
 
 SharePoint Knowledge Base gives a project team a single source of truth for its guidance, decisions, and procedures, organized as connected Knowledge Base (KB) pages on a SharePoint site. Copilot in SharePoint creates KB pages from the team’s sources, such as files, emails, and meetings, and updates them when people add sources or ask for changes. Where [Autopilot (preview)](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) in the Microsoft 365 Copilot app is available, people can use it to create and update a knowledge base as well. People can also write KB pages themselves or import existing content. KB pages are Markdown files, so people can read them, and Copilot and agents can use them as context.
 

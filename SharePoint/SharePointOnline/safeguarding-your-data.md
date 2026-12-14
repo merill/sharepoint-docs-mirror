@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Cloud data security measures in SharePoint & OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn what Microsoft does to protect your data in SharePoint and OneDrive, and steps you can take to increase security
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/safeguarding-your-data
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 1d0f0991-f67b-ebe7-c962-49f413eadfbb
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,10 +14,9 @@ ms.reviewer: mswann
 manager: dansimp
 ms.author: deniseb
 author: denisebmsft
-ms.date: 2025-01-13T00:00:00.0000000Z
+ms.date: 2025-01-13T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -24,42 +26,29 @@ ms.collection:
 - M365-collaboration
 - essentials-security
 - M365-sam
-ms.custom:
-- seo-marvel-mar2020
+ms.custom: seo-marvel-mar2020
 search.appverid:
 - SPO160
 - ODB160
 - MET150
 ms.assetid: 5aa038e8-8ff0-4704-9e6a-fd72af0a2035
-description: Learn what Microsoft does to protect your data in SharePoint and OneDrive, and steps you can take to increase security
-locale: en-us
 document_id: a9f3baf1-62a6-348a-8f7d-25ba27d7b292
 document_version_independent_id: 520aaaa6-1d41-9712-0dd6-67a8ff586f3b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/safeguarding-your-data.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: safeguarding-your-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/safeguarding-your-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 1d0f0991-f67b-ebe7-c962-49f413eadfbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/safeguarding-your-data.md
 ---
 
-# Cloud data security measures in SharePoint & OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Cloud data security measures in SharePoint & OneDrive - SharePoint in Microsoft 365
 
 You control your data. When you put your data in SharePoint and OneDrive for Microsoft 365, you remain the owner of the data. For more info about the ownership of your data, see [Microsoft 365 Privacy by Design](https://www.microsoft.com/trustcenter/privacy/privacy-overview).
 

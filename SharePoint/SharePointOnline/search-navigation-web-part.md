@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Change settings for the Search Navigation Web Part - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to customize the Search Navigation Web Part. The Search Navigation Web Part on search results pages contains links that let users move quickly between search verticals.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/search-navigation-web-part
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: eeccba47-0f5f-d1f1-7925-0d3150b003f9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -24,31 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: 7c1a7462-d3d8-4a14-92f4-981b0ade9963
-description: Learn how to customize the Search Navigation Web Part. The Search Navigation Web Part on search results pages contains links that let users move quickly between search verticals.
-locale: en-us
 document_id: 02ceddf5-d6b4-06aa-4b05-b51ff601c0cf
 document_version_independent_id: ce302e45-d0d3-dbd5-18f7-001b33ad60a3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/search-navigation-web-part.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: search-navigation-web-part
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/search-navigation-web-part.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: eeccba47-0f5f-d1f1-7925-0d3150b003f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/search-navigation-web-part.md
 ---
 
-# Change settings for the Search Navigation Web Part - SharePoint in Microsoft 365 | Microsoft Learn
+# Change settings for the Search Navigation Web Part - SharePoint in Microsoft 365
 
 The Search Navigation Web Parts shows links that let users move quickly between the different search pages, known as search verticals. Search verticals are predesigned to give users different search experiences depending on what they are looking for. For example, if users click the **People** link, they are taken to the people search vertical, which is a search page specifically set up to display people information.
 

@@ -1,22 +1,24 @@
 ---
-layout: Conceptual
 title: Get started with Copilot in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to set up Copilot in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-get-started
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b7d88f6c-a179-3832-fde0-f9d5117c14f9
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-09-25T00:00:00.0000000Z
+ms.date: 2026-09-25T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: jseto
 ms.author: jseto
 author: chuckedmonson
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
-ROBOTS: 
+f1.keywords: NOCSH
+ROBOTS: ''
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: ai-copilot
@@ -24,29 +26,24 @@ ms.collection:
 - M365-collaboration
 - m365copilot
 ms.localizationpriority: medium
-search.appverid:
-- MET150
-description: Learn how to set up Copilot in SharePoint.
-locale: en-us
+search.appverid: MET150
 document_id: 7a0950e2-9c76-e8d3-7bba-b9c558b3b2bd
 document_version_independent_id: d982698b-df99-927f-304f-177b637ed59f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/copilot-in-sharepoint-get-started.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-in-sharepoint-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/copilot-in-sharepoint-get-started.md
-platformId: b7d88f6c-a179-3832-fde0-f9d5117c14f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/copilot-in-sharepoint-get-started.md
 ---
 
-# Get started with Copilot in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Get started with Copilot in SharePoint - SharePoint in Microsoft 365
 
 Copilot in SharePoint brings agentic capabilities into SharePoint so teams can ask questions, run workflows, and create sites, pages, interactive reports, and Office files from their SharePoint content by using natural language. Videos, prompt guides, and other getting started materials are available [here](https://adoption.microsoft.com/copilot-in-sharepoint/).
 

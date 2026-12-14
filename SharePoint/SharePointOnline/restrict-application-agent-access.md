@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Restrict SharePoint site access for applications and agents with Application Restrictions - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to restrict which applications and agents can access SharePoint sites and their content by using tenant and site policies in SharePoint Online Management Shell.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restrict-application-agent-access
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 5ac17f64-bf6a-b217-984f-4ab6535ea679
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -17,36 +20,24 @@ ms.service: sharepoint-online
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to restrict which applications and agents can access SharePoint sites and their content by using tenant and site policies in SharePoint Online Management Shell.
-ms.date: 2026-11-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-13T00:00:00Z
 document_id: 4ffade43-6fcf-3cd9-cf5c-43e2df93cbf3
 document_version_independent_id: e1621050-7188-06f6-218a-8db96568c56d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restrict-application-agent-access.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restrict-application-agent-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restrict-application-agent-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 5ac17f64-bf6a-b217-984f-4ab6535ea679
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restrict-application-agent-access.md
 ---
 
-# Restrict SharePoint site access for applications and agents with Application Restrictions - SharePoint in Microsoft 365 | Microsoft Learn
+# Restrict SharePoint site access for applications and agents with Application Restrictions - SharePoint in Microsoft 365
 
 Note
 

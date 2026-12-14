@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Get Insights report on agents in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: In this article, you learn about how to create and view insights on agents created in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/insights-on-sharepoint-agents
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f8ab9473-3a3b-e6a7-6f7d-71c1dfe7f569
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-13T00:00:00.0000000Z
+ms.date: 2026-05-13T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -25,34 +28,25 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: In this article, you learn about how to create and view insights on agents created in SharePoint.
-locale: en-us
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 document_id: 3f67b5d6-0be2-adef-6fc2-119c1d45c844
 document_version_independent_id: 08cce8c5-bffa-25fb-1596-fbfed70b69eb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/insights-on-sharepoint-agents.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: insights-on-sharepoint-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/insights-on-sharepoint-agents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: f8ab9473-3a3b-e6a7-6f7d-71c1dfe7f569
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/insights-on-sharepoint-agents.md
 ---
 
-# Get Insights report on agents in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Get Insights report on agents in SharePoint - SharePoint in Microsoft 365
 
 The insights report on agents in SharePoint provides SharePoint administrators with rich information on the recently created agents across all SharePoint sites and OneDrive sites within their organization. This report helps admins learn about the sites with the highest number of agents created. By using this report, SharePoint admins can further govern and maintain the integrity of the content used by agents as grounding data.
 

@@ -1,25 +1,26 @@
 ---
-layout: Conceptual
 title: OneDrive webapp in offline mode - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how you can work with OneDrive web app in Offline mode.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/onedrive-offline
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 2895cd58-325f-9a87-57b8-733fa1dbd149
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2024-11-01T00:00:00.0000000Z
+ms.date: 2024-11-01T00:00:00Z
 ms.reviewer: cagreen
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: onedrive
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - Strat_OD_admin
 - M365-collaboration
@@ -27,27 +28,23 @@ ms.custom:
 - admindeeplinkSPO
 - onedrive-toc
 ROBOTS: NOINDEX, NOFOLLOW
-description: Learn how you can work with OneDrive web app in Offline mode.
-locale: en-us
 document_id: 23e3556f-5469-a8ff-b2c4-c08b04681bb8
 document_version_independent_id: ff9ec385-2900-2649-e9a9-5f759f891810
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/onedrive-offline.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onedrive-offline
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/onedrive-offline.md
-platformId: 2895cd58-325f-9a87-57b8-733fa1dbd149
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/onedrive-offline.md
 ---
 
-# OneDrive webapp in offline mode - SharePoint in Microsoft 365 | Microsoft Learn
+# OneDrive webapp in offline mode - SharePoint in Microsoft 365
 
 We know how important it is for you to access and work with your files on the web quickly and smoothly. That's why we built the next generation of OneDrive web app with performance as one of our main goals. We made sure that OneDrive delivers the best possible web experience for every user, regardless of the internet connection quality. In addition to that, you can now keep working with your files on OneDrive web app even when you're offline and have no internet access.
 

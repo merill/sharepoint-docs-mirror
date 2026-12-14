@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: The News Reader in Viva Connections - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn more about the News reader, how it pulls content from SharePoint news sites across your organization, and how to use the Copilot powered news summary feature.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/news-reader
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 3776fcb3-216a-2a3e-a895-20e5eeeff78c
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-16T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2025-04-16T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -27,27 +29,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn more about the News reader, how it pulls content from SharePoint news sites across your organization, and how to use the Copilot powered news summary feature.
-locale: en-us
 document_id: 6a0f9627-e5b8-302f-33b6-e14c6930786d
 document_version_independent_id: a94a2d9b-1b17-fc12-fd1a-cf7a2fb012da
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/news-reader.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/news-reader
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/news-reader.md
-platformId: 3776fcb3-216a-2a3e-a895-20e5eeeff78c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/news-reader.md
 ---
 
-# The News Reader in Viva Connections - SharePoint in Microsoft 365 | Microsoft Learn
+# The News Reader in Viva Connections - SharePoint in Microsoft 365
 
 The News reader provides users with SharePoint news from across the organizational sites, boosted news, user’s followed sites, frequent sites, and people the user works with. News items are presented as news cards in a neat and easy to access immersive reader experience through the News tab. Users can easily Like interesting news, Save news posts to be accessed later, or use Copilot to provide a summary of top news.
 

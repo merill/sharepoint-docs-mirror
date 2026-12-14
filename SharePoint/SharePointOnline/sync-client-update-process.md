@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: The OneDrive sync app update process - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the Production and Deferred rings for OneDrive sync app updates
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sync-client-update-process
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 55043e5a-3f5b-aca0-e3bf-757e22ae3710
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-27T00:00:00.0000000Z
+ms.date: 2026-07-27T00:00:00Z
 ms.reviewer: kangan
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: reference
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -27,35 +29,23 @@ search.appverid:
 - ODB160
 - MET150
 ms.assetid: 2f748bc6-6f01-4406-a791-ec047f066d6d
-description: Learn about the Production and Deferred rings for OneDrive sync app updates
-locale: en-us
 document_id: 2cfa335a-deb6-2ef2-6232-1347984121e1
 document_version_independent_id: e0f5b223-3d5b-1415-06e8-6db004b92320
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sync-client-update-process.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sync-client-update-process
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sync-client-update-process.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 55043e5a-3f5b-aca0-e3bf-757e22ae3710
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sync-client-update-process.md
 ---
 
-# The OneDrive sync app update process - SharePoint in Microsoft 365 | Microsoft Learn
+# The OneDrive sync app update process - SharePoint in Microsoft 365
 
 This article is for IT admins who manage the OneDrive sync app (OneDrive.exe) in an enterprise environment. It explains how we release updates to the sync app for Windows and the standalone sync app for Mac through rings of validation, and how the app checks for updates. If you deploy the sync app alongside Office (via the Office Deployment Tool or some other means), it continues to check for updates independent of any Office update restrictions you set.
 

@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: SharePoint Advanced Management overview - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how SharePoint Advanced Management capabilities to govern SharePoint and OneDrive content by controlling content sprawl, managing the content lifecycle, and prevent oversharing.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/advanced-management
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e636fd6f-c981-6419-bc59-ebfc23f64c93
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: false
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.update-cycle: 180-days
 ms.reviewer: daminasy
 ms.author: deniseb
@@ -15,8 +18,7 @@ author: denisebmsft
 manager: dansimp
 audience: Admin
 customer-intent: As an IT admin, I want to understand what SharePoint Advanced Management is and how it can help me govern SharePoint and OneDrive content.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -26,34 +28,25 @@ ms.collection:
 - Tier2
 - M365-sam
 - M365-collaboration
-search.appverid:
-- MET150
-description: Learn how SharePoint Advanced Management capabilities to govern SharePoint and OneDrive content by controlling content sprawl, managing the content lifecycle, and prevent oversharing.
+search.appverid: MET150
 ai-usage: ai-assisted
-locale: en-us
 document_id: e9aa1a91-e838-41c6-45cb-6a2a4dbf1a7a
 document_version_independent_id: 5f5c1b99-126f-2a70-20c8-f00136927e31
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/advanced-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/advanced-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: e636fd6f-c981-6419-bc59-ebfc23f64c93
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/advanced-management.md
 ---
 
-# SharePoint Advanced Management overview - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint Advanced Management overview - SharePoint in Microsoft 365
 
 SharePoint Advanced Management (SAM) provides administrative governance controls for SharePoint and OneDrive that help organizations:
 

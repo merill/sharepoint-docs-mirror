@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Privacy, security, and compliance in Microsoft OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about privacy, security, and compliance in Microsoft OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/onedrive-privacy-security-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 339a8d0e-1610-a77c-981b-39a38a61da73
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,46 +14,34 @@ ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: admin
-ms.reviewer: 
-ms.date: 2026-05-18T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-05-18T00:00:00Z
 ms.topic: article
 ms.service: onedrive
-search.appverid: 
+search.appverid: ''
 ms.collection:
 - essentials-privacy
 - essentials-security
 - essentials-compliance
 - M365-sam
 ms.localizationpriority: medium
-description: Learn about privacy, security, and compliance in Microsoft OneDrive.
-locale: en-us
 document_id: ae61eb4b-dbb6-d1d1-3665-7fe0dac05361
 document_version_independent_id: d6ac8339-7ce5-5adb-8459-b873d3145adc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/onedrive-privacy-security-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onedrive-privacy-security-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/onedrive-privacy-security-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 339a8d0e-1610-a77c-981b-39a38a61da73
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/onedrive-privacy-security-overview.md
 ---
 
-# Privacy, security, and compliance in Microsoft OneDrive - SharePoint in Microsoft 365 | Microsoft Learn
+# Privacy, security, and compliance in Microsoft OneDrive - SharePoint in Microsoft 365
 
 Microsoft is transparent about the specific policies, operational practices, and technologies that help you ensure the privacy, security, and compliance of your data across Microsoft OneDrive.
 

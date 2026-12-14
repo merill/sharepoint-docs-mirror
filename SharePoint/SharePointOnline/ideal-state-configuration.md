@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Recommended sync app configuration - SharePoint in Microsoft 365 | Microsoft Learn
+description: View our recommendations for deploying and configuring the OneDrive sync app.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/ideal-state-configuration
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: eec68080-031a-c405-c694-e31ea92aef1a
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-05T00:00:00.0000000Z
+ms.date: 2025-04-05T00:00:00Z
 ms.reviewer: kangan
 ms.author: cagreen
 author: cartergreen
 manager: gacarini
 audience: ITPro
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -31,33 +33,23 @@ search.appverid:
 - GOB160
 - MET150
 ms.assetid: b664e743-ae8b-4a93-aefd-1b20c584a93a
-description: View our recommendations for deploying and configuring the OneDrive sync app.
-locale: en-us
 document_id: 95aa4d57-f10c-6b32-bc4c-b56357a69c1f
 document_version_independent_id: 10312475-8e1b-2602-ac3f-d3d470b6b1a4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/ideal-state-configuration.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ideal-state-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/ideal-state-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: eec68080-031a-c405-c694-e31ea92aef1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/ideal-state-configuration.md
 ---
 
-# Recommended sync app configuration - SharePoint in Microsoft 365 | Microsoft Learn
+# Recommended sync app configuration - SharePoint in Microsoft 365
 
 For the best performance, reliability, and user experience, follow these "ideal state" recommendations when you configure the OneDrive sync app.
 

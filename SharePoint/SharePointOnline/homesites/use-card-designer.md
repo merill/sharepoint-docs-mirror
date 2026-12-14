@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Design your own dashboard card with the card designer - SharePoint in Microsoft 365 | Microsoft Learn
+description: Use the Card Designer to quickly build custom interactive cards for the SharePoint app in Teams that can link to sites, open media and apps, and more without the need for custom code.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/use-card-designer
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 4283a457-bcef-4719-f832-271d64781315
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.reviewer: evanatkin
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -26,27 +28,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Use the Card Designer to quickly build custom interactive cards for the SharePoint app in Teams that can link to sites, open media and apps, and more without the need for custom code.
-locale: en-us
 document_id: 0126fef1-523d-3176-f137-73985efb72a3
 document_version_independent_id: b48b39a6-f0c1-e1b7-d540-1a04903a1e02
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/use-card-designer.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/use-card-designer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/use-card-designer.md
-platformId: 4283a457-bcef-4719-f832-271d64781315
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/use-card-designer.md
 ---
 
-# Design your own dashboard card with the card designer - SharePoint in Microsoft 365 | Microsoft Learn
+# Design your own dashboard card with the card designer - SharePoint in Microsoft 365
 
 Use the Card Designer within the SharePoint app in Teams to create cards that can link to other sites, open media, display a location, open a teams app, and more. Card designer gives users the ability to quickly build "custom" cards without the need for custom code by using a template with the option to create a secondary view, also called a quick view.
 

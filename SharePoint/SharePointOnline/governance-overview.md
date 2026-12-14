@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: SharePoint governance overview - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about governance best practices in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/governance-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 335466d5-fca4-8d05-94ef-e3dde14d4bcf
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-02-19T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-02-19T00:00:00Z
+ms.reviewer: ''
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -25,33 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn about governance best practices in SharePoint.
-locale: en-us
 document_id: 23c77b51-93e6-ddaf-d49f-6e703ced3b84
 document_version_independent_id: 79ecbd91-f096-e6b6-4561-96b41ebe005b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/governance-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: governance-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/governance-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 335466d5-fca4-8d05-94ef-e3dde14d4bcf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/governance-overview.md
 ---
 
-# SharePoint governance overview - SharePoint in Microsoft 365 | Microsoft Learn
+# SharePoint governance overview - SharePoint in Microsoft 365
 
 Governance is the set of policies, roles, responsibilities, and processes that control how your organization's business divisions and IT teams work together to achieve its goals. We recommend that you consider [governance first](/en-us/microsoft-365/solutions/collaboration-governance-first) as you start working with SharePoint. Having a governance plan in place early can help your organization stay compliant with your business processes and regulations.
 

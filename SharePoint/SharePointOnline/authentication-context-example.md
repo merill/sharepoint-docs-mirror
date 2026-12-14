@@ -1,23 +1,24 @@
 ---
-layout: Conceptual
 title: Conditional Access policy - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about how to use Microsoft Entra Conditional Access and authentication context with SharePoint sites and sensitivity labels.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/authentication-context-example
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: cc176718-3fe2-d5da-eae1-42499621ad26
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.reviewer: samust
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: article
-ms.custom:
-- Adm_O365
+ms.custom: Adm_O365
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
@@ -26,35 +27,24 @@ ms.collection:
 - Tier2
 - M365-sam
 - M365-collaboration
-search.appverid:
-- MET150
-description: Learn about how to use Microsoft Entra Conditional Access and authentication context with SharePoint sites and sensitivity labels.
-locale: en-us
+search.appverid: MET150
 document_id: 0333d571-acdd-5efb-f22f-6c75822ce12c
 document_version_independent_id: e7e2d85d-053e-164f-4ddd-675c5ccc97f4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/authentication-context-example.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: authentication-context-example
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/authentication-context-example.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: cc176718-3fe2-d5da-eae1-42499621ad26
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/authentication-context-example.md
 ---
 
-# Conditional Access policy - SharePoint in Microsoft 365 | Microsoft Learn
+# Conditional Access policy - SharePoint in Microsoft 365
 
 By using [Microsoft Entra authentication context](/en-us/azure/active-directory/conditional-access/concept-conditional-access-cloud-apps#configure-authentication-contexts), you can enforce more stringent access conditions when users access SharePoint sites.
 
@@ -119,7 +109,7 @@ To add an authentication context:
 2. Select **New authentication context**.
 3. Type a name and description, and select the **Publish to apps** check box.
 
-    ![Screenshot of add authentication context UI](sharepointonline/media/aad-add-authentication-context.png)
+    ![Screenshot of the add authentication context UI in Microsoft Entra Conditional Access.](sharepointonline/media/aad-add-authentication-context.png)
 4. Select **Save**.
 
 ### Create a Conditional Access policy
@@ -169,7 +159,7 @@ To update a sensitivity label
 5. Select the **Choose an existing authentication context** option.
 6. In the dropdown list, choose the authentication context that you want to use.
 
-    ![Screenshot of Microsoft Entra authentication context sensitivity label settings](sharepointonline/media/aad-authentication-context-label-setting.png)
+    ![Screenshot of Microsoft Entra authentication context sensitivity label settings.](sharepointonline/media/aad-authentication-context-label-setting.png)
 7. Select **Next** until you are on the **Review your settings and finish** page, and then select **Save label**.
 
 After you update the label, guests accessing a SharePoint site (or the **Files** tab in a team) with that label must agree to the terms of use before gaining access to that site.

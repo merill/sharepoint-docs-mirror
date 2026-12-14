@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Migration planning for SharePoint and OneDrive rollout - SharePoint in Microsoft 365 | Microsoft Learn
+description: Plan your migration of sites and files as part of your OneDrive and SharePoint rollout.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/plan-rollout-migration
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: f75e2427-af70-832d-bca6-af9b682b8626
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2022-06-10T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2022-06-10T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
@@ -18,38 +21,26 @@ ms.topic: upgrade-and-migration-article
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.collection: 
+ms.collection: ''
 ms.custom: intro-get-started
 search.appverid: MET150
-description: Plan your migration of sites and files as part of your OneDrive and SharePoint rollout.
-locale: en-us
 document_id: 90f09394-e676-dd4a-f38a-1af5ce0be47a
 document_version_independent_id: ab3cab7b-750b-fcaa-8ca0-52b5d04517fa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/plan-rollout-migration.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-rollout-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/plan-rollout-migration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e2560d35-6f40-44b4-a8f1-a6691f82061d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2e5e1bdc-5c79-4dc1-9c05-485e6e6ae0ce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: f75e2427-af70-832d-bca6-af9b682b8626
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/plan-rollout-migration.md
 ---
 
-# Migration planning for SharePoint and OneDrive rollout - SharePoint in Microsoft 365 | Microsoft Learn
+# Migration planning for SharePoint and OneDrive rollout - SharePoint in Microsoft 365
 
 A key task in deploying SharePoint and OneDrive for your organization is a plan to migrate your users' existing files. Depending on where these files are kept, there are several options, discussed below. You can choose one or more of these options depending on the number and location of files that you need to migrate.
 

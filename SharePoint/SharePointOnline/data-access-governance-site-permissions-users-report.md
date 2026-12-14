@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Data access governance reports - get site permissions for users or groups - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to get a snapshot report of sites accessible by a given user, Microsoft 365 group, or Microsoft Entra security group.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/data-access-governance-site-permissions-users-report
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: b9b98e36-5d05-86f6-9d2e-e54d1d327042
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.reviewer: pullabhk
 ms.author: deniseb
 author: denisebmsft
@@ -26,39 +29,26 @@ ms.collection:
 - M365-sam
 - M365-collaboration
 - trust-pod
-ms.custom:
-- admindeeplinkSPO
-search.appverid: 
-description: Learn how to get a snapshot report of sites accessible by a given user, Microsoft 365 group, or Microsoft Entra security group.
+ms.custom: admindeeplinkSPO
+search.appverid: ''
 ai-usage: ai-assisted
-locale: en-us
 document_id: ead40917-f425-c932-5618-92141bdd6a34
 document_version_independent_id: 4be03822-1f99-244e-e91f-b52b35d4741b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/data-access-governance-site-permissions-users-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-access-governance-site-permissions-users-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/data-access-governance-site-permissions-users-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: b9b98e36-5d05-86f6-9d2e-e54d1d327042
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/data-access-governance-site-permissions-users-report.md
 ---
 
-# Data access governance reports - get site permissions for users or groups - SharePoint in Microsoft 365 | Microsoft Learn
+# Data access governance reports - get site permissions for users or groups - SharePoint in Microsoft 365
 
 The **Site permissions for users or groups** report is one of the [Data access governance snapshot reports](data-access-governance-reports#what-are-snapshot-reports) available with [SharePoint Advanced Management](advanced-management). This report lists all sites a specified user or group can access and helps you determine the extent of that access. Use it to assess your security posture and identify sites that need attention.
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Deploy and configure the OneDrive sync app for Mac - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to change settings when deploying or managing the OneDrive sync app on macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/deploy-and-configure-on-macos
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 23e44fed-22cc-6907-eb81-f785234d8946
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-09-29T00:00:00.0000000Z
+ms.date: 2026-09-29T00:00:00Z
 ms.reviewer: cagreen
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: install-set-up-deploy
 ms.service: onedrive
 ms.localizationpriority: medium
@@ -27,32 +29,24 @@ search.appverid:
 - ODB150
 - MET150
 ms.assetid: eadddc4e-edc0-4982-9f50-2aef5038c307
-description: Learn how to change settings when deploying or managing the OneDrive sync app on macOS.
 ai-usage: ai-assisted
-locale: en-us
 document_id: e1c2c011-76e8-89ef-a20f-1b76773c0f21
 document_version_independent_id: 1fcdcae0-f5ad-c8e8-72f6-1f729351b595
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/deploy-and-configure-on-macos.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-and-configure-on-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/deploy-and-configure-on-macos.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 23e44fed-22cc-6907-eb81-f785234d8946
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/deploy-and-configure-on-macos.md
 ---
 
-# Deploy and configure the OneDrive sync app for Mac - SharePoint in Microsoft 365 | Microsoft Learn
+# Deploy and configure the OneDrive sync app for Mac - SharePoint in Microsoft 365
 
 Important
 

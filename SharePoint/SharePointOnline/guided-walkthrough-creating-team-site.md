@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Guided walkthrough - Creating a Team site - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to create a SharePoint Team site.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/guided-walkthrough-creating-team-site
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: d4134f57-fc92-9cfe-cfdf-497fba814ae6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-06-24T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -25,31 +27,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to create a SharePoint Team site.
-locale: en-us
 document_id: 5c4d26a6-346b-7d6a-8868-ff119bcbdeae
 document_version_independent_id: 9f30d329-319c-aab1-edc5-42d395ccb216
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/guided-walkthrough-creating-team-site.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: guided-walkthrough-creating-team-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/guided-walkthrough-creating-team-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d4134f57-fc92-9cfe-cfdf-497fba814ae6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/guided-walkthrough-creating-team-site.md
 ---
 
-# Guided walkthrough - Creating a Team site - SharePoint in Microsoft 365 | Microsoft Learn
+# Guided walkthrough - Creating a Team site - SharePoint in Microsoft 365
 
 In this article, we show you elements of an example SharePoint Team site to inspire you, and help you learn how to create similar sites for your own organization.
 

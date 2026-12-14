@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of crawled and managed properties in SharePoint Online - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the default managed properties for SharePoint Online, their settings, and the default mapping between crawled and managed properties.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/crawled-and-managed-properties-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: afdc164e-1716-05c7-b692-1b677f41e257
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
@@ -11,43 +14,30 @@ ms.reviewer: misvenso
 ms.author: ruihu
 author: maggierui
 manager: jtremper
-ms.date: 2023-03-10T00:00:00.0000000Z
+ms.date: 2023-03-10T00:00:00Z
 audience: ITPro
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: concept-article
 ms.service: sharepoint-online
 ms.subservice: platform
 ms.localizationpriority: medium
-description: Learn about the default managed properties for SharePoint Online, their settings, and the default mapping between crawled and managed properties.
-locale: en-us
 document_id: adb6ad45-00c5-d3bc-8db1-d707f2fa7f4e
 document_version_independent_id: b8cabb67-95e9-fe03-f8ab-cc760a0a5014
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/crawled-and-managed-properties-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: crawled-and-managed-properties-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/crawled-and-managed-properties-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/dc29fde7-b949-4135-9273-ad8e4a53d516
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/25d6050c-71f5-4b48-8bc7-575debd6530a
-platformId: afdc164e-1716-05c7-b692-1b677f41e257
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/crawled-and-managed-properties-overview.md
 ---
 
-# Overview of crawled and managed properties in SharePoint Online - SharePoint in Microsoft 365 | Microsoft Learn
+# Overview of crawled and managed properties in SharePoint Online - SharePoint in Microsoft 365
 
 A *crawled property* is content and metadata that is extracted from an item, such as a document or a URL, during a crawl. A crawled property can be an author, title, or subject. To include the content and metadata of crawled properties in the search index, you map crawled properties to managed properties. Managed properties can have a large number of settings, or attributes. These attributes determine how the contents are shown in search results. The search schema contains the attributes on managed properties and the mapping between crawled properties and managed properties. For more information, see [Overview of the search schema in SharePoint Server](search/search-schema-overview) and [Manage the search schema in SharePoint Online](manage-search-schema).
 

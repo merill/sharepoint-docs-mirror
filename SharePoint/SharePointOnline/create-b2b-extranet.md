@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Use SharePoint as a business-to-business (B2B) extranet solution - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to use SharePoint and OneDrive in Microsoft 365 as a Business to Business (B2B) extranet solution
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/create-b2b-extranet
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: eabd393f-1d0c-4190-4732-587f8916844e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 audience: ITPro
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: overview
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -29,35 +31,23 @@ search.appverid:
 - GSP150
 - MET150
 ms.assetid: 7b087413-165a-4e94-8871-4393e0b9c037
-description: Learn how to use SharePoint and OneDrive in Microsoft 365 as a Business to Business (B2B) extranet solution
-locale: en-us
 document_id: 3d05bf3d-a92d-86ae-f5a9-8d9fe2918297
 document_version_independent_id: ff487db5-cc00-c0f7-3d0a-e7874ec773a4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/create-b2b-extranet.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-b2b-extranet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/create-b2b-extranet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: eabd393f-1d0c-4190-4732-587f8916844e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/create-b2b-extranet.md
 ---
 
-# Use SharePoint as a business-to-business (B2B) extranet solution - SharePoint in Microsoft 365 | Microsoft Learn
+# Use SharePoint as a business-to-business (B2B) extranet solution - SharePoint in Microsoft 365
 
 An extranet site in Microsoft SharePoint is a site that you create to let external partners access specific content and collaborate with them. Extranet sites are a way for partners to securely do business with your organization. You keep the content for your partner in one place, and they have only the content and access they need. They don't need to email the documents back and forth or use tools that aren't sanctioned by your IT department.
 

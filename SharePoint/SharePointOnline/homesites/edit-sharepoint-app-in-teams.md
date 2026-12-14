@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Customize and edit the SharePoint app in Teams home experience - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to customize and edit the SharePoint app in Teams home experience.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/edit-sharepoint-app-in-teams
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e246a488-7658-9147-1687-ae41543adc7b
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-07-21T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-21T00:00:00Z
+ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
 manager: elizapo
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -27,27 +29,23 @@ ms.collection:
 search.appverid:
 - SPO160
 - MET150
-description: Learn how to customize and edit the SharePoint app in Teams home experience.
-locale: en-us
 document_id: c087c8db-1b09-0051-2587-66dd9093ecd4
 document_version_independent_id: 5d3bbab4-8062-50b2-4df1-24b36342d98c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/homesites/edit-sharepoint-app-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: homesites/edit-sharepoint-app-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/homesites/edit-sharepoint-app-in-teams.md
-platformId: e246a488-7658-9147-1687-ae41543adc7b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/edit-sharepoint-app-in-teams.md
 ---
 
-# Customize and edit the SharePoint app in Teams home experience - SharePoint in Microsoft 365 | Microsoft Learn
+# Customize and edit the SharePoint app in Teams home experience - SharePoint in Microsoft 365
 
 The [SharePoint app in Teams](sharepoint-app-in-teams-overview) can showcase essential job tasks, news and announcement, personalized content - across web, desktop, and mobile. Beyond content and information, it can be customized to fit your organization’s brand and the needs of your end users. This article first focuses on configuring the banner, dashboard content, and resource links. Then, learn how to publish news and announcements. Last, learn how to manage access and permissions.
 

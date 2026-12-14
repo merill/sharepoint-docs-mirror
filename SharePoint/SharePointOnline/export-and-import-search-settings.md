@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Export and import customized search configuration settings - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to export and import customized search configuration settings between tenants, site collections, and sites.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/export-and-import-search-settings
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 6591550c-5ebb-8d9a-9ed9-6e62b627c20e
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2018-07-11T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-07-11T00:00:00Z
+ms.reviewer: ''
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
@@ -24,31 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: b136a278-d302-4dc4-84b9-80287c59afdf
-description: Learn how to export and import customized search configuration settings between tenants, site collections, and sites.
-locale: en-us
 document_id: 7a6d5348-0b97-842d-cc4d-e50c04bd8bd4
 document_version_independent_id: 1a9d4b68-d4cb-ff62-cd2d-32c0e7e73298
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/export-and-import-search-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: export-and-import-search-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/export-and-import-search-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 6591550c-5ebb-8d9a-9ed9-6e62b627c20e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/export-and-import-search-settings.md
 ---
 
-# Export and import customized search configuration settings - SharePoint in Microsoft 365 | Microsoft Learn
+# Export and import customized search configuration settings - SharePoint in Microsoft 365
 
 As a [SharePoint Administrator](/en-us/sharepoint/sharepoint-admin-role) and [above](/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365, you can export and import customized search configuration settings between tenants, site collections, and sites. The settings that you export and import include all customized query rules, result sources, result types, ranking models and site search settings. It's also possible to export customized search configuration settings from a Search service application and import the settings to tenants, site collections, or sites. You can't export the default configuration settings.
 

@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Customize SharePoint site permissions - SharePoint in Microsoft 365 | Microsoft Learn
+description: This article contains information on how to customize SharePoint site permissions. Learn how to create, manage, and delete groups in SharePoint.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/customize-sharepoint-site-permissions
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 56def763-588b-9ebc-6e72-977fa8d1f930
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.reviewer: srice
 ms.author: deniseb
 author: denisebmsft
 manager: dansimp
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: b1e3cd23-1a78-4264-9284-87fed7282048
-ms.custom:
-- seo-marvel-apr2020
-description: This article contains information on how to customize SharePoint site permissions. Learn how to create, manage, and delete groups in SharePoint.
-locale: en-us
+ms.custom: seo-marvel-apr2020
 document_id: f9e8d0f1-f6a3-82c0-e46b-974e167fe5b1
 document_version_independent_id: 22b0a6c2-2e90-34ab-c3c8-bd7ba721c791
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/customize-sharepoint-site-permissions.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customize-sharepoint-site-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/customize-sharepoint-site-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 56def763-588b-9ebc-6e72-977fa8d1f930
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/customize-sharepoint-site-permissions.md
 ---
 
-# Customize SharePoint site permissions - SharePoint in Microsoft 365 | Microsoft Learn
+# Customize SharePoint site permissions - SharePoint in Microsoft 365
 
 This article covers advanced scenarios for customizing site permissions. Most organizations don't need these options. If you just want to share files or folders, see [Share SharePoint files or folders](https://support.microsoft.com/office/1fe37332-0f9a-4719-970e-d2578da4941c). If you want to share a site, see [Share a site](https://support.microsoft.com/office/958771a8-d041-4eb8-b51c-afea2eae3658).
 

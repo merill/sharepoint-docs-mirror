@@ -1,25 +1,26 @@
 ---
-layout: Conceptual
 title: Overview of OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the features available in OneDrive in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/onedrive-overview
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e29d365a-dd7a-5ee4-fa00-6afd88ac81fd
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-03-27T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2025-03-27T00:00:00Z
+ms.reviewer: ''
 ms.author: v-mactran
 author: MachelleTranMSFT
 manager: jtremper
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.topic: article
 ms.service: onedrive
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.collection:
 - Strat_OD_admin
 - M365-collaboration
@@ -28,31 +29,23 @@ ms.collection:
 ms.custom:
 - admindeeplinkSPO
 - onedrive-toc
-description: Learn about the features available in OneDrive in Microsoft 365.
-locale: en-us
 document_id: 0183d954-57d4-c0e2-814c-7d59f3e1beed
 document_version_independent_id: 4f95f5e6-26f7-5909-325c-cc07f6502dc3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/onedrive-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onedrive-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/onedrive-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: e29d365a-dd7a-5ee4-fa00-6afd88ac81fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/onedrive-overview.md
 ---
 
-# Overview of OneDrive in Microsoft 365 - SharePoint in Microsoft 365 | Microsoft Learn
+# Overview of OneDrive in Microsoft 365 - SharePoint in Microsoft 365
 
 OneDrive is a robust but simple-to-use cloud storage platform for small businesses, enterprises, and everything in between. Unlike other cloud storage providers, most of the advanced enterprise-focused features in OneDrive are available for every subscription type, enabling organizations to use OneDrive in whatever way benefits them the most. This guide describes the features available and how they can benefit your organization.
 

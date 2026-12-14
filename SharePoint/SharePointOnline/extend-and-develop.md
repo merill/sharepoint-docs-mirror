@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Plan customizations, solutions, and apps for SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn about the range of options available for configuring and customizing SharePoint sites.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/extend-and-develop
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 92a09878-2e9e-1ce5-27a5-1a4bede7e2ad
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-06-24T00:00:00.0000000Z
+ms.date: 2026-06-24T00:00:00Z
 ms.reviewer: lucaband
 ms.author: ruihu
 author: maggierui
 manager: jtremper
 audience: Admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.topic: article
 ms.service: sharepoint-online
 ms.subservice: sites-pages
@@ -24,31 +26,23 @@ search.appverid:
 - SPO160
 - MET150
 ms.assetid: b7898ebf-69b7-4196-81e3-b04e1a4e7d67
-description: Learn about the range of options available for configuring and customizing SharePoint sites.
-locale: en-us
 document_id: 0370584b-f833-7aa0-8583-53fd7f686192
 document_version_independent_id: 72fbe699-172d-afec-36d8-f6996e1ced90
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/extend-and-develop.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: extend-and-develop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/extend-and-develop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 92a09878-2e9e-1ce5-27a5-1a4bede7e2ad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/extend-and-develop.md
 ---
 
-# Plan customizations, solutions, and apps for SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Plan customizations, solutions, and apps for SharePoint - SharePoint in Microsoft 365
 
 In earlier versions of SharePoint, it was possible to make changes to a SharePoint environment by deploying custom code that would run in the physical SharePoint server environment. Changes made to SharePoint that didn't require the deployment of custom code were referred to as "customizations", because the changes were not fundamentally changing the product's functioning but were rather configuring the existing product in a unique way. Examples of customizing SharePoint Server have included deploying custom branding elements such as master pages and style sheets to a site collection; deploying pre-configured web parts to a web part gallery; creating custom workflows in SharePoint Designer; changing the look and feel of list forms using InfoPath; and more. Because of the shared nature of the SharePoint infrastructure, Microsoft does not allow the deployment of custom code to its environment. As a result, the concept of customizing SharePoint as opposed to deploying custom code is no longer a relevant paradigm. However, it's still helpful to think of ways that SharePoint can be customized, or configured uniquely, in a broader sense of the word.
 

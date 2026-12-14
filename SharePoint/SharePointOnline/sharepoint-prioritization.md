@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Service prioritization in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+description: What is service prioritization in SharePoint and How to Leverage It
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/sharepoint-prioritization
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: e28faf69-da52-dd6c-1535-0dfc0f6054a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-14T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-10-14T00:00:00Z
+ms.reviewer: ''
 ms.author: sibourda
 author: SimonBourdages
 manager: fraga
@@ -23,32 +26,24 @@ ms.localizationpriority: medium
 search.appverid:
 - SPO160
 - MET150
-ms.assetid: 
-description: What is service prioritization in SharePoint and How to Leverage It
-locale: en-us
+ms.assetid: ''
 document_id: 7036357d-c309-900d-20bc-cf17a1351f4b
 document_version_independent_id: e6847387-b163-b7d7-8390-025ef603d06c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sharepoint-prioritization.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sharepoint-prioritization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/sharepoint-prioritization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: e28faf69-da52-dd6c-1535-0dfc0f6054a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/sharepoint-prioritization.md
 ---
 
-# Service prioritization in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn
+# Service prioritization in SharePoint - SharePoint in Microsoft 365
 
 Service prioritization in SharePoint is a powerful service designed to prioritize apps within your SharePoint Online tenants, particularly those considered business-critical. By using service prioritization, organizations can ensure optimal performance, scalability, and reliability for key applications without requiring code modifications. Next, we explore what service prioritization entails and how to effectively use it within your organization.
 

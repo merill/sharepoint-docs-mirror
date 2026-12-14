@@ -1,13 +1,16 @@
 ---
-layout: Conceptual
 title: Restrict discovery of SharePoint sites and content - SharePoint in Microsoft 365 | Microsoft Learn
+description: Learn how to restrict the discovery of SharePoint sites from Microsoft Copilot and tenant-wide search.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/restricted-content-discovery
-breadcrumb_path: /sharepoint/breadcrumb/toc.json
+platformId: 568ea04b-ef55-f5ee-1dcd-033a8190f9d3
+locale: en-us
 uhfHeaderId: MSDocsHeader-SharePoint
+page_type: conceptual
+breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2026-10-11T00:00:00.0000000Z
+ms.date: 2026-10-11T00:00:00Z
 ms.reviewer: nibandyo
 manager: dansimp
 ms.author: deniseb
@@ -18,43 +21,30 @@ ms.topic: how-to
 ms.service: sharepoint-online
 ms.subservice: admin
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref
+ms.custom: has-azure-ad-ps-ref
 ms.collection:
 - M365-collaboration
 - M365-sam
 - Tier2
 - trust-pod
-search.appverid: 
-description: Learn how to restrict the discovery of SharePoint sites from Microsoft Copilot and tenant-wide search.
-locale: en-us
+search.appverid: ''
 document_id: 7cfd7903-7802-3e73-8ee4-0f75328ad89a
 document_version_independent_id: ed410f8b-b775-4882-09e3-ecf509e96469
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/restricted-content-discovery.md
 site_name: Docs
 depot_name: office.OfficeDocs-SharePoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restricted-content-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: SharePoint/SharePointOnline/restricted-content-discovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 568ea04b-ef55-f5ee-1dcd-033a8190f9d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/restricted-content-discovery.md
 ---
 
-# Restrict discovery of SharePoint sites and content - SharePoint in Microsoft 365 | Microsoft Learn
+# Restrict discovery of SharePoint sites and content - SharePoint in Microsoft 365
 
 Organizations preparing for Microsoft Copilot often need time to review SharePoint sites, validate permissions, and implement governance controls before making content broadly discoverable. Restricted Content Discovery helps you limit discovery of content from specific SharePoint sites, including recently interacted files, in organization-wide search results and Microsoft Copilot responses while those reviews are taking place.
 
