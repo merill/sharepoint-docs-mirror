@@ -67,7 +67,7 @@ There are two options that provide in-depth information about how to get the Sha
 
 | Option | Description |
 | --- | --- |
-| [Quick guide](set-up-admin-center) | Get basic instructions on how to set up the SharePoint app in Teams. |
+| [Home site guidance](sharepoint-app-in-teams-plan) | Learn how to plan, build, and launch a SharePoint home site for your organization. |
 | [Planning guidance](plan-sharepoint-app-in-teams) | Get planning guidance that leads to successful build out and launch phases. |
 
 ## Overview of activities in each phase

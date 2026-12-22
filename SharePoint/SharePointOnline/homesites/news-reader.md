@@ -1,5 +1,5 @@
 ---
-title: The News Reader in Viva Connections - SharePoint in Microsoft 365 | Microsoft Learn
+title: The News Reader within the SharePoint app in Teams - SharePoint in Microsoft 365 | Microsoft Learn
 description: Learn more about the News reader, how it pulls content from SharePoint news sites across your organization, and how to use the Copilot powered news summary feature.
 canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/homesites/news-reader
 platformId: 3776fcb3-216a-2a3e-a895-20e5eeeff78c
@@ -10,7 +10,7 @@ breadcrumb_path: /sharepoint/breadcrumb/toc.json
 feedback_system: Standard
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472
 recommendations: true
-ms.date: 2025-04-16T00:00:00Z
+ms.date: 2026-11-24T00:00:00Z
 ms.reviewer: ''
 ms.author: dipadur
 author: divyachapan
@@ -24,7 +24,6 @@ ms.localizationpriority: high
 ms.collection:
 - Strat_SP_modern
 - M365-collaboration
-- m365initiative-viva-connections
 - highpri
 search.appverid:
 - SPO160
@@ -45,22 +44,22 @@ source_path: SharePoint/SharePointOnline/homesites/news-reader.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint/blob/public/SharePoint/SharePointOnline/homesites/news-reader.md
 ---
 
-# The News Reader in Viva Connections - SharePoint in Microsoft 365
+# The News Reader within the SharePoint app in Teams - SharePoint in Microsoft 365
 
 The News reader provides users with SharePoint news from across the organizational sites, boosted news, user’s followed sites, frequent sites, and people the user works with. News items are presented as news cards in a neat and easy to access immersive reader experience through the News tab. Users can easily Like interesting news, Save news posts to be accessed later, or use Copilot to provide a summary of top news.
 
 Note
 
-- The news reader experience is being rolled out to users that will replace the current Feed experience across desktop, web, and mobile devices. This update is planned to roll out to all customers across all devices by the end of April 2025.
+- The news reader experience is the default setup for news within the SharePoint app in Teams. You can further customize the broader news experience by using News web parts and new layout configurations.
 - The Copilot powered news summary is currently only available through the desktop version of Microsoft Teams and is rolling out to users with a Microsoft 365 Copilot license.
 
-Users can access the news reader by selecting the **News** tab in their Connections experience.
+Users can access the news reader by selecting the **News** tab in their SharePoint app in Teams experience.
 
 [![Screenshot of the News tab showing the News card layout.](../sharepointonline/media/homesites/news-reader/news-tab.png)](../sharepointonline/media/homesites/news-reader/news-tab.png#lightbox)
 
 ## Interacting with news cards
 
-When users access the **News** tab, they see their news feed displayed in grid layout on cards. Selecting a card opens the news within the Connections app itself in an immersive reader experience with access to sharing options and the ability to access the news item in the browser.
+When users access the **News** tab, they see their news feed displayed in grid layout on cards. Selecting a card opens the news within the SharePoint app in Teams itself in an immersive reader experience with access to sharing options and the ability to access the news item in the browser.
 
 ![Screenshot of the share options available when accessing a news item.](../sharepointonline/media/homesites/news-reader/share-options.png)
 
@@ -72,21 +71,17 @@ Bookmarked news items can be accessed by selecting **Saved for later** at the to
 
 ## The Copilot powered news summary
 
-Note
-
-The Copilot powered news summary is currently only available through the desktop version of Microsoft Teams and is rolling out to users with a Microsoft 365 Copilot license.
-
 Users are able to summarize the top news articles in their news feed using the **Summarize top news** button located under the **All** section of the News tab.
 
 When selected, Copilot provides an AI generated summary of top news items in a user’s feed, giving a quick overview of all the latest information.
 
-For more information on Copilot powered news summary and other Copilot features in Connections, see the [Copilot in Viva Connections article](https://support.microsoft.com/topic/44534466-5ded-4310-8d70-4d4116afddf2) and the [Copilot in Viva Connections FAQ](https://support.microsoft.com/topic/b464b3c1-a19e-4496-b9cc-890c6ab56111).
+To learn more about Copilot powered news summary and other Copilot features in the SharePoint app in Teams, go to [Copilot in the SharePoint app in Teams](https://support.microsoft.com/viva/connections/copilot-in-viva-connections).
 
 ## News reader FAQ
 
 **What news items are shown to a user?**
 
-The news reader is a system driven news feed with SharePoint news posts from the user’s followed sites, frequent sites, trending sites, home site, organization news sites, and news posts published by people they work with.
+The news reader is a service-driven news feed with SharePoint news posts from the user’s followed sites, frequent sites, trending sites, home site, organization news sites, and news posts published by people they work with.
 
 **Do admin's have any control over the news items shown here?**
 
@@ -98,15 +93,11 @@ Yes, news posts are filtered appropriately based on the user’s audience member
 
 **Will the Copilot summary work for any language?**
 
-The Copilot summary experience respects the end user’s language and works for all languages found in the [supported languages for Microsoft Copilot](https://support.microsoft.com/office/94518d61-644b-4118-9492-617eea4801d8) article.
+The Copilot summary experience respects the end user’s language and works for all languages found in the [supported languages for Microsoft Copilot](https://support.microsoft.com/microsoft-365-copilot/supported-languages-for-microsoft-365-copilot) article.
 
-**How can Engage content be shown in Viva Connections now?**
+**How can Engage content be shown in the SharePoint app in Teams now?**
 
-An Engage dashboard card is planned that will replace the existing dashboard card. Specific Engage posts can be pinned through the [Spotlight properties](manage-spotlight#pinning-a-link-to-a-content-source). Viva Engage storylines are now natively available in the Microsoft Teams app (for more information, see the blog post on [What’s new in Viva Engage – Ignite Edition](https://techcommunity.microsoft.com/blog/viva_engage_blog/what%E2%80%99s-new-in-viva-engage-%E2%80%93-ignite-edition/4299865).
-
-**Where can I find more information regarding news posts and news link posts?**
-
-Refer to [create and share news on your SharePoint sites](https://support.microsoft.com/office/495f8f1a-3bef-4045-b33a-55e5abe7aed7) and [demystifying SharePoint news](https://support.microsoft.com/office/fe205929-c583-4174-95b4-fe732abc7ac6) for more information.
+An Engage dashboard card is planned that will replace the existing dashboard card. Viva Engage storylines are now natively available in the Microsoft Teams app.
 
 **Why isn’t boosted news displaying in the news reader?**
 
@@ -114,12 +105,10 @@ It can take up to 24 hours for boosted news created from a [new organization new
 
 ## Learn More
 
-[Create and share news on your SharePoint sites](https://support.microsoft.com/office/495f8f1a-3bef-4045-b33a-55e5abe7aed7)
+[Create and share news on your SharePoint sites](https://support.microsoft.com/sharepoint/sites-in-sharepoint/create-and-share-news-on-your-sharepoint-sites)
 
-[Use the News web part on a SharePoint page](https://support.microsoft.com/office/c2dcee50-f5d7-434b-8cb9-a7feefd9f165)
+[Use the News web part on a SharePoint page](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-the-news-web-part-on-a-sharepoint-page)
 
-[Overview of Viva Connections](sharepoint-app-in-teams-overview)
+[SharePoint app in Teams News notifications](sharepoint-app-in-teams-news-notifications)
 
-[Copilot in Viva Connections](https://support.microsoft.com/topic/44534466-5ded-4310-8d70-4d4116afddf2)
-
-[Copilot in Viva Connections FAQ](https://support.microsoft.com/topic/b464b3c1-a19e-4496-b9cc-890c6ab56111)
+[Overview of the SharePoint app in Teams](sharepoint-app-in-teams-overview)

@@ -44,7 +44,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sha
 
 # Trim existing versions - SharePoint in Microsoft 365
 
-Learn how to reduce version storage consumption by analyzing, managing, and trimming file versions at the library, site, or tenant level.
+Learn how to reduce version storage consumption by analyzing, managing, and trimming file versions at the library, site, or tenant level. Site, library, and OneDrive version trimming is generally available to everyone and doesn't require a license. Tenant-level version trimming is currently in preview and requires a Copilot license.
 
 Caution
 
@@ -52,8 +52,8 @@ Versions deleted by using trimming jobs are permanently deleted. This deletion w
 
 As a SharePoint Administrator in Microsoft 365, you can queue a job to trim existing versions to reduce the version storage footprint across your organization. Trimming can be applied at different scopes:
 
-- **Site, library, or OneDrive level** — Target specific sites, document libraries, or OneDrive user accounts.
-- **Tenant level** — Apply your tenant-level version policy across all sites in one operation.
+- Site, library, or OneDrive level: Target specific sites, document libraries, or OneDrive user accounts.
+- Tenant level: Apply your tenant-level version policy across all sites in one operation.
 
 Version availability is critical for recovery scenarios like undoing unwanted changes. Before trimming at any scope, carefully evaluate your recovery objectives and review the projected impact.
 
@@ -183,6 +183,7 @@ Versions you delete by using trimming jobs are permanently deleted. This deletio
 - The tenant-level trim uses the version policy configured at the tenant level (Automatic, Manual Expiration, or Manual Count Limit). To understand these trim modes, see Version trim modes above.
 - The what-if analysis returns impact data for both **SharePoint sites** and **OneDrive accounts**.
 - If your tenant is **Multi-Geo**, run the what-if analysis and version trimming separately for each geo location.
+- Data collection and version trimming run during off-peak periods. The time required for either job depends on factors such as the size of your tenant, service health, and other competing jobs required for SharePoint operations. A job might take a long time to complete.
 
 ### Recommended workflow
 
@@ -212,13 +213,23 @@ Before committing to a trim, you can estimate the impact of your tenant version 
     ```powershell
     Get-SPOTenantApplyFileVersionPolicyJobProgress
     ```
-3. **Run what-if queries** to estimate the impact of applying your policy:
+3. **Run what-if queries** to estimate the impact of applying your current tenant policy:
 
     ```powershell
     Get-SPOTenantApplyFileVersionPolicyJobImpact
     ```
 
-    You can run multiple what-if queries with different policy options using `Get-SPOVersionPolicyWithChanges` to create modified policy objects for comparison.
+    The cmdlet estimates the impact of applying the current tenant policy. You can also try different tenant policy settings by using `Get-SPOVersionPolicyWithChanges` to create modified policy objects for comparison.
+
+    The output resembles the following example:
+
+    ```powershell
+    PS C:\> Get-SPOTenantApplyFileVersionPolicyJobImpact
+    
+    TrimCount TrimStorageGB
+    --------- --------------
+           49 9.03328897377014E-08
+    ```
 4. Review the projected impact and choose a desired version policy.
 
     Note

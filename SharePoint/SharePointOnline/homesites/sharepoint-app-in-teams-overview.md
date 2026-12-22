@@ -56,9 +56,9 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sha
 
 The SharePoint app in Teams, formerly Viva Connections, brings full SharePoint capabilities into Microsoft Teams. It is built on the SharePoint home site technology. A SharePoint home site provides a customized landing experience that reflects the organization’s brand, voice, and priorities. A SharePoint home site also serves as the gateway to other portals in your organization’s intranet. The SharePoint app in Teams is customizable and can be accessed through Microsoft Teams or the web from your desktop, mobile, or table device.
 
-[![Screenshot of the SharePoint app in Teams on desktop and mobile.](../sharepointonline/media/homesites/viva-connections-overview/desktop-mobile-compare.png)](../sharepointonline/media/homesites/viva-connections-overview/desktop-mobile-compare.png#lightbox)
+[![Screenshot of the SharePoint app in Teams on desktop and mobile.](../sharepointonline/media/homesites/viva-connections-overview/sp-app-in-teams-desktop-mobile-compare.png)](../sharepointonline/media/homesites/viva-connections-overview/sp-app-in-teams-desktop-mobile-compare.png#lightbox)
 
-Use the [quick guide to set up SharePoint in Teams](set-up-admin-center) or get [more detailed guidance on how to plan, build, and launch](plan-sharepoint-app-in-teams).
+Use the [guide to plan, build, and launch a SharePoint home site](sharepoint-app-in-teams-plan) or get [more detailed guidance on how to plan, build, and launch](plan-sharepoint-app-in-teams).
 
 **The SharePoint app in Teams is:**
 
@@ -83,17 +83,7 @@ Since the SharePoint app in Teams is based on the SharePoint platform, you can f
 
 ## Mobile and desktop experiences
 
-The desktop and mobile experiences are centered around the three main components of the dashboard, News, and resources. Users accessing the SharePoint app from Teams desktop app, SharePoint home page, or the [Viva Suite home website](https://viva.cloud.microsoft/) features all three components at-a-glance.
-
-Accessing the SharePoint app in Teams from a tablet or mobile device features a more compact experience for the three components and uses tabs to make it easier to scroll through content.
-
-### The SharePoint app in Teams mobile experience
-
-The experience in the SharePoint app in Teams mobile is responsive and brings in the content in its full fidelity.
-
-[![Screenshot showing the dashboard tab on the ShaerPoint app in Teams mobile app.](../sharepointonline/media/homesites/viva-connections-overview/mobile-dashboard.png)](../sharepointonline/media/homesites/viva-connections-overview/mobile-dashboard.png#lightbox)
-
-For more detailed information, see the article on [SharePoint app in Teams on mobile devices](https://support.microsoft.com/topic/use-a-screen-reader-to-access-and-customize-viva-connections-on-android-and-ios-c4f573dd-cca0-41bd-a409-bc421bf39f32).
+The [desktop](https://support.microsoft.com/viva/connections/viva-connections-on-your-desktop) and [mobile](https://support.microsoft.com/viva/connections/viva-connections-on-mobile-devices) experiences are centered around the main components of the news, dashboard, announcements, resources, plus any additional elements you configure on your home site home page.
 
 **Additional capabilities:**
 
@@ -136,7 +126,7 @@ There are several options to learn more about how to get and use the SharePoint 
 
 | Option | Description | Time to complete |
 | --- | --- | --- |
-| [Quick guide](set-up-admin-center) | Use the quick guide to get a high-level overview of how to get the SharePoint app in Teams. | 10 minutes |
+| [Home site guidance](sharepoint-app-in-teams-plan) | Learn how to plan, build, and launch a SharePoint home site for your organization. | 10 minutes |
 | [Plan, build, and launch guidance](sharepoint-app-in-teams-setup-overview) | Get more detailed guidance that focus on tasks in the plan, build, and launch phases. | 30 minutes |
 | [Learning path](/en-us/training/paths/viva-connections-get-started/) | Get in-depth guidance that includes fictitious business stories and examples. Complete knowledge checks to confirm learnings. | Two hours |
 

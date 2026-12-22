@@ -15,7 +15,7 @@ ms.author: kangan
 manager: gacarini
 ms.service: onedrive
 ms.topic: release-notes
-ms.date: 2026-12-15T00:00:00Z
+ms.date: 2026-12-20T00:00:00Z
 document_id: dfd91433-e4bc-7aa9-a32e-edca3183815c
 document_version_independent_id: 9865c764-d912-b7db-cf91-299ad8e2a71f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/sync-release-notes.md
@@ -51,7 +51,7 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.
 
 | Ring | Released | Rolling Out |
 | --- | --- | --- |
-| Production | 26.218.1108.0006 ([amd64](https://go.microsoft.com/fwlink/?linkid=844652) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359340)) | 26.228.1122.0003 ([amd64](https://go.microsoft.com/fwlink/?linkid=860984) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359137)) |
+| Production | 26.228.1122.0003 ([amd64](https://go.microsoft.com/fwlink/?linkid=844652) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359340)) | [blank] |
 | Deferred | 26.189.0928.0011 ([amd64](https://oneclient.sfx.ms/Win/Installers/26.189.0928.0011/amd64/OneDriveSetup.exe) | [arm64](https://oneclient.sfx.ms/Win/Installers/26.189.0928.0011/arm64/OneDriveSetup.exe)) | 26.204.1019.0009 ([amd64](https://oneclient.sfx.ms/Win/Installers/26.204.1019.0009/amd64/OneDriveSetup.exe) | [arm64](https://oneclient.sfx.ms/Win/Installers/26.204.1019.0009/arm64/OneDriveSetup.exe)) *Target Date: Jan 18, 2027 (candidate, not yet rolling out)* |
 
 **What's New**
@@ -552,7 +552,7 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.
 
 | Ring | Released | Rolling Out |
 | --- | --- | --- |
-| Production | 26.218.1108.0006 ([universal](https://go.microsoft.com/fwlink/?linkid=823060)) | 26.228.1122.0003 ([universal](https://go.microsoft.com/fwlink/?linkid=861011)) |
+| Production | 26.228.1122.0003 ([universal](https://go.microsoft.com/fwlink/?linkid=823060)) | [blank] |
 | Deferred | 26.189.0928.0011 ([universal](https://oneclient.sfx.ms/Mac/Installers/26.189.0928.0011/universal/OneDrive.pkg)) | 26.204.1019.0009 ([universal](https://oneclient.sfx.ms/Mac/Installers/26.204.1019.0009/universal/OneDrive.pkg)) *Target Date: Jan 18, 2027 (candidate, not yet rolling out)* |
 
 **Download:**[Standalone](https://go.microsoft.com/fwlink/?linkid=823060) | [Mac App Store](https://go.microsoft.com/fwlink/p/?LinkId=248255)
